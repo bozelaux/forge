@@ -1,5 +1,5 @@
 ---
-version: 0.6
+version: 0.7
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -19,8 +19,8 @@ verdict on the row beside it, and a summary of how much of CLAUDE.md
 would go where.
 
 ## Inputs
-- CLAUDE.md of the engine, as it stands (920 lines at commit e0deca3)
-- the engine's tree at that commit: `.claude/skills/`, `.claude/agents/`, `.claude/settings.json`, `scripts/`, `templates/`, `tests/`, the files of the root
+- CLAUDE.md of the engine, as it stands at each update; the first making read its 920 lines at commit e0deca3
+- the engine's tree as it stands at each update: `.claude/skills/`, `.claude/agents/`, `.claude/reference/`, `.claude/settings.json`, `scripts/`, `templates/`, `tests/`, the files of the root
 - 00-brief-engine-split.md: the sections The plan, The boundary, The parts and their names
 - research/2026-11-07-engine-and-forge-framework-by-file.md (which file is which layer's)
 - 10-intent.md and 40-solution-design.md: the titles of the positions and of the parts, for the origin of a row
@@ -32,11 +32,12 @@ The unit is a row: one smallest meaningful piece of what the forge
 does or says, a rule, a fact, the description of a mechanism, a
 catalogue or a pointer that could be moved on its own. The map has
 two depths. CLAUDE.md is taken apart to that unit, and every line of
-it belongs to exactly one row, blank lines, headings and the fences
-of code blocks aside. Everything else is one row per mechanism: a
-skill, a definition with its template, a genre with its skeleton, an
-agent, a script, a hook, a template, a setting, the tests, a file of
-the root.
+it as it stands at the last update belongs to exactly one row, blank
+lines, headings and the fences of code blocks aside; a piece that has
+left keeps its row and owns no line. Everything else is one row per
+mechanism: a skill, a definition with its template, a genre with its
+skeleton, an agent, a script, a hook, a template, a file read on
+demand, a setting, the tests, a file of the root.
 
 The columns, their names and values carried by the file's legend:
 - the number of the row, a plain running number that is the row's
@@ -49,8 +50,11 @@ The columns, their names and values carried by the file's legend:
   file of the repository;
 - the origin, the positions and the parts of the solution design the
   piece comes from, empty where none was found;
-- today: the carrier, the place, the lines of CLAUDE.md with their
-  count, and where the same is said a second time;
+- today: the carrier, the place, the lines of CLAUDE.md at the first
+  making with their count, the lines in CLAUDE.md as it stands at
+  the last update with their count, and where the same is said a
+  second time;
+- for a row born after the first making, the rows it came from;
 - when it must hold: in every message, when a command runs, when a
   kind of file is worked, without exception, on demand;
 - the target: the layer (the AI engine, the framework, the framework
@@ -112,6 +116,10 @@ The rules of filling:
 - A piece is struck by its sentences, not by its lines: the lines
   say where it stands, and several pieces share a line.
 - A line on the border of two pieces is counted to one of them.
+- A sentence written into CLAUDE.md after the first making, in a
+  step of the cut or in any other round, is a row of its own with
+  the next number: a pointer left where a piece moved, a sentence
+  that replaced several pieces, a new rule.
 - Every step done on the cut is recorded in the file in the same
   step: the state of each piece it touched and what was done to it,
   and one row of the log for the step itself, also where the step
@@ -154,7 +162,9 @@ the map is worked: the lines of CLAUDE.md by target carrier and
 layer, the rows by today's carrier and target layer, the certainty,
 the verdicts, the steps of the plan with their risk, the
 verification of step 1 by verdict, the pieces by their state, done
-and waiting. `Ověření` carries what the
+and waiting; the lines it counts are those of CLAUDE.md as it stands
+at the last update, whose commit and number of lines its head names.
+`Ověření` carries what the
 verifying agents noted beside the rows, group by group: the pieces
 that move together, the templates not to be touched, what was not
 established. `Deník` is the log of the steps done on the cut, one
@@ -173,3 +183,25 @@ keeps the principal's verdicts, notes and whatever else he changed,
 and changes rows in place, never writing the file anew over his
 work. The number of a row is stable: a new row takes the next
 number, and the number of a removed row is not given again.
+
+An update of the map is made the same way each time, on the
+principal's word:
+1. Read from the last row of `Deník` the commit the map stands at,
+   and what changed since: the difference of CLAUDE.md between that
+   commit and the present one, and the listing of the tree against
+   the rows of the mechanisms.
+2. Show the principal the differences whole before anything is
+   written: the pieces that left, the pieces whose wording changed,
+   the sentences without a row, the mechanisms without a row and the
+   rows without a file.
+3. On his word write them into the file in place: the state and the
+   deed for a piece that left; the description and, where it moves,
+   the target of a piece that changed, as a proposal; a row with the
+   next number for what was born, naming the rows it came from; then
+   the address of every standing piece in today's CLAUDE.md.
+4. Verify that every content line of CLAUDE.md belongs to exactly
+   one row, and compare the file before and after the write: only
+   the cells meant have changed.
+5. One row of `Deník` for the update, with the commit and the number
+   of lines the addresses belong to, and the making's record in the
+   specification's history.

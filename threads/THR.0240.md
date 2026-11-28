@@ -408,6 +408,31 @@ step 2, the cut in two. Open: the comments of the templates in the
 principal's own projects, each on his word; the next measurement of
 conduct after more sessions on the new version.
 
+2026-11-28: the thread is taken up again after the release of 7.13,
+the intent meanwhile at 7.22. Standing rule of work on this thread,
+the principal's word of that day: the map (`work/engine-map.xlsx`) is
+the fixed point everything of the cut is derived from. Whenever this
+thread is worked, the map is brought to the engine's present state
+first, through `/work engine-map`, and the principal sees to it
+himself; no check and no script guards it. Found that day: the map
+describes CLAUDE.md as it stood on 2026-11-15, 920 lines, with a log
+of what was done to it, while CLAUDE.md stands at 601 lines; the
+sentences written into it during step 1 and since have no row of
+their own, the skill `github`, the scripts `forge-github.py` and
+`forge-ci.py` and the three files of `.claude/reference/` have none,
+and the principal's verdict stands beside no row. How an update is
+made stands in the specification (0.7, its section Making). The first
+update was made the same day by those steps: the map stands at
+CLAUDE.md of commit 6349394, 336 rows, each of the 553 content lines
+of its 601 in exactly one row. The old division held without a fault,
+all 79 pieces that left are gone and all 136 that stand stand; seven
+sentences born during step 1 and since have rows of their own (324 to
+330), six mechanisms too (331 to 336), and five pieces changed after
+step 1 was saved, seven lines in all. Not verified: the descriptions
+of the mechanisms that changed since 2026-11-15, and how the summary
+computes in Excel. The two scripts of the update lie in the engine's
+working folder, outside git. Next: step 2 of the plan, from the map.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
