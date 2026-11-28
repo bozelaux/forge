@@ -85,6 +85,26 @@ and the types other than an artefact of the chain and a reviewer.
 Next, by the forge's own order: the position in the intent, then the
 command.
 
+2026-11-28, later the same day: the reviewer is the second of the
+types done. `/new-reviewer <kind> <name>` adds a lens of the critic,
+a persona of the challenger or a check (POS.2080, SOL.1020;
+`.claude/skills/new-reviewer/SKILL.md`): one command for the three
+kinds, the kind named by the word its files carry, written in the
+seven blocks as `/new-artefact` is, handed over to Claude by the
+principal and judged by him. Before it was written every reviewer on
+disk and the three contracts were read whole; its Map carries what
+they showed and the skeletons do not name: the neighbours across the
+three kinds, the rules cited where they are owned, what a reviewer
+leaves alone, and what of its contract it makes stricter. The three
+dispatchers and `/new-artefact` cite the command. Not proven: no
+reviewer has been added through it yet, and the first one is its
+trial. Claude's remark, not judged: the skeletons lag behind the
+reviewers on disk, the lens `essence` carrying a method of its own
+and nearly every reviewer saying what is no finding of its, which the
+skeletons of the critic and the challenger do not ask for. Open as
+before: the one table of rules for how each type is created, and the
+types other than an artefact of the chain and a reviewer.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

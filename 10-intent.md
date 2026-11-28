@@ -1,5 +1,5 @@
 ---
-version: 7.22
+version: 7.23
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2546,6 +2546,31 @@ position that already stands elsewhere.
   kind added by hand took a search for everything it touches, and two
   of the things it needs, a prefix and a challenger, are easily
   forgotten. Decided 2026-10-04.
+- **POS.2080** A new reviewer is added to the forge by one command,
+  `/new-reviewer <kind> <name>`, the kind being the critic, the
+  challenger or the check, so that a lens, a persona or a check is
+  made without anyone having to know by heart what one is made of and
+  what stands around it. The command leads to everything a reviewer
+  needs and forgets none of it: why it is wanted and what it finds
+  that no other reviewer finds, of its kind or of another, held in
+  the forge intent before the file is born; what it reads and what
+  it leaves alone; the rules it rests on, cited where they are owned
+  (POS.1070); its file, the Lens and nothing of its contract
+  (POS.1120); what its neighbours of all three kinds leave to it;
+  and where it is offered, at a save, at a release, in the
+  definition of the artefact it serves or on the principal's word
+  alone. One command serves the three kinds, since they are one
+  mechanism (POS.0540) and differ by the skeleton alone. The command
+  decides nothing: a reviewer is born by the principal's decision
+  and only where what it finds genuinely differs (POS.0420), and its
+  first run is its kind's command's, on real work. For now the
+  command adds to the engine, for every user of it; a user's own
+  reviewer, kept at his own place, waits for THR.0300 and THR.0230.
+  A new kind of reviewer is not this command's (THR.0480). Reason: a
+  reviewer added by hand rested on knowing the skeleton, the
+  contract and every place that names its neighbours, and no project
+  worked with AI goes without review: whoever builds on the engine
+  is to make the reviewer he needs with ease. Decided 2026-11-28.
 - **POS.0760** The forge is split into a public engine, the forge's own
   project as a public repository beside it (POS.1980) and user projects
   in repositories of their own. The engine and the forge's own project

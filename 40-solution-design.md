@@ -1,5 +1,5 @@
 ---
-version: 0.85
+version: 0.86
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -315,6 +315,38 @@ boundary kept by hand or an order of work.
   content to copy; the cost is one more file to change with
   POS.1310. Where: `.claude/skills/new-artefact/SKILL.md`,
   `templates/artefact-definition.md`.
+- **SOL.1020 A new reviewer.** `/new-reviewer <kind> <name>` is a
+  skill written in the seven blocks of a definition, as
+  `/new-artefact` is (SOL.0170), and guarded like every command that
+  writes (SOL.0110). It makes no file by a script. The kind is the
+  word the files of a kind already carry, `critic`, `challenger` or
+  `check`: the agent file is `.claude/agents/<kind>-<name>.md`, its
+  skeleton `templates/<kind>-definition.md`, its contract the skill
+  `<kind>-contract` (SOL.0300), so the command needs no table to
+  turn one name into another. It reads every reviewer on disk, of
+  all three kinds, since a Lens names its neighbours' concerns
+  across the kinds. Beside the file it touches the forge intent and
+  this design through their own definitions and, where the principal
+  decides, the Lens of a neighbour, what a save or a release runs
+  and offers, and the Instruments of the definition of the artefact
+  the reviewer serves. The dispatchers of the three kinds and
+  `/new-artefact` cite it where they spoke of adding a file by hand.
+  The rosters need nothing: `/critique`, `/challenge`, `/check`,
+  `/man` and the README read the agent files from disk, and no
+  contract names a reviewer.
+  Realises: POS.2080, POS.1120. Choice: one command with the kind as
+  its argument against a command for each kind, which would say one
+  procedure three times; the cost is a Map in which a kind leaves
+  some areas empty. The kind named by the word of its files against
+  `lens`, `persona` and `check`, the words of a member, which would
+  need turning into the names of the files. The seven blocks against
+  numbered steps, as for `/new-artefact`: a reviewer is found with
+  the principal by questions; POS.1310 gives the blocks to the
+  artefacts of the chain, and both commands borrow them. Where:
+  `.claude/skills/new-reviewer/SKILL.md`,
+  `templates/critic-definition.md`,
+  `templates/challenger-definition.md`,
+  `templates/check-definition.md`.
 - **SOL.0180 Pull and end.** `/pull [slug]` is a skill guarded like
   every command that changes the disk (SOL.0110). It asks `forge-status
   --remote` for the state of its scope against the origin, says it in
