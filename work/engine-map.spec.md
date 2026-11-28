@@ -1,5 +1,5 @@
 ---
-version: 0.7
+version: 0.8
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -205,3 +205,11 @@ principal's word:
 5. One row of `Deník` for the update, with the commit and the number
    of lines the addresses belong to, and the making's record in the
    specification's history.
+
+A row is put to the principal to be judged with everything the file
+holds on it read first: its impact, its verification and what was
+done to it. A target that came from his own word says so in the
+impact, and a proposal that goes against it names that word. His
+verdicts of a round are written into the file in place, a changed
+target with its reason in the impact, and the round is one row of
+`Deník`.

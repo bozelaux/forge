@@ -433,6 +433,46 @@ of the mechanisms that changed since 2026-11-15, and how the summary
 computes in Excel. The two scripts of the update lie in the engine's
 working folder, outside git. Next: step 2 of the plan, from the map.
 
+2026-11-28, later the same day: the division of CLAUDE.md is judged.
+The principal went through the map section by section in a
+walkthrough and his verdict stands beside all 143 standing pieces;
+nine changed their layer, and the 553 lines now part as 421 of the AI
+engine, 87 of the framework, 27 to be parted (piece 123, the tree of
+a project), 10 of the framework definition and 8 of the repository.
+What was decided beyond the map stands in the brief (0.7, The
+boundary): the mechanism of review in the AI engine in all three
+kinds, the step of consent in the AI engine, which artefacts there
+are the framework's. Roles and prime directive 2 stay the framework's
+by his word of 2026-11-15. On the way Claude proposed to move eight
+pieces against that word without having read the map's column of
+impact, where it stands with its reason; they were judged again once
+it was read, and a sentence on reading that column before a row is
+put to the principal is proposed for the map's specification. The
+principal's idea of that day, not decided, a variant for step 4:
+whether the forge must be parted at all, or CLAUDE.md be put
+together for a session by a script from the modules a project names,
+short for a simple project. Verified that day on the documentation
+of Claude Code: a CLAUDE.md of a subdirectory loads once a file
+there is read or written; an included file loads with the file that
+includes it; the root CLAUDE.md is read again from disk after a
+compaction; no hook changes which instruction files load; whether
+the hook of a session's start runs before CLAUDE.md is loaded is not
+said. Claude's view, his own: the script is not to be built, since
+the one file on disk is seen by every session and every isolated
+agent, and the idea is the second of the ways scored
+(`work/ways-scoring.md`), which the project's own CLAUDE.md can
+carry by including the files of its kind; it parts nothing that the
+map does not part already. By the map, of the 267 lines that are to
+stay always loaded 186 are the AI engine's: a project of the forge
+would save nothing, both layers being needed, a project of another
+kind about eighty lines; and 81 of the 267 need not hold in every
+message. Open now: the layers of the mechanisms, which the principal
+has not judged, among them whether the contracts of the critic and
+the challenger name the chain; the cut of piece 123; the wording of
+the AI engine's sentences that lean on the framework's, Roles and
+the word principal. Next: step 2 itself, first the trial whether an
+isolated agent sees an included file, then the cut on a branch.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

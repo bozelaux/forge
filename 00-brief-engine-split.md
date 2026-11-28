@@ -2,7 +2,7 @@
 project: forge
 title: The engine split, the base under the forge and what a user makes for himself
 author: PCHe
-version: 0.6
+version: 0.7
 status: draft
 ---
 
@@ -133,14 +133,26 @@ up. The AI engine is the mechanics: the history made, the ledger
 counted, git looked into so that nothing tangles, speech put so that
 the verdict line can answer it. It gives functions and forces no
 conduct, since a project may be anything, a budget or an analysis of
-network logs. The framework is the logic: how the conversation runs,
-what is to be drawn out, that there is an artefact. The check is the
-AI engine's, the critic and the challenger the framework's (my word
-of 2026-11-15).
+network logs. The one conduct it carries is the step of consent,
+because its own commands call on it by name: what needs my word
+arrives as one step and runs on that word (my word of 2026-11-28).
+The framework is the logic: how the conversation runs, what is to be
+drawn out, which artefacts there are; that an artefact has a
+definition and a template is the AI engine's mechanism.
+
+The mechanism of review is the AI engine's in all three kinds, the
+critic, the challenger and the check: one shape, and no framework
+goes without review. The concrete lenses, personas and checks are
+the framework's (my word of 2026-11-28, in place of that of
+2026-11-15, which gave the AI engine the check alone). (remark: the
+checks that guard the AI engine's own mechanics, the one a save runs
+among them, are not judged yet.)
 
 The whole sorted piece by piece is the map, `work/engine-map.xlsx`:
-CLAUDE.md in 215 pieces and the rest of the tree in 108 mechanisms,
-each with where it would go, a proposal until I have judged it.
+CLAUDE.md piece by piece and the rest of the tree mechanism by
+mechanism, each with where it would go. The layer of every piece of
+CLAUDE.md that stands I judged on 2026-11-28; everything else in the
+map is a proposal until I have judged it.
 Where the boundary runs today: clean in the agents, the templates
 and most skills and scripts; through CLAUDE.md, the three scripts
 that know the chain by name (ledger, check, migrate), the forge

@@ -62,6 +62,29 @@ nothing this thread does not hold. Open as before: the one table of
 rules for how each type is created, and the types other than an
 artefact of the chain.
 
+2026-11-28: the next of the types is wanted, the principal's word of
+that day: a command by which a new reviewer is added, a lens of the
+critic, a persona of the challenger or a check, to be made once the
+round on the division of CLAUDE.md is saved. It follows from what he
+decided that day in the walkthrough over the engine map (brief
+`00-brief-engine-split.md` 0.7, The boundary): the mechanism of
+review is the AI engine's in all three kinds and the concrete
+lenses, personas and checks the framework's, so the command that
+adds one belongs to the AI engine, and the author of a framework is
+to reach for it with ease. What stands today: the three skeletons
+`templates/critic-definition.md`, `templates/challenger-definition.md`
+and `templates/check-definition.md`; the rule of CLAUDE.md, Isolated
+reviewers, that a new one is born only by the principal's decision
+and only where what it finds genuinely differs; and `/new-artefact`,
+which adds a persona only beside a new artefact. No command adds a
+reviewer by itself. Claude's view, his own: one command for the
+three kinds and not three, since they share one shape, a contract
+and an agent file with its Lens, and differ by the skeleton alone.
+Open as before: the one table of rules for how each type is created,
+and the types other than an artefact of the chain and a reviewer.
+Next, by the forge's own order: the position in the intent, then the
+command.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
