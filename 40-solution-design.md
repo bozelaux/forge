@@ -1,5 +1,5 @@
 ---
-version: 0.86
+version: 0.87
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -253,7 +253,7 @@ boundary kept by hand or an order of work.
   `docs/README.md`.
 - **SOL.0150 The first run.** `/setup` fills `CLAUDE.local.md` from its
   template and creates `.claude/settings.local.json` with the session
-  model. It closes with the git identity: it asks for the hosts the user
+  model, and offers the forge's status line once (SOL.1030). It closes with the git identity: it asks for the hosts the user
   pushes to and a name and an e-mail for each, and offers to write them
   through `scripts/forge-config.py`: per host `--identity`, the two
   `includeIf` stanzas written by `git config --global` into the file git
@@ -277,6 +277,25 @@ boundary kept by hand or an order of work.
   moves with HOME on a domain machine; against `GIT_CONFIG_GLOBAL` set by
   `/setup` (a change to the user's system) and the registration per
   repository (it reverses SOL.0740) (THR.0720). Built 2026-10-23.
+- **SOL.1030 The status line.** `scripts/forge-statusline.py` is run
+  by Claude Code at every refresh with the session's JSON on stdin and
+  prints the two lines its header names. The project and the thread
+  come from the `/forge` and `/thread` commands the user typed, as the
+  session's transcript holds them, read from where the last refresh
+  stopped; the threads through `forge_docs.thread_files`, git through
+  `forge_repos`; its caches lie in the system temp directory. `--on`
+  and `--off` write the `statusLine` key of the engine's
+  `.claude/settings.local.json`, or of the file `--settings` names,
+  and leave every other key; a status line of the user's own is left
+  and said, replaced with `--replace` only and said back. `/setup`
+  offers `--on` once; a request in words runs the same command.
+  Tests: `tests/test_forge_statusline.py`. Realises: POS.2090.
+  Choice: the transcript read, against a hook writing the project per
+  session (a second mechanism in the settings) and against a step in
+  every command (the same step in many skills, the session's ID not
+  known to Claude); the commands typed only, against the paths of the
+  scripts Claude runs, for a first version (THR.0970). Built
+  2026-11-29.
   Where: `.claude/skills/setup/SKILL.md`,
   `scripts/forge-config.py`, `templates/CLAUDE.local.md`,
   `.claude/settings.local.json`, `scripts/forge-status.py`.

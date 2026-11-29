@@ -1,5 +1,5 @@
 ---
-version: 7.23
+version: 7.24
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2871,6 +2871,24 @@ position that already stands elsewhere.
   `/init` generates a CLAUDE.md, and the collision would send a newcomer
   to exactly the wrong action at the most sensitive moment. Decided
   2026-09-01.
+- **POS.2090 The forge offers a status line; nobody is given one.**
+  A status line is each user's own: whoever has one keeps it, and
+  whoever wants none has none. The forge offers its own as a default
+  for whoever wants it, one that says where a session is and what is
+  unsaved: the project last named in `/forge` or `/thread` and the
+  session's name, the thread taken up or else the count of the
+  project's open threads, the model, the context, the prompt cache
+  and the limits; then the engine, the forge's own project and the
+  projects with something unsaved. `/setup` offers it once, and
+  whoever wants it later asks for it in a word; either way it is
+  switched on, and off, in the user's own settings on his word, over
+  a status line he already has only when he says so; it never stands
+  in the shared settings. It reads what the documents, git and the
+  commands the user typed say, and writes nothing; whatever it cannot
+  read it leaves out, and the line stands. Why: with several
+  terminals open on one engine, nothing told one session from
+  another, the tab titles being the terminal's (THR.0970). Decided
+  2026-11-29.
 - **POS.1060** A project arrives through the scripts-only door.
   `/import-project <git-url>` brings an existing project into the forge:
   it brings the repository in through the scripts-only door (POS.0550)
