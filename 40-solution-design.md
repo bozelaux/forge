@@ -1,5 +1,5 @@
 ---
-version: 0.89
+version: 0.90
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -1161,7 +1161,9 @@ boundary kept by hand or an order of work.
   not say, `made: mirrored | derived` with the evidence for a derived
   page, and the state new / regenerate / keep / remove. The writer
   `docs-writer` makes one page from its entry alone, handed to it as a
-  task file in the engine's `tmp/` that it reads first, in the fixed
+  task file in the engine's `tmp/` that it reads first and that carries
+  the links of the page ready to copy, their paths computed by
+  `docs-state.py`, in the fixed
   page shape of its definition with one outline per kind of page (a
   how-to, an add page, an artefact page, a concept page, a roster page)
   and the version the page was made for in its front-matter, on a faster

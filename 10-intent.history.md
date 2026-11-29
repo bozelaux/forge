@@ -1053,3 +1053,4 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 7.26 | PCHe | FND.5170 | closed | resolved: /new-reviewer in the list of POS.1090 (intent 7.26)
 - 2026-11-29 | 7.26 | PCHe | FND.5180 | closed | resolved: POS.1420 cites TBC.0020 of the solution design (intent 7.26)
 - 2026-11-29 | 7.26 | PCHe | FND.5190 | closed | resolved: the comment of Making in templates/work.md names the output: line
+- 2026-11-29 | 7.26 | PCHe | the operating layer | changed | docs-state.py writes the links of a task ready to copy; tests/test_docs_state_links.py, 342 passed (SOL.0460)

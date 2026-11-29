@@ -384,3 +384,4 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 0.89 | PCHe | SOL.0150 | changed | its Where back at its end, parted from it when SOL.1030 was inserted at 0.87 (FND.5210)
 - 2026-11-29 | 0.89 | PCHe | SOL.1030 | changed | a Where of its own in place of that of SOL.0150 (FND.5210) | Was: Where: `.claude/skills/setup/SKILL.md`, `scripts/forge-config.py`, `templates/CLAUDE.local.md`, `.claude/settings.local.json`, `scripts/forge-status.py`.
 - 2026-11-29 | 0.89 | PCHe | FND.5210 | closed | resolved: the Where of SOL.0150 back at its end, SOL.1030 with its own (the project check at the release of 2026-11-29, under --auto)
+- 2026-11-29 | 0.90 | PCHe | SOL.0460 | changed | the links of a page computed by the script and not by the writer, who has no tool to run or to edit and wrote two of them wrong in the run of 2026-11-29, so that docs/reference/templates.md failed the check twice | Was: handed to it as a task file in the engine's `tmp/` that it reads first,
