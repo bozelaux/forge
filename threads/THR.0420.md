@@ -36,6 +36,7 @@ derivations can live on the engine instead of each carrying a copy
 of the mechanics. Whether each derivation gets a brief of its own,
 and which is taken first, is undecided; nothing is scheduled.
 Opened 2026-09-26 from THR.0230 at the principal's direction.
+
 2026-09-28: the line against THR.0300 is drawn there (mechanism
 versus instance, the test on CLAUDE.md). Without it a user's local
 additions grow into a derivation, and the one tool that does

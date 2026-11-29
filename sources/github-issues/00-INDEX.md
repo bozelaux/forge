@@ -91,3 +91,11 @@ ingests it, each file immutable from its registration (POS.0180).
 - **Form:** text
 - **Role:** the report from which the missing login of the per-run profile is worked.
 - **Use for:** how the failure shows and how the reporter isolated it; where he found the login files and what the profile holds; his two suggestions; the versions and the system it was seen on.
+
+### `discussion-22-renumbered-finding-closed-record.md`
+- **What:** GitHub discussion #22 (Ideas), "A renumbered finding's old `closed` record resolves another finding of the same number": POS.0220 gives the younger of two items with one number a new one, with a `changed` record and its `Was`, and POS.1790 keeps the records of both sides of a merge under their own numbers; together they leave a case open for an item whose state the ledger reads from its newest record (a finding, a challenge, a brief's mining state): the side merged second carries a `closed` record under the old number, which after the merge is the newest one for the other side's finding of that number, so that the ledger shows that finding resolved by a resolution not its own and the renumbered one open; met at the porting of a branch onto `main` (forge intent 7.26), where FND.4390, FND.4410, FND.4440 and FND.4450 read the branch's resolutions, and settled there by restating records, one `closed` record for each renumbered finding under its new number and one for each of `main`'s findings giving back its own resolution; proposed, that POS.0220 say this step itself, so that whoever settles a clash does it as part of the renumbering and not only when a check notices.
+- **Origin:** https://github.com/pche-broken-artist/forge-of-thought/discussions/22, opened by a visitor on 2026-11-29; downloaded without comments on 2026-11-29.
+- **Date:** 2026-11-29, from the content
+- **Form:** text
+- **Role:** *(inferred)* the report that a `closed` record left under an old number shadows the state of another finding after a merge, and the proposal that POS.0220 carry the restating of the records of state as a step of the renumbering.
+- **Use for:** how the case arises from POS.0220 and POS.1790 together; the four findings it was met on and how it was settled; the step proposed for POS.0220, to judge when the discussion is answered.

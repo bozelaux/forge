@@ -381,10 +381,15 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 0.88 | PCHe | SOL.1040 | created
 - 2026-11-29 | 0.88 | PCHe | SOL.1040 | changed | the public folder of articles, realising POS.1540 as changed at intent 7.25 on the principal's word of 2026-11-29
 - 2026-11-29 | 0.88 | PCHe | FND.5150 | closed | resolved: the created record of SOL.1040 cut to its shape and its reason carried as a changed record (the light check of 2026-11-29)
+- 2026-11-29 | 0.89 | PCHe | SOL.0150 | changed | its Where back at its end, parted from it when SOL.1030 was inserted at 0.87 (FND.5210)
+- 2026-11-29 | 0.89 | PCHe | SOL.1030 | changed | a Where of its own in place of that of SOL.0150 (FND.5210) | Was: Where: `.claude/skills/setup/SKILL.md`, `scripts/forge-config.py`, `templates/CLAUDE.local.md`, `.claude/settings.local.json`, `scripts/forge-status.py`.
+- 2026-11-29 | 0.89 | PCHe | FND.5210 | closed | resolved: the Where of SOL.0150 back at its end, SOL.1030 with its own (the project check at the release of 2026-11-29, under --auto)
+- 2026-11-29 | 0.90 | PCHe | SOL.0460 | changed | the links of a page computed by the script and not by the writer, who has no tool to run or to edit and wrote two of them wrong in the run of 2026-11-29, so that docs/reference/templates.md failed the check twice | Was: handed to it as a task file in the engine's `tmp/` that it reads first,
 - 2026-11-13 | 0.65 | PFL | SOL.0940 | created
-- 2026-11-13 | 0.65 | PFL | FND.4410 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.0940, design 0.65)
+- 2026-11-13 | 0.65 | PFL | FND.5360 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.0940, design 0.65)
 - 2026-11-25 | 0.66 | PFL | SOL.0940 | changed | the check of the SAD decided on the first SAD on real work: every mechanical slip of the draft found by hand, the light check seeing none (THR.0860) | Was: a check deferred to the first SAD (THR.0860).
 - 2026-11-25 | 0.67 | PFL | SOL.0940 | changed | the persona architecture-board for the SAD, its Principles section and the check of it: the architect persona challenges the choices a SAD only cites, and on the first SAD on real work nothing tried its inventory, its categories or the principles it answers to (POS.2080, intent 7.7) | Was: No persona and no lens of its own, since the architect persona and the essence lens hunt what a SAD can lack;
 - 2026-11-29 | 0.89 | PFL | the file | changed | the round of the SAD made on the branch feat/sad (design 0.65 to 0.67 of PFL) ported onto main at 0.88 as one version, the records of both sides keeping their numbers (POS.1790)
 - 2026-11-29 | 0.89 | PFL | SOL.1050 | changed | renumbered at the port of the branch of the SAD onto main: SOL.0940 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: SOL.0940
-- 2026-11-29 | 0.89 | PFL | FND.5170 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.1050, design 0.65); its resolution recorded on the branch of the SAD under FND.4410, the number it had there
+- 2026-11-29 | 0.89 | PFL | FND.5360 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.1050, design 0.65); its resolution recorded on the branch of the SAD under FND.4410, the number it had there
+- 2026-11-30 | 0.91 | PFL | the file | changed | main at 0.90 merged into the round of the SAD at 0.89, both having taken 0.89, the records of both sides keeping their numbers (POS.1790)

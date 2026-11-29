@@ -919,7 +919,36 @@ verdict on the whole ID, the rest a `changed` record of the history
 - **Verdict:** FND.5000 parked until the writer's definition or the documentation contract is next changed
 - **Date:** 2026-11-17
 
-## DEC.0560 — The positions of the SAD written before the pass of THR.0640
+## DEC.0560 — The research bundle of 2026-11-21 stands as recorded
+- **Decision:** The outside reports, one of them in Czech, and the
+  comparison, placed in the bundle after its synthesis, and the lines
+  written into its head with them, are accepted as they stand; no file
+  is translated, moved or rewritten. The general rule is THR.0940's and
+  this decision settles none of it.
+- **Reason:** Placed on the principal's word and said openly in the
+  bundle's Deviations; a report kept word for word loses its worth as
+  evidence when translated.
+- **Verdict:** FND.5220 rejected
+- **Date:** 2026-11-29
+
+## DEC.0570 — The token counter offered in pull request #21 is not taken into the engine
+- **Decision:** The pull request "Add the token counter as a proof of
+  concept" (#21, 2026-11-29) is declined whole and closed. The two
+  weaknesses of the engine's own scripts found while it was read are
+  mended in the engine: the encoding in which hook-git.py reads its
+  input and the optional locks of git_out (commit bfd8bed).
+- **Reason:** The principal's word of 2026-11-29: the forge is already a
+  complex system and the counter adds to it, and the benefit is not seen
+  in proportion to how demanding the implementation is. It brings six
+  scripts of 1250 lines, a hook on every prompt, a state and locks of
+  its own and a wrapper around the status line. Weighed against it: the
+  announcement of a level and the count of compactions, which the
+  forge's status line (POS.2090) does not have; the share of the context
+  and the use of the subscription's limits it already shows. The answer
+  stands in discussion #20.
+- **Date:** 2026-11-29
+
+## DEC.0590 — The positions of the SAD written before the pass of THR.0640
 - **Decision:** The round mining `00-brief-sad.md` writes its
   positions, rejection and facts before the pass of THR.0640, an
   exception to DEC.0440; the pass stays the next round on the intent
@@ -931,7 +960,7 @@ verdict on the whole ID, the rest a `changed` record of the history
   conversation until a round of its own risks losing it.
 - **Date:** 2026-11-12
 
-## DEC.0570 — The checks of 2026-11-13 filed redacted
+## DEC.0600 — The checks of 2026-11-13 filed redacted
 - **Decision:** The reports of `/check engine` and `/check light` of
   2026-11-13 are filed with the absolute paths of the contributor's
   machine made relative to the repository and the name of an instance

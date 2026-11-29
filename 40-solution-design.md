@@ -1,5 +1,5 @@
 ---
-version: 0.89
+version: 0.91
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -278,6 +278,9 @@ boundary kept by hand or an order of work.
   moves with HOME on a domain machine; against `GIT_CONFIG_GLOBAL` set by
   `/setup` (a change to the user's system) and the registration per
   repository (it reverses SOL.0740) (THR.0720). Built 2026-10-23.
+  Where: `.claude/skills/setup/SKILL.md`,
+  `scripts/forge-config.py`, `templates/CLAUDE.local.md`,
+  `.claude/settings.local.json`, `scripts/forge-status.py`.
 - **SOL.1030 The status line.** `scripts/forge-statusline.py` is run
   by Claude Code at every refresh with the session's JSON on stdin and
   prints the two lines its header names. The project and the thread
@@ -297,9 +300,9 @@ boundary kept by hand or an order of work.
   known to Claude); the commands typed only, against the paths of the
   scripts Claude runs, for a first version (THR.0970). Built
   2026-11-29.
-  Where: `.claude/skills/setup/SKILL.md`,
-  `scripts/forge-config.py`, `templates/CLAUDE.local.md`,
-  `.claude/settings.local.json`, `scripts/forge-status.py`.
+  Where: `scripts/forge-statusline.py`,
+  `tests/test_forge_statusline.py`, `.claude/skills/setup/SKILL.md`,
+  `.claude/settings.local.json`.
 - **SOL.0160 A project is born or brought in.** `/new-project` scaffolds
   a project by its kind from `templates/`, asks for the founding brief
   and hands it to the procedure of `/forge brief`, which creates
@@ -1188,7 +1191,9 @@ boundary kept by hand or an order of work.
   not say, `made: mirrored | derived` with the evidence for a derived
   page, and the state new / regenerate / keep / remove. The writer
   `docs-writer` makes one page from its entry alone, handed to it as a
-  task file in the engine's `tmp/` that it reads first, in the fixed
+  task file in the engine's `tmp/` that it reads first and that carries
+  the links of the page ready to copy, their paths computed by
+  `docs-state.py`, in the fixed
   page shape of its definition with one outline per kind of page (a
   how-to, an add page, an artefact page, a concept page, a roster page)
   and the version the page was made for in its front-matter, on a faster

@@ -13,7 +13,7 @@ the forge holds is the integrator's word. Proposed to the integrator:
 the merge of a pull request is the adoption of its rounds as the
 forge's; what the integrator does not hold he changes or reverts before
 the merge; the handle in the history says who proposed and decided each
-change. The first case: intent 7.2 to 7.5 with DEC.0560, DEC.0570,
+change. The first case: intent 7.2 to 7.5 with DEC.0590, DEC.0600,
 DEC.0580 and the threads THR.0980, THR.0990 and this one, the round of
 PFL on the branch of the SAD, not yet seen by the integrator. For his
 word at that merge as well: whether the pass of THR.0640 comes before it
@@ -38,7 +38,7 @@ and design 0.89, its numbers renumbered where main had taken them
 2026-11-10 and the thread closed there, before the positions of the
 SAD were written; the question of CHL.0810 is answered by the
 integrator's own round, and POS.2100 to POS.2160 stood outside that
-pass (DEC.0560). Open for the integrator's word at the merge: the
+pass (DEC.0590). Open for the integrator's word at the merge: the
 adoption of the rounds of intent 7.2 to 7.7 and design 0.65 to 0.67,
 ported as 7.26 and 0.89.
 
