@@ -930,3 +930,20 @@ verdict on the whole ID, the rest a `changed` record of the history
   evidence when translated.
 - **Verdict:** FND.5220 rejected
 - **Date:** 2026-11-29
+
+## DEC.0570 — The token counter offered in pull request #21 is not taken into the engine
+- **Decision:** The pull request "Add the token counter as a proof of
+  concept" (#21, 2026-11-29) is declined whole and closed. The two
+  weaknesses of the engine's own scripts found while it was read are
+  mended in the engine: the encoding in which hook-git.py reads its
+  input and the optional locks of git_out (commit bfd8bed).
+- **Reason:** The principal's word of 2026-11-29: the forge is already a
+  complex system and the counter adds to it, and the benefit is not seen
+  in proportion to how demanding the implementation is. It brings six
+  scripts of 1250 lines, a hook on every prompt, a state and locks of
+  its own and a wrapper around the status line. Weighed against it: the
+  announcement of a level and the count of compactions, which the
+  forge's status line (POS.2090) does not have; the share of the context
+  and the use of the subscription's limits it already shows. The answer
+  stands in discussion #20.
+- **Date:** 2026-11-29

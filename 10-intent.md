@@ -1,5 +1,5 @@
 ---
-version: 7.26
+version: 7.27
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1145,11 +1145,18 @@ position that already stands elsewhere.
   takes the next free number of the merged state (POS.1790); where the
   histories do not decide, the principal's word. The ledger script
   reports the clash (POS.1640) and writes nothing: the renumbering is a
-  write into the artefacts, Claude's with the principal. A finding of a
-  filed report that clashes is renumbered in the report itself, the one
-  exception to the report's immutability, with the same `changed`
-  record: the ID lives in the report's heading and the ledger reads it
-  there, so a record alone would leave two numbers standing (DEC.0430).
+  write into the artefacts, Claude's with the principal. A finding or a
+  challenge that clashes is renumbered wherever the ledger reads its
+  state: in the heading of every report that names it, in the subject of
+  its `closed` record and in the ID of its Verdict line; of a line that
+  settles several items, its ID alone. This is the one exception to the
+  immutability of a report, a record and a decision: nothing but the
+  number changes, and the same `changed` record says it with `Was`. Why:
+  the ledger finds the state by the number alone, so that a `closed`
+  record or a Verdict left under the old number would settle the other
+  item, which may be open; a restating record could not give that one
+  its state back (DEC.0430;
+  `sources/github-issues/discussion-22-renumbered-finding-closed-record.md`).
   Items may move between groups freely. Groups are plain headings with
   no IDs, no metadata and no lifecycle; depth is capped at two levels.
   An ID keeps four digits as long as the number fits and takes a fifth
@@ -1158,7 +1165,7 @@ position that already stands elsewhere.
   prefix has 99 hundreds, numbered in tens with a new group at each
   hundred, so a prefix may outgrow four digits on use alone, and the
   widening costs nothing kept. Two letters are allowed: BR and UC of the
-  BRD had two (POS.1830), US joined them. Present shape 2026-11-08
+  BRD had two (POS.1830), US joined them. Present shape 2026-11-29
   (REJ.0370, DEC.0430).
 - **POS.0230** Prefix vocabulary, aligned with the group BRD standard
   where an equivalent exists: REQ, OOS, CON, ASM, DEL, TBC, SCR in the
