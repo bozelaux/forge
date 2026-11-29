@@ -1153,3 +1153,8 @@ word `<file> | changed | state: by hand`.
 - 2026-11-30 | 7.28 | PFL | FND.5440 | changed | renumbered at the merge of main at 7.27: FND.5250 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: FND.5250
 - 2026-11-30 | 7.28 | PFL | DEC.0590 | changed | renumbered at the merge of main at 7.27: DEC.0560 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: DEC.0560
 - 2026-11-30 | 7.28 | PFL | DEC.0600 | changed | renumbered at the merge of main at 7.27: DEC.0570 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: DEC.0570
+- 2026-11-30 | 7.28 | PFL | 00-brief-sad.md | changed | mined: mined, the brief 0.1 mined into intent 7.3: POS.2100 to POS.2160, FCT.0010 to FCT.0030, REJ.0590 born, written before the pass of THR.0640 by DEC.0590; restated after the merge of main at 7.27 with the numbers it has there (POS.0220)
+- 2026-11-30 | 7.28 | PFL | CHL.0840 | closed | accepted: the report filed redacted before filing (DEC.0600); restated after the merge of main at 7.27 with the numbers it has there (POS.0220)
+- 2026-11-30 | 7.28 | PFL | FND.4400 | closed | resolved: DEC.0590 carried in THR.1000; THR.0640, closed on main on 2026-11-10, keeps main's wording; restated after the merge of main at 7.27 with the numbers it has there (POS.0220)
+- 2026-11-30 | 7.28 | PFL | FND.5450 | closed | resolved: the state records of the brief sad, of CHL.0840 and of FND.4400 restated with DEC.0590 and DEC.0600 (intent 7.28)
+- 2026-11-30 | 7.28 | PFL | FND.5460 | closed | resolved: the origin of THR.1000 written from the project root

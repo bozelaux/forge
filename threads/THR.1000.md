@@ -1,7 +1,7 @@
 ---
 id: THR.1000
 concerns: intent
-origin: projects/forge/challenges/2026-11-13-challenge-cto-1327-15d1.md
+origin: challenges/2026-11-13-challenge-cto-1327-15d1.md
 owner: PFL
 priority: high
 status: open
