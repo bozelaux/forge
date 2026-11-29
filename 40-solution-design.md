@@ -1,5 +1,5 @@
 ---
-version: 0.88
+version: 0.89
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -812,6 +812,36 @@ boundary kept by hand or an order of work.
   `.claude/skills/recipe/genres/user-stories-export.md`,
   `templates/recipe-user-stories-export.md`, the scripts named above,
   CLAUDE.md (ID scheme).
+- **SOL.1050 The SAD.** The pair `states/sad.md` and `templates/sad.md`
+  in the shape of SOL.0120, one more definition the dispatcher reads
+  from disk; its items BB and INT, the scripts' pattern of two or three
+  letters taking them, the ledger's report of an ID defined twice
+  widened to an item whose bold carries its name (check engine of
+  2026-11-13); the recipe genre `sad-impact` with its skeleton
+  `templates/recipe-sad-impact.md`, which renders every building block
+  and interface with its category and effect and marks what is missing;
+  the critic's contract calibrated so that an element cited from above
+  is no defect. Built 2026-11-13 by `/new-artefact`, handed over, from
+  the brief `sad` mined into the positions first; not yet tried on real
+  work. Realises: POS.2100, POS.2110, POS.2120, POS.2130, POS.2140,
+  POS.2150, POS.2160, POS.0230, POS.0770. Choice: the SAD as an artefact
+  against a category on SOL with a render (POS.2100); the cost the pair,
+  the genre and the passes of POS.2140. A persona of its own,
+  `architecture-board`, the board that approves a SAD, since the
+  architect persona challenges the choices a SAD only cites, and on the
+  first SAD on real work nothing tried its inventory, its categories or
+  the principles it answers to (POS.2150); no lens of its own, the
+  essence lens hunting its drift; the check `check-sad`, decided on the first SAD on real
+  work, where every mechanical slip of the draft was found by hand and
+  the light check saw none (THR.0990). The impact as
+  a genre against a recipe each project composes, so that the first view
+  of every SAD keeps its guarantees; the cost is one more genre. Where:
+  `.claude/skills/forge/states/sad.md`, `templates/sad.md`,
+  `.claude/skills/recipe/genres/sad-impact.md`,
+  `templates/recipe-sad-impact.md`, `.claude/agents/check-sad.md`,
+  `.claude/agents/challenger-architecture-board.md`,
+  `.claude/skills/critic-contract/SKILL.md`, `scripts/forge-ledger.py`,
+  `tests/test_forge_ledger.py`, CLAUDE.md (ID scheme).
 
 ### The reviewers
 - **SOL.0300 Contracts and agent files.** Each kind of reviewer owns one

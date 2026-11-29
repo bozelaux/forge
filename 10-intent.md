@@ -1,5 +1,5 @@
 ---
-version: 7.25
+version: 7.26
 status: draft
 project: forge
 audience: principal + Claude only
@@ -19,7 +19,7 @@ colleagues, or the principal's future self.
 
 The primary ambition is the full chain: from a raw idea all the way to a
 deck ready for realisation, growing layer by layer — assignment, then a
-BRD, then user stories, then solution design, up to
+BRD, then user stories, then solution design and the SAD, up to
 implementation-ready specification including integration. **The
 chain ends where the project needs it to:** below the intent a
 project takes the layers it needs, and many
@@ -298,9 +298,10 @@ position that already stands elsewhere.
   and a pointer. The definitions of today's chain are the state files of
   `.claude/skills/forge/states/`, listed nowhere else (POS.1080);
   POS.1330, POS.1340 and POS.1350, for the BRD POS.1800 with POS.1810 to
-  POS.1850, for the user stories POS.1990 with POS.2000 to POS.2020, and
-  for the solution design POS.1400 with POS.1420, say what each is to
-  achieve and why. Present shape 2026-10-02, from
+  POS.1850, for the user stories POS.1990 with POS.2000 to POS.2020,
+  for the solution design POS.1400 with POS.1420, and for the SAD
+  POS.2100 with POS.2110 to POS.2160, say what each is to achieve and
+  why. Present shape 2026-10-02, from
   `00-brief-elicitation.md`.
 - **POS.1320 A Map is a map of what must be found, not a
   questionnaire.** It names, in the artefact's own vocabulary, what
@@ -1116,6 +1117,84 @@ position that already stands elsewhere.
   mechanically is what the check finds; what a persona would hunt in
   stories, the business-analyst persona already hunts in the BRD above
   them. Present shape 2026-11-24.
+- **POS.2100 The SAD.** The SAD is an artefact of the chain: what one
+  solution is built from — its building blocks and interfaces, each
+  classified — and what that does to the architecture as it stands. The
+  classification is a judgement of its author, so it is composed, not
+  generated. It restates nothing of the layers above: an element a
+  solution design part, a requirement or a decision already holds is
+  cited by its ID, and the SAD adds only what is its own, the category
+  and the effect on the architecture as it stands; an element nothing
+  above holds is carried in full. Views for its readers are renders from
+  recipes, and the tailoring to what an organisation is used to lives in
+  the project's recipe, never in the engine. Chosen against a category
+  on the solution design's parts with the SAD as its render: a design
+  classifies only what it builds, while the SAD holds elements no part
+  holds, those used unchanged and the interfaces among them, and stands
+  where no design does yet; its views are renders from it. The kind is
+  untried: POS.2100 to POS.2160 are the shape the first SAD on real work
+  confirms or mends, the order of POS.1780 reversed by DEC.0560. Present
+  shape 2026-11-13, from `00-brief-sad.md` 0.1.
+- **POS.2110 The categories of an element.** Every element of a SAD
+  carries one category, its role in the change at hand: new — added by
+  this change; used — kept as it is; changed — altered by this change;
+  eliminated — taken out by this change. The lifecycle of an element
+  beyond this change is not the SAD's: an organisation keeps it in its
+  own repository, and a render may show it where a reader needs it.
+  Present shape 2026-11-12.
+- **POS.2120 An interface as an element.** An interface is an element of
+  the SAD of its own, beside the building blocks, and carries its own
+  category whatever the categories of the elements at its ends: a new
+  interface between two used systems is new. It names the element that
+  provides it and the elements that use it, and what crosses it. Its
+  fields are the SAD's definition's; no standard gives an interface a
+  shape of its own, so the forge finds it there. Present shape
+  2026-11-12.
+- **POS.2130 What the architects said binds from above.** What the
+  architects decide on the impact a SAD shows — that an element is kept,
+  is not changed, or goes — is substance, and enters the layer above the
+  SAD and the solution design as a position or a constraint,
+  intent-first. The solution design is bound by it through its own input
+  and never reads the SAD; the SAD shows the impact and binds nothing by
+  itself. Present shape 2026-11-12.
+- **POS.2140 The SAD before the design.** A SAD may be made before the
+  solution design, so that the architects can judge the impact of a
+  change before it is designed; its elements are then carried in full,
+  and a view of the impact for them is a render. What they decide on it
+  binds from above (POS.2130). When a layer the SAD draws on is born or
+  changes, the SAD is worked again: what that layer now holds is cited
+  by its ID, no longer carried. The SAD yields; the layer it draws on
+  never changes for its sake. A SAD that yields after its approval is a
+  change after approval: its version is not approved again until its
+  approver has judged the new impact (POS.2160), and what the architects
+  decided on the earlier one stays bound from above until they decide
+  otherwise (POS.2130). Present shape 2026-11-13.
+- **POS.2150 What else a SAD holds.** A SAD gathers the architecture
+  decisions made along the chain, wherever they were made, and makes
+  none of its own; it holds how the solution is deployed and operated,
+  as an architecture description does, and a render may leave that out
+  for a reader who does not need it. A light account of how the solution
+  is built, and the non-functional requirements a decision rests on,
+  stand in it as everything does: cited where a layer it draws on holds
+  them, carried only where none does. Where the organisation holds
+  principles its architecture must meet, given to the project as a
+  source, the SAD says of each how the solution meets it, or cites the
+  decision that trades it off against another, or the open question
+  that keeps it undecided; it states no principle of its own. Present
+  shape 2026-11-25.
+- **POS.2160 Who reads a SAD and who approves it.** A SAD is read by the
+  supplier, its developers among them, as the ground of what they build;
+  by analysts, as a source or a confirmation of their own work; by
+  operations. Each reads it through a render made for them. It is worked
+  by the principal of the project, as every layer of the chain is,
+  whoever brought the request; it is approved by an architect who holds
+  that role or by an architecture board, who is an approver and not a
+  reader of the usual kind. The approval is the instance's act, recorded
+  in `decisions.md` where the principal wants it kept, and the engine
+  carries no board and no procedure of one. A SAD stands in the project
+  whose chain it cites, worked by that chain's principal; a SAD over
+  another principal's chain is left out until a SAD on real work asks
+  for it. Present shape 2026-11-13.
 
 ### Structure and style of an assignment
 - **POS.0200** Structured items with stable IDs beat prose, even at very
@@ -1163,10 +1242,11 @@ position that already stands elsewhere.
 - **POS.0230** Prefix vocabulary, aligned with the group BRD standard
   where an equivalent exists: REQ, OOS, CON, ASM, DEL, TBC, SCR in the
   assignment; BR, UC, DEP, NFR with OOS, ASM, TBC, SCR in the BRD
-  (POS.1830); US with TBC in the user stories (POS.2010); POS, THR, REJ,
-  FCT in the intent; SOL and TBC in the solution design (POS.1420); ASM
-  and TBC in a work specification (POS.1520); FND, CHL, DEC internally.
-  No universal standard for prefixes exists; this is a house convention
+  (POS.1830); US with TBC in the user stories (POS.2010); BB, INT and
+  TBC in the SAD (POS.2100, POS.2120); POS, THR, REJ, FCT in the
+  intent; SOL and TBC in the solution design (POS.1420); ASM and TBC in
+  a work specification (POS.1520); FND, CHL, DEC internally. No
+  universal standard for prefixes exists; this is a house convention
   derived from the group's own. A fact (FCT) is what is the case —
   stated by the principal on his word, or by a source cited to its
   file; verification is never demanded. A position (POS) is what the
@@ -1185,12 +1265,13 @@ position that already stands elsewhere.
   TBC item with its owner, the questions of a story among them
   (POS.2010). Where a layer's definition says what an open question can
   keep the document from, estimation for a BRD, realisation for a
-  solution design, delivery for the user stories, the item says whether
-  it does by one mark, the same in every such layer; what done means
-  stays the definition's. A layer whose definition names nothing of the
-  kind carries no mark, the assignment and the work specification
-  today. What would close a question is said where that is more than its
-  owner's answer, in the solution design and the work specification.
+  solution design, delivery for the user stories, approval for a SAD,
+  the item says whether it does by one mark, the same in every such
+  layer; what done means stays the definition's. A layer whose
+  definition names nothing of the kind carries no mark, the
+  assignment and the work specification today. What would close a
+  question is said where that is more than its owner's answer, in
+  the solution design and the work specification.
   Reason: a mark worded per layer made the rule of Waiting on principal
   (POS.1620), the ledger's skeleton and its script name every layer's
   wording, and each new layer would have added its own; a field nothing
@@ -2088,7 +2169,8 @@ position that already stands elsewhere.
   render is turned into a PowerPoint file. The genre is named
   "presentation" rather than "deck" for company-wide legibility at
   rollout. The genres today: `presentation`, `readme`, `release-notes`,
-  `screenplay` (POS.1530) and `user-stories-export` (POS.1990).
+  `screenplay` (POS.1530), `user-stories-export` (POS.1990) and
+  `sad-impact` (POS.2140).
 - **POS.0830** The forge runs beyond Windows. `scripts/` is the only
   platform-bound layer, and its scripts are written to run unchanged on
   Linux and macOS. Instance facts are out of the scripts: no remote URL,
@@ -2910,9 +2992,27 @@ position that already stands elsewhere.
 
 ## Facts
 
-None: what this project rests on as fact is how Claude Code behaves,
-worked out by Claude; what Claude has worked out is never a FCT
-(POS.0230).
+- **FCT.0010 No standard owns the SAD.** ISO/IEC/IEEE 42010 prescribes
+  the kinds of element of an architecture description, not its content;
+  arc42 gives a content outline without a name for the document. TOGAF
+  10's Architecture Definition Document is, by secondary sources, a
+  deliverable signed off by its stakeholders and adapted to purpose; its
+  content list was not read. (the principal's word, `00-brief-sad.md`,
+  The world around it; found in
+  research/2026-11-10-sad-architecture-content/, cards 2 and 6)
+- **FCT.0020 The categories are not a standard's.** TOGAF 10 gives
+  Included, New, Eliminated in its gap analysis and new, retain,
+  transition, replace in its migration planning, both as examples;
+  ArchiMate leaves the kind of difference open; none has "changed". That
+  TOGAF keeps an interface inside a building block's specification is
+  known from secondary sources only. (the principal's word,
+  `00-brief-sad.md`, The world around it; found in
+  research/2026-11-10-sad-architecture-content/, cards 3, 4 and 7)
+- **FCT.0030 Tools assemble an architecture document.** The tools read
+  supply the inventory from a model and leave the decisions and the
+  rationale to a person; practitioners' reports beyond two were not
+  found. (the principal's word, `00-brief-sad.md`, The world around it;
+  found in research/2026-11-10-sad-architecture-content/, cards 10)
 
 ## Rejected directions
 
@@ -3231,6 +3331,12 @@ worked out by Claude; what Claude has worked out is never a FCT
   tool; a check would come after the commit or stop the save, and
   could read the length alone, never whether the subject says one
   thing (POS.2050).
+- **REJ.0590 The text of TOGAF 10 in the project's sources.** Rejected:
+  the licence of its evaluation copy, as the research of 2026-11-10
+  reports it, forbids use for training or developing generative AI
+  systems, and the forge's sources are read by one. What TOGAF says
+  enters as the principal's own word, from his own reading, never as its
+  text. Dropped 2026-11-12.
 
 ## Candidate structure for the layer below
 

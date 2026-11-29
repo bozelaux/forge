@@ -918,3 +918,42 @@ verdict on the whole ID, the rest a `changed` record of the history
   alters no page.
 - **Verdict:** FND.5000 parked until the writer's definition or the documentation contract is next changed
 - **Date:** 2026-11-17
+
+## DEC.0560 — The positions of the SAD written before the pass of THR.0640
+- **Decision:** The round mining `00-brief-sad.md` writes its
+  positions, rejection and facts before the pass of THR.0640, an
+  exception to DEC.0440; the pass stays the next round on the intent
+  and takes these positions in its scope.
+- **Reason:** DEC.0440 stops mechanism growing in the intent; the
+  positions of this round were cut by the test of POS.1390 at birth
+  (the file's number, the fields of an interface and the procedure of
+  approval left to the definition), and carrying a whole round in the
+  conversation until a round of its own risks losing it.
+- **Date:** 2026-11-12
+
+## DEC.0570 — The checks of 2026-11-13 filed redacted
+- **Decision:** The reports of `/check engine` and `/check light` of
+  2026-11-13 are filed with the absolute paths of the contributor's
+  machine made relative to the repository and the name of an instance
+  library replaced by `<library>` before filing, the redaction said in
+  their front-matter; the rest of their text as it came.
+- **Reason:** filed word for word it would add instance facts of the
+  kind THR.0980 holds open; not filed, the audit trail of an isolated
+  review would be a decision of the party it reviewed (CHL.0840). A
+  report not yet filed is redacted before, as `/ingest` redacts a
+  source before its registration (step 0), so nothing immutable is
+  touched.
+- **Date:** 2026-11-13
+
+## DEC.0580 — Where a project's content is kept is the instance's concern
+- **Decision:** CHL.0820 rejected: the forge takes no position on which
+  content of a project is sensitive; a SAD's system data is held as any
+  repository holds code.
+- **Reason:** where a project is kept and who sees it is the user's
+  choice under his organisation's rules, as for any repository, code
+  included; the forge pushes only to a remote the user set himself, and
+  the runs that send content out, the web queries of a reviewer and the
+  research on another engine, run only on the principal's word. The
+  word the challenge itself named as enough.
+- **Verdict:** CHL.0820 rejected
+- **Date:** 2026-11-13
