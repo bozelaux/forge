@@ -28,6 +28,7 @@ whether Claude Code's own user-level agents already serve. Opened
 third layer and taken back out on 2026-09-26 by the principal's
 correction, which also widened it from agents to everything a user
 writes for himself.
+
 2026-09-28, from `00-brief-elicitation.md`, material and nothing
 decided. The elicitation is to be user-definable like a check, and
 the boundary that says where to stop is mechanism versus instance.

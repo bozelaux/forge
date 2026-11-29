@@ -381,3 +381,6 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 0.88 | PCHe | SOL.1040 | created
 - 2026-11-29 | 0.88 | PCHe | SOL.1040 | changed | the public folder of articles, realising POS.1540 as changed at intent 7.25 on the principal's word of 2026-11-29
 - 2026-11-29 | 0.88 | PCHe | FND.5150 | closed | resolved: the created record of SOL.1040 cut to its shape and its reason carried as a changed record (the light check of 2026-11-29)
+- 2026-11-29 | 0.89 | PCHe | SOL.0150 | changed | its Where back at its end, parted from it when SOL.1030 was inserted at 0.87 (FND.5210)
+- 2026-11-29 | 0.89 | PCHe | SOL.1030 | changed | a Where of its own in place of that of SOL.0150 (FND.5210) | Was: Where: `.claude/skills/setup/SKILL.md`, `scripts/forge-config.py`, `templates/CLAUDE.local.md`, `.claude/settings.local.json`, `scripts/forge-status.py`.
+- 2026-11-29 | 0.89 | PCHe | FND.5210 | closed | resolved: the Where of SOL.0150 back at its end, SOL.1030 with its own (the project check at the release of 2026-11-29, under --auto)

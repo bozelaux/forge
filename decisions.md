@@ -918,3 +918,15 @@ verdict on the whole ID, the rest a `changed` record of the history
   alters no page.
 - **Verdict:** FND.5000 parked until the writer's definition or the documentation contract is next changed
 - **Date:** 2026-11-17
+
+## DEC.0560 — The research bundle of 2026-11-21 stands as recorded
+- **Decision:** The outside reports, one of them in Czech, and the
+  comparison, placed in the bundle after its synthesis, and the lines
+  written into its head with them, are accepted as they stand; no file
+  is translated, moved or rewritten. The general rule is THR.0940's and
+  this decision settles none of it.
+- **Reason:** Placed on the principal's word and said openly in the
+  bundle's Deviations; a report kept word for word loses its worth as
+  evidence when translated.
+- **Verdict:** FND.5220 rejected
+- **Date:** 2026-11-29

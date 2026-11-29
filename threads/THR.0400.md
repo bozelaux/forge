@@ -83,6 +83,22 @@ confirmed once is remembered and asks no more, which spoilt the first
 run. The hook composes an ask over the whole command since that test
 (saved at 2c7d723 and written into POS.1200 at 5.28). What the gate still owes: `pandoc`,
 `markitdown`, and the ask on writes into the repository.
+State 2026-11-29: the ask on writes is still owed, and a case for it.
+In one session Claude changed the intent, CLAUDE.md, three skills, four
+scripts and a filed check report through Python run in the shell, a
+heredoc that read a file, replaced text and wrote it back, in place of
+the Edit and Write tools. The principal had agreed to each write; the
+manner was Claude's own, and the per-prompt rule on commands of his own
+did not stop it, since each command was described before it ran. One
+report was written with its Windows paths garbled, backslashes read as
+escapes, and had to be written again; a second session's version bump
+was met only when an assert failed, after a record was already
+appended. What the case adds: a write into the repository from the
+shell is not seen by the principal as one change, and a gate that asks
+on such a command would have shown it. Open as before: how a command
+that writes a file is told from one that reads, which is a heuristic,
+and what Claude Code offers for it today, to be looked up and not
+assumed.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is

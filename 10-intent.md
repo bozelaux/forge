@@ -1,5 +1,5 @@
 ---
-version: 7.25
+version: 7.26
 status: draft
 project: forge
 audience: principal + Claude only
@@ -878,8 +878,8 @@ position that already stands elsewhere.
   part and names the file that realises it (POS.1400). The document
   holds what is designed, and why, against what, at what price, and how
   the parts fit. It is to be
-  kept true against what realises it by a check (THR.0520). When it is
-  complete is its definition's. Decided 2026-10-03.
+  kept true against what realises it by a check (TBC.0020 of the
+  solution design). When it is complete is its definition's. Decided 2026-10-03.
 - **POS.1520 A work product.** A project may make outputs that are
   neither artefacts nor renders: any result of Claude's work the
   principal asked for, a model, an analysis, a worked task, in whatever
@@ -2224,7 +2224,8 @@ position that already stands elsewhere.
   below. Every command, chain state and reviewer runs on the session
   model, so that the strongest model the forge runs on is a decision and
   never an accident of a pin that has aged. Speed is bought with
-  context, not with weaker models: `/render` generates in an isolated
+  context, not with weaker models, the exceptions aside: `/render`
+  generates in an isolated
   subagent that sees only the recipe and its inputs, never the working
   conversation — the same principle as the reviewers', applied to a
   mechanical job. Per-command pinning to a faster model is rejected for
@@ -2298,9 +2299,9 @@ position that already stands elsewhere.
   Claude is kept from the user's sensitive paths, and web access is
   approved by the user per domain. A command that writes, scaffolds,
   commits or regenerates — `/save`, `/release`, `/pull`, `/spinoff`,
-  `/setup`, `/new-project`, `/new-artefact`, `/import-project`,
-  `/ingest`, `/render`, `/publish`, `/document`, `/migrate` — starts on
-  the principal's word and never on Claude's judgement: the principal
+  `/setup`, `/new-project`, `/new-artefact`, `/new-reviewer`,
+  `/import-project`, `/ingest`, `/render`, `/publish`, `/document`,
+  `/migrate` — starts on the principal's word and never on Claude's judgement: the principal
   invokes it by slash, or asks in words and Claude invokes the skill
   itself, never its steps replayed by hand; the guard is conduct, Step
   by step (POS.1460), and the wall on git (POS.1200). The harness field
@@ -2318,7 +2319,7 @@ position that already stands elsewhere.
   by him and started on the principal's word (POS.0400, POS.1140,
   POS.1860), unguarded because the word is in the procedure. The
   composition of a recipe is the birth of a versioned document, a step
-  of its own in Step by step (POS.1460). Present shape 2026-11-08.
+  of its own in Step by step (POS.1460). Present shape 2026-11-29.
 - **POS.1140** Check runs on the reviewer mechanism — POS.0540 decided
   it, this is the shape. One command `/check <check> [slug]`, bare the
   roster; the roster open. The first checks, each owning one concern and

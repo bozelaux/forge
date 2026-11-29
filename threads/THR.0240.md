@@ -45,11 +45,13 @@ their skeletons, index fields and ledger columns restated by
 copy, sentences echoed inside CLAUDE.md and in skills, rosters
 written out by name. The report is not filed; a re-run of the check
 gives them again.
+
 2026-09-28: the elicitation per artefact (POS.1310) is the move of
 the rules of particular artefacts out of CLAUDE.md into their
 definitions. The brief's estimate is 43 to 53 lines fewer of 663
 in the always-on part, the state files growing by about as much;
 the line count is an effect, the proof is conduct (POS.1380).
+
 2026-10-02: the move is done, by walkthrough (intent 4.49). The
 eight low restatements, filed that day as findings of the check,
 are settled with it; one stays parked, FND.0650, the genre
