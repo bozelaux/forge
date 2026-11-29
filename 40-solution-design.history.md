@@ -375,3 +375,9 @@ word `<file> | changed | state: by hand`.
 - 2026-11-28 | 0.86 | PCHe | SOL.1020 | created
 - 2026-11-29 | 0.87 | PCHe | SOL.1030 | created
 - 2026-11-29 | 0.87 | PCHe | SOL.0150 | changed | the first run offers the forge's status line once (POS.2090, SOL.1030) | Was: /setup fills CLAUDE.local.md from its template and creates .claude/settings.local.json with the session model.
+- 2026-11-29 | 0.88 | PCHe | SOL.0600 | changed | check-light names opus, the one agent that does not inherit (POS.0930 at 7.25) | Was: The reviewer agents declare `model: inherit` explicitly.
+- 2026-11-29 | 0.88 | PCHe | SOL.0300 | changed | the one agent SOL.0600 names does not inherit | Was: Every agent declares `model: inherit` (SOL.0600).
+- 2026-11-29 | 0.88 | PCHe | the head | changed | the session model with the exceptions of SOL.0600 | Was: all on the one session model.
+- 2026-11-29 | 0.88 | PCHe | SOL.1040 | created
+- 2026-11-29 | 0.88 | PCHe | SOL.1040 | changed | the public folder of articles, realising POS.1540 as changed at intent 7.25 on the principal's word of 2026-11-29
+- 2026-11-29 | 0.88 | PCHe | FND.5150 | closed | resolved: the created record of SOL.1040 cut to its shape and its reason carried as a changed record (the light check of 2026-11-29)

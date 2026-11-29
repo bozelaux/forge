@@ -1,5 +1,5 @@
 ---
-version: 7.24
+version: 7.25
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1691,8 +1691,8 @@ position that already stands elsewhere.
   permitted door; the core rules apply in ordinary conversation too.
 - **POS.0530** This work is reasoning-heavy and token-light, so the
   strongest available model tier is the default — the session model,
-  chosen once, with no per-agent pins beyond the two exceptions
-  POS.0930 names.
+  chosen once, with no per-agent pins beyond the exceptions POS.0930
+  names.
 - **POS.0540** Mechanical conformance runs on the same mechanism as the
   critic and the challenger (POS.1120): its own contract skill, one
   agent per kind of check, a roster, a run by hand. Whether it is called
@@ -2220,7 +2220,7 @@ position that already stands elsewhere.
   definition that instance facts are not material and that an input
   is read from disk, and the generated files are scanned mechanically
   before they are kept.
-- **POS.0930** One model for the whole forge, with two exceptions named
+- **POS.0930** One model for the whole forge, with the exceptions named
   below. Every command, chain state and reviewer runs on the session
   model, so that the strongest model the forge runs on is a decision and
   never an accident of a pin that has aged. Speed is bought with
@@ -2246,7 +2246,12 @@ position that already stands elsewhere.
   for: a mirrored page leaves the model no room, so a mirrored page is
   written on a faster model and a derived page, like the planner, on the
   session model, the choice made mechanically by the page's entry, never
-  per run. Present shape 2026-10-09. A
+  per run. The third exception is the light check: it verifies
+  bookkeeping against the templates and the rules and runs at every
+  save, so it runs on Opus, named by an alias that does not age, where
+  every other check, the critic and the challengers stay on the session
+  model; the principal may ask for it on the session model at a run.
+  Present shape 2026-11-29. A
   second engine beside the session model (POS.1870, POS.1880) is no
   exception to this: it runs beside, never instead, the session model
   keeps every job of the forge, and the forge names the engine and
@@ -2619,28 +2624,34 @@ position that already stands elsewhere.
   README carries no example project. Present shape 2026-08-30 (from
   `00-brief-public-engine.md`).
 - **POS.1540 The engine hosts what a project shows in public.** A
-  project's recipe may send its format file out of the project into the
-  engine's repository by its `output:` path, into `docs/videos/`: the
-  engine, public on GitHub and served by GitHub Pages from `docs/`, is
-  the one public place of the principal's instance, while the project
+  project may send a file out of the project into the engine's
+  repository by an `output:` path: a recipe its format file, into
+  `docs/videos/`; a work specification its file, into `docs/articles/`.
+  The engine, public on GitHub and served by GitHub Pages from `docs/`,
+  is the one public place of the principal's instance, while the project
   that made the file stays where its sources require — a private
   repository, the company's GitLab. The engine carries the file only;
-  its recipe, its render, its provenance and its history stay in the
-  project, and whoever has the project regenerates it. A video kept for
-  the company names no `output:` and stays in the project's `renders/`.
-  What goes out is chosen in the recipe, video by video, and the file is
-  read by the principal before the engine is saved: that is the clearing
-  of a public version, one step. `docs/videos/` is flat, its files in
-  the order of their names, and foreign to `/document` and its checks,
-  which generate and verify the documentation around it and leave it
-  alone; one page of the folder plays its files and is kept current with
-  the folder by the forge, never by hand.
+  its recipe or its specification, its render, its provenance and its
+  history stay in the project, and whoever has the project makes it
+  again. A video kept for the company names no `output:` and stays in
+  the project's `renders/`. What goes out is chosen in the recipe or in
+  the specification, file by file, and the file is read by the principal
+  before the engine is saved: that is the clearing of a public version,
+  one step. Both folders are flat and foreign to `/document` and its
+  checks, which generate and verify the documentation around them and
+  leave them alone. The files of `docs/videos/` stand in the order of
+  their names; one page of the folder plays them and is kept current
+  with the folder by the forge, never by hand. An article is listed in
+  the documentation's index with its title and its opening paragraph, so
+  that the manual finds it for a question on why the forge works as it
+  does (POS.1190).
   Video files (`.mp4`) never enter the tree: they go out as assets of a
   release. GitHub Pages is switched on by the principal once, by hand,
   on `main` and `/docs`, the files served as they lie; the
   documentation keeps being read in
   the repository view as today. Sections and the order of a course:
-  THR.0660. The principal's word of 2026-10-14.
+  THR.0660. The principal's word of 2026-10-14; articles: his word of
+  2026-11-29.
 - **POS.0990** The public face. The engine lives at a public repository
   of the principal's, named `forge-of-thought` — the bare word "forge"
   is overloaded on every code host and says nothing in a search — under

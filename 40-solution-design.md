@@ -1,5 +1,5 @@
 ---
-version: 0.87
+version: 0.88
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -47,7 +47,8 @@ ledger, the records of the reviewers and the resources.
 
 Isolation is bought with subagents. A reviewer, a check and a render
 each run in a subagent that sees the files it is given and never the
-working conversation, all on the one session model.
+working conversation, on the one session model, but for the
+exceptions of SOL.0600.
 
 Git, the conversion of documents and the hook are scripts. The
 scripts are the door to a write of git; reading git is open, and the
@@ -831,7 +832,8 @@ boundary kept by hand or an order of work.
   `templates/check-definition.md` are the skeletons of a lens file. The
   check `engine` verifies that every skill an agent names exists, since
   a missing one is skipped silently. Every agent declares `model:
-  inherit` (SOL.0600). What a release offers of the reviewers is
+  inherit`, but for the one SOL.0600 names. What a release offers of
+  the reviewers is
   `.claude/skills/release/SKILL.md`. Regression, the FND sequence, the
   delta report, what is a finding of no lens and the critic's part in
   testability are the critic's contract's. The filing, the IDs and the
@@ -1252,6 +1254,22 @@ boundary kept by hand or an order of work.
   `.claude/agents/docs-planner.md`, `scripts/docs-index.py`,
   `scripts/docs-state.py`, `scripts/docs-check.py`,
   `scripts/md2video.py`.
+- **SOL.1040 The public folder of articles.** `docs/articles/` of the
+  engine holds the files work specifications send there by the
+  `output:` line of their `## Making`; `/work` copies the file there
+  when it makes it, and the file is scanned for instance facts as a
+  render is. `docs-index.py` adds a section Articles to the index:
+  each file's title linked, and its first paragraph as its line. The
+  planner, `docs-state.py` and `docs-check.py` read `docs/` without the
+  folder. `/man` reads an article by its headings first and then the
+  part that answers. Realises: POS.1540, POS.1190. Choice: the article
+  as it lies against a generated page of it, since a page would retell
+  it; the folder beside `docs/videos/` against the same folder, since
+  the player page lists every file of its own. Where:
+  `docs/articles/`, `.claude/skills/work/SKILL.md`,
+  `.claude/skills/man/SKILL.md`, `.claude/skills/document/SKILL.md`,
+  `.claude/agents/docs-planner.md`, `scripts/docs-index.py`,
+  `scripts/docs-check.py`.
 
 ### Persistence
 - **SOL.0500 The repositories.** The engine is one git repository,
@@ -1671,7 +1689,8 @@ boundary kept by hand or an order of work.
 
 ## Across the parts
 - **SOL.0600 One model.** The reviewer agents declare `model:
-  inherit` explicitly. The session model is chosen in
+  inherit` explicitly, but for `check-light`, which names `opus`
+  (POS.0930). The session model is chosen in
   `.claude/settings.local.json`, gitignored, which `/setup` creates.
   A command's `effort:` remains the lever for routine turns should
   one ever need it. The headless conversions behind `/publish`,
