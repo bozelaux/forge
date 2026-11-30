@@ -1,5 +1,5 @@
 ---
-version: 7.27
+version: 7.28
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2847,6 +2847,12 @@ position that already stands elsewhere.
   explicit word. Reason: the repository carries what the forge works
   with — text — and a binary nobody reads from git is weight without
   use; a binary that is used as a thing is kept because it is used.
+  A page behind a web address is taken the same way: the address in
+  the principal's command is his word for the download of that one
+  page, no link on it followed, and its extract is the source, cut to
+  the page's own content, since what a site puts around an article is
+  not the source and may carry personal matter of people the article
+  does not concern.
   From the run record of `health`:
   `/ingest` takes text pasted into the conversation as well as a file
   (P.10, G.04); before storing, personal matter — a named private
@@ -2866,7 +2872,7 @@ position that already stands elsewhere.
   in a new version a further file of a bundle of one origin, whose
   index says which is the newest and which it supersedes, so that
   every citation of the intent keeps pointing at the text it was made
-  from. Present shape 2026-11-01.
+  from. Present shape 2026-11-30.
 - **POS.1050** First run is one command. After cloning the engine,
   `/setup` prepares the instance: it fills the facts of the instance in
   an elicitation interview — the conversation language first, then who

@@ -1059,3 +1059,4 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | forge-ledger.py reports two findings or two challenges with one number, a heading with Known as being the same item named again; tests/test_forge_ledger.py, 345 passed (POS.1640, SOL.0680)
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | hook-git.py reads its input as UTF-8 whatever the system's encoding, so that a command is judged; git_out of forge_repos.py takes no optional lock (GIT_OPTIONAL_LOCKS=0); tests/test_hook_git.py and tests/test_git_scripts.py, 344 passed; saved in bfd8bed before this record
 - 2026-11-30 | 7.27 | PCHe | THR.0980 | created
+- 2026-11-30 | 7.28 | PCHe | POS.1040 | changed | /ingest takes a web address, the extract cut to the page's own content: the principal's word of 2026-11-30, tried that day on an article | Was: Present shape 2026-11-01.

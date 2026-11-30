@@ -1,5 +1,5 @@
 ---
-version: 0.90
+version: 0.91
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -509,8 +509,13 @@ boundary kept by hand or an order of work.
   the Date of its index entry. It runs `scripts/doc2md.py` file by file
   on every binary the principal chooses to convert, in bundles as well
   as for isolated files; the output is `sources/<slug>.md`, the source
-  itself. Realises: POS.0180, POS.1040. Choice: one script for every
-  conversion against ad-hoc parsing by the model. Where:
+  itself. Given a web address, `doc2md.py` downloads that one page by
+  Python's standard library into the engine's `tmp/` and converts it
+  like a file; the skill then cuts the extract to the page's own
+  content. Realises: POS.0180, POS.1040. Choice: one script for every
+  conversion against ad-hoc parsing by the model; the download in the
+  script against a download tool named in the skill, which could not
+  be tested and would be one more thing to install. Where:
   `.claude/skills/ingest/SKILL.md`, `scripts/doc2md.py`,
   `templates/ledger.md`.
 - **SOL.0230 The resource indexes.** `/ingest` and `/research` write the
