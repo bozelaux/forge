@@ -1058,3 +1058,4 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | CLAUDE.md, Versioning & status: the exception to immutability as POS.0220 has it at 7.27 | Was: The one exception is POS.0220's: a finding of a filed report that clashes is renumbered in the report itself, with its record.
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | forge-ledger.py reports two findings or two challenges with one number, a heading with Known as being the same item named again; tests/test_forge_ledger.py, 345 passed (POS.1640, SOL.0680)
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | hook-git.py reads its input as UTF-8 whatever the system's encoding, so that a command is judged; git_out of forge_repos.py takes no optional lock (GIT_OPTIONAL_LOCKS=0); tests/test_hook_git.py and tests/test_git_scripts.py, 344 passed; saved in bfd8bed before this record
+- 2026-11-30 | 7.27 | PCHe | THR.0980 | created
