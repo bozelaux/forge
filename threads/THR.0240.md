@@ -712,6 +712,36 @@ before `main`; the principal's word on the carrier of the rules of
 development; his verdict on the points of 2026-11-30; step 2 of the
 plan.
 
+2026-12-04, the same session, the recipes and the documentation: every
+recipe of every project on the machine was read for what it takes
+from CLAUDE.md. Eight take CLAUDE.md among their inputs, six of this
+project and two of another; one asked it for what moved, the names of
+the files of the chain: `recipes/contributing.md` is 0.14 and reads
+them in `.claude/reference/project-layout.md`. No other recipe asks
+for the tree of a project or of a library; the two genres were
+repointed with the move. The documentation was read and not run:
+`/document` runs on `main` only, so the pages follow the merge and
+cannot come before it, against what the paragraph above says. Nothing
+in the run fails: the section Repository layout still stands, so the
+input `CLAUDE.md#Repository layout` of seven entries of the map
+resolves, its content has changed and the script marks the seven pages
+to be regenerated. Four of them take from that section what is no
+longer there, the tree of a project or of a library:
+`docs/reference/repository-layout.md`, which mirrors it whole,
+`docs/reference/history-companion.md`,
+`docs/use/share-material-through-a-library.md` and
+`docs/about/projects-and-the-engine.md`. They come out whole only if
+the planner names the new file among their inputs, which its
+definition tells it to and which it did for the layout of the root in
+November; if it does not, the writer writes the page thinner and says
+so in its report, and `docs-check.py` does not see it. To look at, at
+the first run on `main`: the inputs of those four entries in the new
+map, before the writers are launched. Not done: the merge, by the
+principal's hand, and after it the documentation run. Open now: the
+merge; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
