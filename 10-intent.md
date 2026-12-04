@@ -1,5 +1,5 @@
 ---
-version: 7.28
+version: 7.29
 status: draft
 project: forge
 audience: principal + Claude only
@@ -2112,6 +2112,25 @@ position that already stands elsewhere.
   writing rule alone, and the documentation says so. How they are
   written and what they share is the solution design's (SOL.0620).
   Present shape 2026-11-07.
+- **POS.2100 A script is found through one page made from the scripts
+  themselves.** That the forge's script is used where it has one
+  (POS.1070) holds only as far as Claude knows, when a job arises,
+  that a script exists for it. What a script is for is therefore
+  written once, in the script itself, and gathered from there into one
+  page that nobody keeps by hand; Claude reads the page once in a
+  conversation, before he does anything else, and the per-prompt hook
+  tells him to (POS.1170). The page is read on demand and adds nothing
+  to what is always loaded (THR.0240): the hook carries the sentence
+  and the pointer, the page the listing. The reasons: a list kept by
+  hand goes stale; a tool named nowhere in what the model has read is
+  almost never used; and a file pointed at in words is opened only if
+  the model decides to, so the pointer is an order and not an offer
+  (`research/2026-12-04-making-a-set-of-scripts-findable-for-a-coding-agent.md`,
+  `research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`).
+  Judged by behaviour, as every rule the hook repeats: whether the
+  page once read is acted on late in a long conversation is seen in
+  use. How the page is made and held to the scripts is the solution
+  design's (SOL.1050). Decided 2026-12-04 (THR.0990).
 - **POS.0940** The engine does not know the projects. `git init` and the
   remote are the user's one-off act: `/new-project` and `/spinoff`
   create files only and never touch git, and a project starting "not

@@ -529,6 +529,31 @@ behaviour (THR.0600). Open now: the principal's verdict on each
 point, and the three unverified sentences checked on today's
 documentation, on his word, since that touches the network.
 
+2026-12-04: a fourth file of `.claude/reference/` is read on demand,
+and the first that no sentence of CLAUDE.md names: the index of the
+scripts, `.claude/reference/scripts.md`, made from the scripts'
+headers, which the per-prompt hook tells Claude to read once in a
+conversation before anything else (POS.2100, SOL.1050; the course and
+the trials stand in THR.0990). The listing imported into CLAUDE.md was
+weighed there and set aside by this thread's measure: it would load
+into every session and every reviewer's run. The hand-kept list of
+scripts left the layout of the engine's root for a pointer to the
+index, fifty lines of that file replaced by seven; CLAUDE.md is
+unchanged. For the
+measure of conduct: in fresh contexts the page was read first and the
+script used, the counts small; whether a page once read is acted on
+late in a long session, and whether the hook's sentence is followed
+there at all, is watched in use, the principal seeing it at the start
+of a session and after a compaction. The second research note of that
+day
+(`research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`)
+answers on the vendor's documentation two of the questions this thread
+left unverified, how an import and a hook at the start of a session
+load and what survives a compaction. Not done: the map
+(`work/engine-map.xlsx`) has no row for the lister and the page.
+Where the thread stands is unchanged: the principal's verdict on the
+points of 2026-11-30, then step 2 of the plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

@@ -1060,3 +1060,6 @@ word `<file> | changed | state: by hand`.
 - 2026-11-29 | 7.27 | PCHe | the operating layer | changed | hook-git.py reads its input as UTF-8 whatever the system's encoding, so that a command is judged; git_out of forge_repos.py takes no optional lock (GIT_OPTIONAL_LOCKS=0); tests/test_hook_git.py and tests/test_git_scripts.py, 344 passed; saved in bfd8bed before this record
 - 2026-11-30 | 7.27 | PCHe | THR.0980 | created
 - 2026-11-30 | 7.28 | PCHe | POS.1040 | changed | /ingest takes a web address, the extract cut to the page's own content: the principal's word of 2026-11-30, tried that day on an article | Was: Present shape 2026-11-01.
+- 2026-12-04 | 7.28 | PCHe | THR.0990 | created
+- 2026-12-04 | 7.29 | PCHe | POS.2100 | created
+- 2026-12-04 | 7.29 | PCHe | THR.0990 | closed | Closed 2026-12-04, the day it was opened: the way to a script built, tried and written, a script found through one page made from the headers of the scripts and read once in a conversation on the word of the per-prompt hook (POS.2100; SOL.1050, SOL.0620 and SOL.0030 of the solution design 0.92); the suite green at the closing, 366 passed

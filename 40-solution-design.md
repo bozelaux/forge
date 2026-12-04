@@ -1,5 +1,5 @@
 ---
-version: 0.91
+version: 0.92
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -124,14 +124,18 @@ boundary kept by hand or an order of work.
   verdict line that closes a proposition, and a pointer to
   `.claude/skills/walkthrough/SKILL.md` for the full shape when a
   walkthrough or an interview runs, and five lines of conduct, the
-  principal's rules, worded in `scripts/hook-walkthrough.py`. The hook's
+  principal's rules, worded in `scripts/hook-walkthrough.py`. The line
+  on the forge's scripts carries the pointer to their index,
+  `.claude/reference/scripts.md`, to be read where it is not in the
+  conversation yet, before anything else is done (SOL.1050). The hook's
   command is anchored at the project root: `.claude/settings.json`
   invokes it in exec form, `python` with
   `${CLAUDE_PROJECT_DIR}/scripts/hook-walkthrough.py` as its one
   argument. A relative path is resolved against the session's working
   directory, not the engine root; the placeholder always names the root
   the session started in, and the exec form hands the path to the
-  program without a shell. Realises: POS.1170, POS.0850. Choice: a hook
+  program without a shell. Realises: POS.1170, POS.0850, POS.2100.
+  Choice: a hook
   that repeats the rule against trusting text loaded once; the cost is
   that a hook is context and not enforcement. The gate that would
   enforce the lines of conduct is open, THR.0400, its git half built
@@ -457,8 +461,7 @@ boundary kept by hand or an order of work.
   not cloned here. Closing left out, the price an issue closed by
   hand on GitHub. Where: `.claude/skills/github/SKILL.md`,
   `scripts/forge-github.py`, `scripts/forge_repos.py`,
-  `tests/test_forge_github.py`, `.claude/reference/commands.md`,
-  `.claude/reference/repository-layout.md`.
+  `tests/test_forge_github.py`, `.claude/reference/commands.md`.
 
 ### The documents of a project
 - **SOL.0200 The history log.** A record is written as a list item, in
@@ -740,7 +743,7 @@ boundary kept by hand or an order of work.
   still fails; one record per call against a batch, the cost being many
   calls in a large round. Where: `scripts/forge-record.py`,
   `scripts/forge_docs.py`, `tests/test_forge_record.py`, `CLAUDE.md`
-  (Versioning & status), `.claude/reference/repository-layout.md`.
+  (Versioning & status).
 - **SOL.0960 The skill of threads.** `/thread [text | THR.NNNN]
   [slug]`, `.claude/skills/thread/SKILL.md`: bare, the open threads
   printed from the ledger; with a text, the birth, one draft of one or
@@ -1808,13 +1811,30 @@ boundary kept by hand or an order of work.
   with argument lists and never a shell, external tools (`git`,
   `markitdown`, `pandoc`, `claude`) resolved from PATH, colour only on a
   terminal, usage examples in the help free of Windows-specific paths.
-  Each script carries its help in its module docstring (synopsis, what
-  it does, what it needs, examples). What several scripts share lives in
+  Each script carries its help in its module docstring, its header, and
+  the header of a command has one shape. It opens `<name>.py - <what it
+  is for>`, the first sentence naming the jobs the script does and not
+  its way, since that sentence is the script's row in the index
+  (SOL.1050); then `SYNOPSIS`, with every option the parser takes,
+  `WHAT IT DOES`, opening with a line `Writes:` that says what the
+  script writes or `nothing`, so that reading is told from writing
+  before a script is run, `WHAT IT NEEDS`, and `EXAMPLES` last, any
+  further section between them; an example names no project of an
+  instance, and a header carries neither the way it came to be nor a
+  state that goes stale. The parser of a command is made by
+  `forge_tools.parser`, so that `--help` prints the header. The shape
+  is read by `scripts/forge-scripts.py`, which names every header out
+  of it, and held by a test over the engine's own `scripts/`
+  (`tests/test_forge_scripts.py`); whether a first sentence names every
+  job of its script and whether a `Writes:` line is true no program can
+  say, and that stays with the reader. The header of a module is free.
+  What several scripts share lives in
   one module beside them, imported by path: `forge_repos.py` (the engine
   root, the git check, the list of repositories a bare or a slug form
-  visits, running git) for the five git scripts, `forge_tools.py` (a
-  tool on PATH, resolving paths, the headless Claude Code run) for the
-  three conversions, `docs_map.py` (the reader of the documentation map)
+  visits, running git) for the five git scripts, `forge_tools.py` (the
+  parser, for every command that takes arguments; a tool on PATH,
+  resolving paths, the headless Claude Code run, for the three
+  conversions), `docs_map.py` (the reader of the documentation map)
   for the three documentation scripts, `forge_docs.py` (the
   front-matter, the records, the ledger tables, the index entries and
   the threads as the scripts read them) for forge-ledger, forge-migrate
@@ -1830,6 +1850,11 @@ boundary kept by hand or an order of work.
   in the Python spelling (`--tag`, `--engine`, `--recipe`,
   `--reference`, `--template`, `--page-size`, `-o`) against the
   PowerShell ones, since argparse is the convention of the language.
+  The header as the one place a script is described against a
+  description beside it, which goes stale; the line `Writes:` against
+  a header read whole to learn whether a script changes anything; the
+  shape held by a program and a test against a writing rule, since the
+  headers had drifted apart by 2026-12-04 (THR.0990).
   Portability is verified by the suite in CI on Linux and Windows
   (SOL.0900, POS.1960); the conversions are tested for their failure
   without the tool alone, the per-prompt hook not at all. A script
@@ -1838,6 +1863,46 @@ boundary kept by hand or an order of work.
   separator or an absolute path), `project_label` how a report names
   the target, `project_file` the name (POS.1950). Where:
   `scripts/`.
+- **SOL.1050 The way to a script.** `.claude/reference/scripts.md` is
+  the index of the scripts: one row per command, its name and the first
+  sentence of its header (SOL.0620), then the modules the commands
+  share, by name alone. `python scripts/forge-scripts.py --write` makes
+  the page from the headers and nobody edits it; it is written again in
+  the round that adds a script or changes a first sentence, and a test
+  of the engine fails where the page and the headers differ
+  (`tests/test_forge_scripts.py`). Run bare, the same script prints the
+  listing and names the headers out of shape below it; with a name it
+  prints the whole header of one script without running it, a hook's
+  too, which takes no `--help`. It reads the text of the scripts and
+  runs none. Claude comes to the page by the per-prompt hook, whose
+  line on the forge's scripts tells him to read it where it is not in
+  the conversation yet, before anything else is done (SOL.0030);
+  `CLAUDE.md` carries nothing of it, and the layout of the engine's
+  root (`.claude/reference/repository-layout.md`) names the page and
+  no longer lists the scripts. An isolated agent is not reached by the
+  hook; the reviewers and the documentation agents have no tool that
+  runs a script. Realises: POS.2100, POS.1070. Choice: a page made from
+  the headers against the list kept by hand in the layout, which could
+  not serve as an index and went stale. A page the hook points at
+  against the listing imported into `CLAUDE.md`, which every session
+  and every reviewer's run would carry (THR.0240); against a hook at
+  the start of a session that prints it, a program run at every start,
+  its output capped by the harness and summarised away at a compaction;
+  against a sentence in `CLAUDE.md` alone, the same pointer said once;
+  and against a local MCP server with the scripts as tools, by Claude's
+  estimate the strongest for finding and by far the largest build, the
+  next step if this one fails
+  (`research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`).
+  The page read as a file against the listing printed by a program,
+  which was run when asked for and never to find a script. The hook's
+  words "read it now, before you do anything else" against "before you
+  do a job by hand", which left to the reader whether a job is one. The
+  cost: a hook is context and not enforcement, the page is read by
+  Claude's own act, and whether it is acted on late in a long
+  conversation is seen only in use. Built 2026-12-04 (THR.0990). Where:
+  `scripts/forge-scripts.py`, `.claude/reference/scripts.md`,
+  `scripts/hook-walkthrough.py`, `tests/test_forge_scripts.py`,
+  `.claude/reference/repository-layout.md`.
 - **SOL.0890 The working folder.** `tmp/` at the engine root, in git
   with `tmp/README.md` and `tmp/.gitignore` (everything but the two
   ignored), its subfolders made by the scripts and commands that need
@@ -1991,8 +2056,7 @@ boundary kept by hand or an order of work.
   `/check`). Where: `scripts/forge_repos.py`, `scripts/forge-ci.py`,
   `scripts/forge-status.py`, `tests/test_forge_repos.py`,
   `tests/test_forge_ci.py`, `tests/test_git_scripts.py`,
-  `.claude/skills/save/SKILL.md`, `.claude/skills/release/SKILL.md`,
-  `.claude/reference/repository-layout.md`.
+  `.claude/skills/save/SKILL.md`, `.claude/skills/release/SKILL.md`.
 - **SOL.0930 The forge's own project beside the engine.** `projects/
   forge` is a git repository of its own, public under the engine's
   account and named `forge`, so that `/import-project` brings it into
