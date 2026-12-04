@@ -1,5 +1,5 @@
 ---
-version: 7.30
+version: 7.31
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1504,11 +1504,15 @@ position that already stands elsewhere.
   organisational reality, failure modes, missing dimensions, the serious
   counter-case; the second is `architect`, for the solution design: he
   takes what is wanted as given and asks whether this is the way to get
-  it; the third is `business-analyst`, for the BRD (POS.1840); further
-  personas — a strategist among them — are created
-  from the lens-file skeleton by the principal's decision when first
-  needed, and only where their blind spots genuinely differ: personas
-  that would say the same things in different words are noise. Bare
+  it; the third is `business-analyst`, for the BRD (POS.1840); the
+  fourth is `owner`, the owner-operator of a small business, for any
+  layer of the chain: whether the thinking pays — the customers, the
+  arithmetic, the hours, the cash, the one thing the firm cannot lose
+  — its counter-case argued in plain words that keep their weight;
+  further personas — a strategist among them — are created from the
+  lens-file skeleton by the principal's decision when first needed,
+  and only where their blind spots genuinely differ: personas that
+  would say the same things in different words are noise. Bare
   `/challenge` lists the roster and recommends a fit for the project's
   subject.
 - **POS.1120** The shared behaviour of a kind of reviewer is a contract,
