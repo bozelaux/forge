@@ -742,6 +742,36 @@ merge; the principal's word on the carrier of the rules of
 development; his verdict on the points of 2026-11-30; step 2 of the
 plan.
 
+2026-12-04, the same session, the merge and the carrier: the three
+checks of a release ran on the branch before the merge, light
+conforming, engine five findings and project one, all six settled
+(FND.5360 to FND.5410; the solution design 0.94, the intent 7.30);
+the reports carried the machine's paths, which opened THR.1000. The
+principal merged both branches into `main` by fast-forward, the
+project first (89b9323), then the engine (e225857), CI passing on all
+four jobs; step A stands on `main`. The documentation run is put off
+by the principal's word until after step B, so that it runs once;
+until then the pages on the layout of a project stay a step behind.
+At that run, before the writers are launched, the inputs of the four
+entries named above are looked at in the new map. Step B is to run on
+a branch of its own from `main`. The carrier of the rules of
+development, as Claude proposes it after the principal's remark that
+anyone who sends a pull request develops the forge, not he alone: the
+rules in a public file of the engine, such as
+`.claude/reference/development.md`; the line that imports it written
+into each developer's own `CLAUDE.local.md` by `/setup` on his yes,
+offered also where a clone of `projects/forge` stands beside the
+engine; CONTRIBUTING saying it in one sentence; a contributor without
+the line still held by CI and by the check `engine`, which would read
+the file from disk. Against: a CLAUDE.md of the forge's own project,
+which Claude, unverified, understands to load only when files beneath
+it are read. To verify at the vendor and by a trial on Opus before
+anything is written: that the import is expanded, returns after a
+compaction and what an isolated agent sees of it. Not decided: the
+principal's verdict on this carrier. Open now: that verdict; step B;
+the documentation run after it; his verdict on the points of
+2026-11-30; step 2 of the plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
