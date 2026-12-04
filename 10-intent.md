@@ -1,5 +1,5 @@
 ---
-version: 7.29
+version: 7.30
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1280,8 +1280,9 @@ position that already stands elsewhere.
   themselves; 2.0 is the next approved version. Status in front-matter
   (`draft | approved | superseded`) must agree with the number. A major
   of the forge intent closes a set of features the principal names and
-  passes more than a minor before its tag: every check, `single-source-
-  of-truth` included, both critic lenses and one challenge, their
+  passes more than a minor before its tag: every check,
+  `single-source-of-truth` included, both critic lenses and one
+  challenge, their
   findings settled or deferred by his word; before the tag the parked
   items whose condition has come are walked, so that a parking expires
   by a word and never by silence (CHL.0730). The word closes the major;
@@ -3120,8 +3121,8 @@ worked out by Claude; what Claude has worked out is never a FCT
   built over git, not the value of the forge; a version given twice is
   settled by whoever merges (POS.1790). Brief `collaboration` 0.9,
   DEC.0280; SOL.0760 removed.
-- **REJ.0340** The driver of the forge for the record files, `forge-
-  records`, a union of records by key, registered on every machine
+- **REJ.0340** The driver of the forge for the record files,
+  `forge-records`, a union of records by key, registered on every machine
   (POS.1670, designed 2026-10-17). Rejected 2026-10-23: the record files
   are text, a conflict in them two tails kept both in the step of a
   conflict (POS.1560, POS.1710); a driver fails where the merge happens

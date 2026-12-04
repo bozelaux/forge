@@ -1,5 +1,5 @@
 ---
-version: 0.93
+version: 0.94
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -422,8 +422,8 @@ boundary kept by hand or an order of work.
   POS.0310, POS.1090. Choice: a script with a thin skill against a skill
   alone: the gathering is deterministic and was done by hand before,
   differently every time; the cost is one more script. Decided
-  2026-10-11. Where: `.claude/skills/history/SKILL.md`, `scripts/forge-
-  history.py`, `scripts/docs_map.py`.
+  2026-10-11. Where: `.claude/skills/history/SKILL.md`,
+  `scripts/forge-history.py`, `scripts/docs_map.py`.
 - **SOL.1000 An issue or a discussion taken up.** `/github [number]
   [slug]`, `.claude/skills/github/SKILL.md`: bare, what waits on
   GitHub as SOL.0910 prints it; with a number, the item read and, each
@@ -638,9 +638,9 @@ boundary kept by hand or an order of work.
   stdout or to `--out <path>`, the dry run of a real project going to
   `tmp/` (CHL.0560). Over an old shape with no threads file, Waiting
   says the threads were not read rather than that nothing waits. Called
-  by the `/forge` map, `/ledger`, `/end`, `check-light` and `check-
-  project`; the readme recipe of a project reads the script's output
-  where it read the ledger. Realises: POS.1600, POS.1610,
+  by the `/forge` map, `/ledger`, `/end`, `check-light` and
+  `check-project`; the readme recipe of a project reads the script's
+  output where it read the ledger. Realises: POS.1600, POS.1610,
   POS.1620, POS.1630, POS.1640, POS.0160, POS.0330. Choice: a script
   against the model keeping the file, since the ledger is derived and
   every operation rewrote it; the price is the most complex script of
@@ -845,11 +845,11 @@ boundary kept by hand or an order of work.
   the agent must know which yields. The skill is `user-invocable:
   false`, out of the `/` menu, its description staying in the session's
   context (`disable-model-invocation` would also forbid the preload),
-  with a description saying it is preloaded. `templates/critic-
-  definition.md`, `templates/challenger-definition.md` and
-  `templates/check-definition.md` are the skeletons of a lens file. The
-  check `engine` verifies that every skill an agent names exists, since
-  a missing one is skipped silently. Every agent declares `model:
+  with a description saying it is preloaded.
+  `templates/critic-definition.md`, `templates/challenger-definition.md`
+  and `templates/check-definition.md` are the skeletons of a lens file.
+  The check `engine` verifies that every skill an agent names exists,
+  since a missing one is skipped silently. Every agent declares `model:
   inherit`, but for the one SOL.0600 names. What a release offers of
   the reviewers is
   `.claude/skills/release/SKILL.md`. Regression, the FND sequence, the
@@ -866,10 +866,12 @@ boundary kept by hand or an order of work.
   after the task, not in the system prompt; a headless `--agent` run
   preloads nothing, so reviewers run as subagents only. Decided
   2026-09-06. Where: `.claude/skills/critic-contract/SKILL.md`,
-  `.claude/skills/challenger-contract/SKILL.md`, `.claude/skills/check-
-  contract/SKILL.md`, `.claude/agents/critic-clarity.md`,
-  `.claude/agents/critic-essence.md`, `.claude/agents/challenger-
-  cto.md`, `.claude/agents/challenger-architect.md`,
+  `.claude/skills/challenger-contract/SKILL.md`,
+  `.claude/skills/check-contract/SKILL.md`,
+  `.claude/agents/critic-clarity.md`,
+  `.claude/agents/critic-essence.md`,
+  `.claude/agents/challenger-cto.md`,
+  `.claude/agents/challenger-architect.md`,
   `.claude/skills/critique/SKILL.md`,
   `.claude/skills/challenge/SKILL.md`,
   `.claude/skills/release/SKILL.md`, `templates/critic-definition.md`,
@@ -1703,8 +1705,8 @@ boundary kept by hand or an order of work.
   rebase before the push and the check before a save to text; no driver
   and no `merge=union` for the record files (REJ.0340, REJ.0280). Built
   2026-10-23 (the cutover plan, R6.01 to R6.03). Where: `scripts/forge-save.py`,
-  `scripts/forge_repos.py`, `scripts/forge-status.py`, `scripts/hook-
-  git.py`, `.claude/skills/walkthrough/SKILL.md`,
+  `scripts/forge_repos.py`, `scripts/forge-status.py`,
+  `scripts/hook-git.py`, `.claude/skills/walkthrough/SKILL.md`,
   `.claude/skills/save/SKILL.md`.
 
 ## Across the parts

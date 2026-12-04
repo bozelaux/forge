@@ -1063,3 +1063,11 @@ word `<file> | changed | state: by hand`.
 - 2026-12-04 | 7.28 | PCHe | THR.0990 | created
 - 2026-12-04 | 7.29 | PCHe | POS.2100 | created
 - 2026-12-04 | 7.29 | PCHe | THR.0990 | closed | Closed 2026-12-04, the day it was opened: the way to a script built, tried and written, a script found through one page made from the headers of the scripts and read once in a conversation on the word of the per-prompt hook (POS.2100; SOL.1050, SOL.0620 and SOL.0030 of the solution design 0.92); the suite green at the closing, 366 passed
+- 2026-12-04 | 7.29 | PCHe | THR.1000 | created
+- 2026-12-04 | 7.30 | PCHe | POS.0300 | changed | the name of the check stood split by a line break inside its code span, so that a search for it missed the position; set whole on one line, the wording left as it is (named as a fact by the project check of 2026-12-04, beside FND.5410) | Was: `single-source- of-truth`
+- 2026-12-04 | 7.30 | PCHe | REJ.0340 | changed | the name of the driver stood split by a line break inside its code span; set whole on one line, the wording left as it is (the same fact of the same check) | Was: `forge- records`
+- 2026-12-04 | 7.30 | PCHe | FND.5380 | closed | /new-project says "the slug filled" (the engine check of 2026-12-04).
+- 2026-12-04 | 7.30 | PCHe | FND.5390 | closed | the header of the /ingest skill names the web page and takes a file or an address.
+- 2026-12-04 | 7.30 | PCHe | FND.5400 | closed | the row of /recipe in the table of commands takes a genre or a recipe.
+- 2026-12-04 | 7.30 | PCHe | FND.5360 | closed | the critic contract says what the Aim of the solution design says today and no longer lists a part whose detail is left to its file among what is never a defect (DEC.0490, POS.1400).
+- 2026-12-04 | 7.30 | PCHe | FND.5370 | closed | /new-project no longer keeps the template comments in the two recipes it scaffolds; a scaffolded recipe keeps the line that names its skeleton (CLAUDE.md, Templates; POS.2030).
