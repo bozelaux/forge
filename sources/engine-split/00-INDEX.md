@@ -60,3 +60,11 @@ ingests it, each file immutable from its registration (POS.0180).
 - **Role:** the cases in which the forge went worse after the change of the model, written down before the first step of the plan of the brief `engine-split` and read again after each.
 - **Use for:** the two shares to count again after every step of the plan; the eight kinds as what to look for first when conduct slips.
 
+### `gemini-claude-md-review.md`
+- **What:** an external review of the engine's CLAUDE.md as it stood at 606 lines, written as a message to Claude, its frame in Czech and the review in English: the thesis that CLAUDE.md mixes three kinds of content (conduct needed at every turn, catalogues read on demand, procedures a skill owns), six findings each with a weight, a location by line, the issue and a suggested fix (the trees of a project and of a library; conduct rules said in several places across Prime directives, Working methods, the walkthrough skill and the per-prompt hook; Document chain restating what commands own; rules of engine development and the preconditions of commands; Isolated reviewers mixing the rules of a run with how a reviewer is authored; rare exceptions and dense prose), and a warning that about 60 citations name a section of CLAUDE.md. The two opening lines are the tool's trace of files it read. Nothing in it is verified.
+- **Origin:** Gemini, by the file's name, run over the repository; saved into the bundle by the principal.
+- **Date:** 2026-12-04, from the file
+- **Form:** text
+- **Role:** an external review of CLAUDE.md whose findings are to be verified against the files on disk and the forge intent and walked one by one before anything is changed, as the file itself says *(inferred)*
+- **Use for:** what another model's reading found to move out of CLAUDE.md, section by section with the lines; the citations of sections to look at before a heading changes.
+

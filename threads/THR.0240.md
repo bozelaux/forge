@@ -554,6 +554,93 @@ load and what survives a compaction. Not done: the map
 Where the thread stands is unchanged: the principal's verdict on the
 points of 2026-11-30, then step 2 of the plan.
 
+2026-12-04, a later session: an external review of CLAUDE.md by
+another model is registered in the growing bundle,
+`sources/engine-split/gemini-claude-md-review.md`, its role inferred:
+six findings by weight and a warning on the citations of sections.
+The principal's word of that day: it is not walked; the source is
+cited here with Claude's view of it. What follows is that view, his
+own, not judged. Read against the disk that day, the review's line
+numbers hold at 606 lines and most findings point at real places; it
+does not know this thread's history, step 1 or the decisions of
+2026-11-17, and it names no kind of place the brief
+`00-brief-engine-split.md` does not have. It is wrong in three ways.
+Of findings 3, 4 and 5 it says that a skill already owns the rule and
+CLAUDE.md repeats it, where the skills ingest, render, publish,
+release and new-reviewer cite CLAUDE.md as the owner: a move there is
+the choice of a new owner with its citations repointed, not the
+strike of a copy. It counts about 60 citations of a section of
+CLAUDE.md, where a search finds about 170: 108 in `.claude`, 25 in
+the scripts, 36 in the templates, 3 in the tests. Among its targets
+it names `projects/forge/CLAUDE.md`, a file that does not exist and,
+by what was verified on 2026-11-28, would not load when `scripts/`
+is worked. Finding by finding: 1, the trees of a project and of a
+library, holds and is the largest single block, 94 lines of the 122
+of Repository layout; 2, rules of conduct said several times, holds
+as an observation, but the repetition by the hook is the design
+(POS.1170) and this is where a cut risks most, to be done only beside
+the measure of conduct (`work/conduct-measure.md`), the sentence on
+how the hook is wired (lines 109 to 113) being its one low-risk
+piece; 3, Document chain, holds for details only, the public folders
+of `docs/`, the outline of the documentation and the fields of an
+index, the rules staying; 4, Portability and The system's own
+project, about 29 lines that hold only while the engine is worked,
+are the candidate for the rule with `paths` left on 2026-11-17, while
+the preconditions of the commands stay, one owner cited by the skills
+of those commands; 5, the paragraph on contracts and a Lens stands in
+CLAUDE.md alone and is read by the isolated agent itself, so only its
+half on how a reviewer is authored could leave; 6, exceptions and
+dense sentences, belongs to the wording of what stays and is not done
+without the measure. All six are work of step 4, where the plan has
+step 2 next: the order of the steps is the principal's to judge.
+Found the same day on the tree, before the review arrived: only the
+root of the engine left CLAUDE.md on 2026-11-16; the trees of a
+project and of a library were put to step 4 by an assumption of
+Claude's (ASM.0270 of the map's specification), by its own record
+against the map's rule, and by Claude's reading of the records the
+doubt it names, that the notes stand in no other place, was weighed
+against a strike, before the move word for word into a file read on
+demand existed; no record was found of the trees judged again by that
+way. Decided by the principal the same day, on Claude's
+recommendation: the two trees leave CLAUDE.md first, then the rules
+that hold only while the engine is developed. The trees, rows 123 to
+129 of the map, 94 lines, move word for word into a new file read on
+demand, `.claude/reference/project-layout.md`, the row on a project's
+own CLAUDE.md and `/export` (128) with them; the section Repository
+layout keeps its heading, one sentence naming the two files with the
+moment each is reached for, and the entries of the root that carry a
+rule. The map records the rows as moved, as it did the root's, with a
+row for the new file, one for the new sentence and one of the log, in
+the same step as the move; the parting of row 123 between the layers
+stays open and passes to the new file; ASM.0270 leaves the map's
+specification with a record. The readers to repoint: the project
+check in three places, whose Lens must name the new file since the
+tree no longer reaches it in CLAUDE.md, the release skill, the genres
+readme and release-notes, two messages of `scripts/forge-check.py`,
+the opening of `.claude/reference/repository-layout.md`, three places
+of the solution design and seven pages of the documentation map; six
+recipes take CLAUDE.md whole, the contributing recipe reading the
+names of the chain's files from it. Nothing of the move is done. The
+map was found current: it was brought to CLAUDE.md of commit 435793f
+earlier the same day (its log, row 25), CLAUDE.md has not changed
+since, and it lacks only rows for `scripts/forge-scripts.py` and
+`.claude/reference/scripts.md`; four templates of definitions are
+named by no row of a mechanism, not looked into. The rules of
+development are analysed and not decided: 33 lines, Portability, The
+system's own project and the entries SECURITY.md and
+CODE_OF_CONDUCT.md; of four carriers weighed Claude recommends an
+import from the developer's `CLAUDE.local.md`, the rules staying
+always loaded for whoever develops the engine and costing no one
+else anything, against a rule with `paths`, the forge project's own
+CLAUDE.md and a file read on demand; it needs a trial that such an
+import is expanded, returns after a compaction and reaches an
+isolated agent, which step 2 of the plan needs as well, and a
+position in the intent first. Not verified: why the paragraph on
+contracts stayed on 2026-11-17; whether the light check reads the
+tree in other words. Open now: the move of the trees, on a branch;
+the principal's word on the carrier of the rules of development; his
+verdict on the points of 2026-11-30; step 2 of the plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

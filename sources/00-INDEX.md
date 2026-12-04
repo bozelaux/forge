@@ -259,8 +259,8 @@ to its own 00-INDEX.md. -->
 - **Use for:** the template of the render recipe of the user-stories layer; checking that a render pastes into Jira and Confluence with the story's parts on lines of their own
 
 ### `engine-split/`
-- **What:** measurements and outputs of checks made while the split of the forge into a base and layers is worked; a growing bundle, each file immutable from its registration, catalogued by its own `00-INDEX.md`. Holds the baseline of 2026-11-14 before the rebuild of CLAUDE.md: the output of `/context all`, the report of `/doctor`, the report of `/doctor prompt-audit` and the quality report of the plugin `claude-md-management`. Since 2026-11-16 also the measurement of the forge's conduct before and after the change of the model, from the session logs.
-- **Origin:** sessions of the forge; outputs of Claude Code's own commands, pasted or written by Claude, ingested on the principal's word.
+- **What:** measurements and outputs of checks made while the split of the forge into a base and layers is worked; a growing bundle, each file immutable from its registration, catalogued by its own `00-INDEX.md`. Holds the baseline of 2026-11-14 before the rebuild of CLAUDE.md: the output of `/context all`, the report of `/doctor`, the report of `/doctor prompt-audit` and the quality report of the plugin `claude-md-management`. Since 2026-11-16 also the measurement of the forge's conduct before and after the change of the model, from the session logs. Since 2026-12-04 also an external review of CLAUDE.md by another model, not verified.
+- **Origin:** sessions of the forge; outputs of Claude Code's own commands, pasted or written by Claude, ingested on the principal's word; since 2026-12-04 also a review by another model, saved into the bundle by the principal.
 - **Date:** 2026-11-14, from the ingest
 - **Form:** text
 - **Role:** material for the split of the forge into a base and layers (brief `engine-split`): measurements and outputs of checks that will be repeated and compared as the work goes on; what each file is for is its entry in the bundle's index.
