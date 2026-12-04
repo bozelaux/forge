@@ -676,6 +676,42 @@ by the principal's hand. Open now: that trial and what stands before
 development; his verdict on the points of 2026-11-30; step 2 of the
 plan.
 
+2026-12-04, the same session, the trial and the design: the file is
+reached for without a prompt, in three runs of three. Three isolated
+agents on Opus, each in a fresh context with one question that did not
+name the file (what `renders/state.md` is and what writes it; where a
+file made by hand may lie; what a library consists of), opened
+`.claude/reference/project-layout.md` first and answered right, by
+their own reports and the count of their tool uses, two, two and one;
+no transcript was read. Three runs, fresh contexts, isolated agents:
+it says nothing of late in a long session or of a session after a
+compaction. The project check ran once on the branch, on Opus where
+its agent file names the session model: one finding, low, apart from
+the move, three paths of the solution design with a space inside them
+(FND.5350), nothing on Structure; its report does not show whether the
+agent opened the new file. The solution design is 0.93: SOL.0640,
+SOL.0670 and SOL.0720 name `.claude/reference/project-layout.md` where
+they named Repository layout of CLAUDE.md, SOL.0720 the table of
+prefixes for the THR row, and the finding is mended in SOL.0330 and
+SOL.0930 and closed (project commit cd3df63, the light check
+conforming before it). The intent names the layout of a project
+nowhere and does not change. The map carries it through `/work
+engine-map` (its log, row 27; the specification stays 0.9): what was
+measured, with its limits, at the row of the sentence (339), the run
+of the check at the row of the file (340), and the origin of the rows
+of the five files read on demand and of the sentences that point at
+them brought to the design as it stands, each naming the items that
+name its file by path; the two rows of the root's layout (326, 335)
+named SOL.0640 and SOL.0950 where the design names the file in
+SOL.1050, and are mended; CLAUDE.md has not changed since row 26. Not
+done, before `main`: the seven pages of the documentation map that
+take `CLAUDE.md#Repository layout`; the recipes that take CLAUDE.md
+whole, the contributing recipe looked at for the names of the chain's
+files; then the merge, by the principal's hand. Open now: what stands
+before `main`; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
