@@ -641,6 +641,41 @@ tree in other words. Open now: the move of the trees, on a branch;
 the principal's word on the carrier of the rules of development; his
 verdict on the points of 2026-11-30; step 2 of the plan.
 
+2026-12-04, the same session, the move: the trees of a project and of
+a library are out of CLAUDE.md, on the branch `project-layout` of the
+engine and of this project; `main` is untouched. CLAUDE.md went from
+606 lines to 514, 466 of them content. The 94 lines stand in
+`.claude/reference/project-layout.md`, read on demand, and the section
+Repository layout keeps its heading, one sentence naming the two files
+with the moment each is reached for, and the entries of the root that
+carry a rule (engine commit 6a5237b). Repointed with it: the project
+check in three places, which reads the file first, the release skill,
+the genres readme and release-notes, two messages of
+`scripts/forge-check.py` and the layout of the root. Four comments of
+the tree cited a section of CLAUDE.md by its bare name and now name
+CLAUDE.md first, as the layout of the root does since its own move:
+the one change of wording the move brought (commit b80e7db). The tests
+passed, 366 on the machine, and CI passed at both commits, four jobs
+each. The map is brought to it through `/work engine-map` (its log,
+row 26; the specification 0.9): rows 123 to 129 are moved; the
+sentence on the root is changed (326); the new sentence has a row
+(339) and the file one (340), to which the parting of row 123 between
+the layers passed, still open; the index of the scripts and its lister
+have their rows (341, 342); the four templates of definitions are
+covered by row 231; ASM.0270 has left the specification with its
+record. The new rows carry no verdict of the principal. Not done,
+before `main`: a trial that the file is reached for without a prompt,
+three questions in fresh sessions, and one run of the project check,
+which has not run since the move; the solution design, which names the
+layout in CLAUDE.md in three places, and the intent brought to it; the
+seven pages of the documentation map that take `CLAUDE.md#Repository
+layout`; the recipes that take CLAUDE.md whole, the contributing
+recipe looked at for the names of the chain's files; then the merge,
+by the principal's hand. Open now: that trial and what stands before
+`main`; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
