@@ -475,6 +475,60 @@ the AI engine's sentences that lean on the framework's, Roles and
 the word principal. Next: step 2 itself, first the trial whether an
 isolated agent sees an included file, then the cut on a branch.
 
+2026-11-30: a source on the optimisation of CLAUDE.md is registered,
+`sources/generated-claude-md-commands.md`, an article with figures
+from public CLAUDE.md files, and its thoughts are to be worked in
+this thread, the principal's word of that day. Three questions he
+named first: whether CLAUDE.md is to become AGENTS.md; an include by
+`@` against a path written as text; what of CLAUDE.md can leave for
+a hook. What follows is Claude's view, his own, not judged; the
+documentation of Claude Code was not read for it, and what is called
+verified is what the paragraphs above verified. On AGENTS.md: not
+now. The article advises it to teams whose people use several agents,
+while the rules of CLAUDE.md lean on skills, isolated agents and
+hooks, which another agent would read and not have, so that the wall
+before git would not hold and no reviewer would exist; nearly every
+skill, check and page cites "CLAUDE.md" with a section, and it is
+the one text every isolated agent receives. The question has its
+place at step 2, as whether a standalone AI engine is for Claude Code
+alone. Not verified: the article's sentence that Claude Code reads
+AGENTS.md where no CLAUDE.md exists, and whether an isolated agent
+would receive it. On the include: the forge already does what the
+article advises, read as a path written as text, opened when needed,
+against an import, loaded always; Claude is not sure of that reading
+of the article's words. The files of `.claude/reference/` are named
+as text since 2026-11-16 and were found unasked in three sessions; an
+included file loads with the file that includes it (verified
+2026-11-28). For step 2: `@` only for what must hold in every
+message, a path as text for the rest. The article's line of 200
+lines, for orientation only, the measure being conduct: by the map
+267 lines are to stay always loaded and 81 of them need not hold in
+every message. On hooks: four rules can be held by a program, as a
+deny before the write, the one thing that acts in time (2026-11-17):
+the histories and `decisions.md` written by `forge-record.py` alone,
+a deny of Edit and Write on them; the ledger written by nobody, the
+same on `ledger.md`; the immutable documents, a deny of a change to a
+file that exists in reviews, challenges, research, the sources and
+the closed threads, the birth of a file allowed, with the exceptions
+of an index and of the renumbering at a clash; a render never edited
+by hand, the weakest, since `/render` writes there itself. The rules
+of judgement cannot go: consent before a step, propose never decide,
+the language, plain speech. The gain is reliability and not lines,
+the sentence with its reason staying in CLAUDE.md; CLAUDE.md says
+today that immutability is a process rule and not a mechanism, so a
+hook there is a change of the intent; the matter overlaps the gate in
+front of the tools (THR.0400). Not verified: whether a hook holds for
+the writes of an isolated agent. Further thoughts of the article
+worth working: a rule that names a path or a command that does not
+exist is stale and can be found by a test of `tests/`; a sentence of
+why beside every rule, which the forge keeps in the positions of the
+intent, the parked findings FND.3690 to FND.3800 being that debt; a
+rule switched off on trial after a new model, which leans on the
+measure of conduct (`work/conduct-measure.md`) and on the test of
+behaviour (THR.0600). Open now: the principal's verdict on each
+point, and the three unverified sentences checked on today's
+documentation, on his word, since that touches the network.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
