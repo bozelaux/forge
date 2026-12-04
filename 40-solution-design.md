@@ -1,5 +1,5 @@
 ---
-version: 0.92
+version: 0.93
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -560,8 +560,9 @@ boundary kept by hand or an order of work.
   making's record; `stale`, a write of the specification not followed by
   a making; `by hand`, a `changed` record `state: by hand` on the
   principal's word when he has worked the file and does not want it
-  remade. `CLAUDE.md` carries the kind in the Document kinds table and
-  `work/` in the layout; the command stands in the table of commands,
+  remade. `CLAUDE.md` carries the kind in the Document kinds table, the
+  layout of a project (`.claude/reference/project-layout.md`) carries
+  `work/`; the command stands in the table of commands,
   `.claude/reference/commands.md`; the check
   `light` verifies the Work table against the directory as it does the
   other tables. Realises: POS.1520. Choice: one command for the
@@ -570,7 +571,9 @@ boundary kept by hand or an order of work.
   iterated with the principal, so a second command would only separate
   what one conversation does; the price is a skill that does two things.
   Where: `.claude/skills/work/SKILL.md`, `templates/work.md`,
-  `templates/ledger.md`, `CLAUDE.md`, `.claude/agents/check-light.md`.
+  `templates/ledger.md`, `CLAUDE.md`,
+  `.claude/reference/project-layout.md`,
+  `.claude/agents/check-light.md`.
 - **SOL.0670 The project file.** `project.md` in the project's root,
   header `project`, `kind`, `language`, written once at the creation
   from `templates/project.md` and never by a round; read in place of the
@@ -580,7 +583,8 @@ boundary kept by hand or an order of work.
   its own against the header of the ledger, which leaves git (SOL.0680);
   no other home was found. Built 2026-10-19 in the first release (the
   cutover plan, R1.03, R1.10). Where: `templates/project.md`,
-  `CLAUDE.md` (prime directive 6, Repository layout),
+  `CLAUDE.md` (prime directive 6),
+  `.claude/reference/project-layout.md`,
   `scripts/forge-clone.py`, `.claude/skills/new-project/SKILL.md`,
   `.claude/skills/import-project/SKILL.md`,
   `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`. A
@@ -701,13 +705,16 @@ boundary kept by hand or an order of work.
   saves an unfinished conversation into its thread, with it; the ledger
   script makes the list; they merge as text and a thread is never in a
   record file (way 1); a closed thread is immutable and the ledger
-  script reports a later touch. The THR row of CLAUDE.md, ID scheme,
-  names the directory. Realises: POS.1680, POS.0120, POS.0310. Choice: a
+  script reports a later touch. The THR row of the table of prefixes
+  (`.claude/reference/id-prefixes.md`) names the directory. Realises:
+  POS.1680, POS.0120, POS.0310. Choice: a
   file per thread against one file with blocks, so that no merge handles
   a block with an inner state; the cost is a directory of many small
   files. Built 2026-10-19 in the first release (the cutover plan, R1.06,
-  R1.17, R1.23, R1.29). Where: `templates/thread.md`, `CLAUDE.md` (ID
-  scheme, Repository layout), `.claude/skills/thread/SKILL.md`,
+  R1.17, R1.23, R1.29). Where: `templates/thread.md`,
+  `.claude/reference/id-prefixes.md`,
+  `.claude/reference/project-layout.md`,
+  `.claude/skills/thread/SKILL.md`,
   `.claude/skills/forge/states/intent.md`,
   `.claude/skills/walkthrough/SKILL.md`, `.claude/skills/end/SKILL.md`,
   `scripts/forge-ledger.py`, `scripts/forge-migrate.py`.
@@ -897,8 +904,8 @@ boundary kept by hand or an order of work.
   that chooses an agent by argument; the isolation stays what
   `/critique` and `/challenge` do, the Agent tool with the target path
   and nothing else. Where: `.claude/skills/check/SKILL.md`,
-  `.claude/skills/check- contract/SKILL.md`,
-  `.claude/agents/check-*.md`, `templates/check- definition.md`.
+  `.claude/skills/check-contract/SKILL.md`,
+  `.claude/agents/check-*.md`, `templates/check-definition.md`.
 - **SOL.0810 Unique names of reports.** The filing of `/critique`,
   `/challenge` and `/check` names every report
   `YYYY-MM-DD-<kind>-<name>-HHMM-<4 hex of a content hash>.md`; the
@@ -2057,8 +2064,8 @@ boundary kept by hand or an order of work.
   `scripts/forge-status.py`, `tests/test_forge_repos.py`,
   `tests/test_forge_ci.py`, `tests/test_git_scripts.py`,
   `.claude/skills/save/SKILL.md`, `.claude/skills/release/SKILL.md`.
-- **SOL.0930 The forge's own project beside the engine.** `projects/
-  forge` is a git repository of its own, public under the engine's
+- **SOL.0930 The forge's own project beside the engine.** `projects/forge`
+  is a git repository of its own, public under the engine's
   account and named `forge`, so that `/import-project` brings it into
   `projects/forge` without a rename; it starts clean with one commit
   naming the engine commit it was cut from, the history before it the
@@ -2082,7 +2089,7 @@ boundary kept by hand or an order of work.
   repositories as one and the release is where the engine and the intent
   are read together. The project's own README on GitHub is the render of
   `recipes/readme-project.md`, a recipe of the readme genre named apart
-  because `recipes/ readme.md` of this project renders the engine's
+  because `recipes/readme.md` of this project renders the engine's
   README; it says that a user needs the engine, what this repository is,
   who clones it and how, and that Discussions, Issues, CONTRIBUTING and
   SECURITY are the engine's. The project carries a copy of the engine's
