@@ -1080,6 +1080,33 @@ documents whole. Open now: the tests after the change of CLAUDE.md,
 the map brought to it, the save of both repositories; then the trial
 by questions, the three checks, the merge, the release.
 
+2026-12-06, the trial by questions: five isolated agents on Opus, each
+in a fresh context with one question that named no file. All five
+answered rightly; by their own reports three opened the file read on
+demand, `id-prefixes.md` first and alone, `development.md` second,
+after a page of the documentation, `document-kinds.md` third; two did
+not, `commands.md` and `repository-layout.md`, because the question
+could be answered a shorter way, from the skill and from
+CONTRIBUTING.md, a fault of the questions that says nothing of the
+files. The limits: one run a file, an isolated agent and no working
+session, nothing of late in a long session or after a compaction, the
+transcripts not read. The principal took the trial as done with these
+limits. By the way it showed three files of the forge without a kind,
+a thread of its own (THR.1050). The round on the intent is saved
+(engine b3c4cda, project 57945bc), the map brought to it, the tests
+passing (366), CI passing on the engine. Open now: the three checks on
+the branch, the merge, the release.
+
+2026-12-06, the three checks on the branch: light and project on the
+project conform; engine found one thing, low, the header of
+`scripts/forge-migrate.py` still saying a field "that changes with a
+round" (FND.5480), mended in the same hour and closed, the tests
+passing (366). Claude had seen the script in the round on the intent
+and left it as telling the past; that held for its line on what only
+the ledger knew, not for the line on today's shape of a project. Open
+now: the merge into `main` by the principal's hand, in both
+repositories; then the release and the closing of this thread.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
