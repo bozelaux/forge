@@ -1,5 +1,5 @@
 ---
-version: 7.28
+version: 7.33
 status: draft
 project: forge
 audience: principal + Claude only
@@ -300,7 +300,7 @@ position that already stands elsewhere.
   POS.1330, POS.1340 and POS.1350, for the BRD POS.1800 with POS.1810 to
   POS.1850, for the user stories POS.1990 with POS.2000 to POS.2020,
   for the solution design POS.1400 with POS.1420, and for the SAD
-  POS.2100 with POS.2110 to POS.2160, say what each is to achieve and
+  POS.2110 with POS.2120 to POS.2170, say what each is to achieve and
   why. Present shape 2026-10-02, from
   `00-brief-elicitation.md`.
 - **POS.1320 A Map is a map of what must be found, not a
@@ -1117,7 +1117,7 @@ position that already stands elsewhere.
   mechanically is what the check finds; what a persona would hunt in
   stories, the business-analyst persona already hunts in the BRD above
   them. Present shape 2026-11-24.
-- **POS.2100 The SAD.** The SAD is an artefact of the chain: what one
+- **POS.2110 The SAD.** The SAD is an artefact of the chain: what one
   solution is built from — its building blocks and interfaces, each
   classified — and what that does to the architecture as it stands. The
   classification is a judgement of its author, so it is composed, not
@@ -1132,17 +1132,17 @@ position that already stands elsewhere.
   classifies only what it builds, while the SAD holds elements no part
   holds, those used unchanged and the interfaces among them, and stands
   where no design does yet; its views are renders from it. The kind is
-  untried: POS.2100 to POS.2160 are the shape the first SAD on real work
+  untried: POS.2110 to POS.2170 are the shape the first SAD on real work
   confirms or mends, the order of POS.1780 reversed by DEC.0590. Present
   shape 2026-11-13, from `00-brief-sad.md` 0.1.
-- **POS.2110 The categories of an element.** Every element of a SAD
+- **POS.2120 The categories of an element.** Every element of a SAD
   carries one category, its role in the change at hand: new — added by
   this change; used — kept as it is; changed — altered by this change;
   eliminated — taken out by this change. The lifecycle of an element
   beyond this change is not the SAD's: an organisation keeps it in its
   own repository, and a render may show it where a reader needs it.
   Present shape 2026-11-12.
-- **POS.2120 An interface as an element.** An interface is an element of
+- **POS.2130 An interface as an element.** An interface is an element of
   the SAD of its own, beside the building blocks, and carries its own
   category whatever the categories of the elements at its ends: a new
   interface between two used systems is new. It names the element that
@@ -1150,26 +1150,26 @@ position that already stands elsewhere.
   fields are the SAD's definition's; no standard gives an interface a
   shape of its own, so the forge finds it there. Present shape
   2026-11-12.
-- **POS.2130 What the architects said binds from above.** What the
+- **POS.2140 What the architects said binds from above.** What the
   architects decide on the impact a SAD shows — that an element is kept,
   is not changed, or goes — is substance, and enters the layer above the
   SAD and the solution design as a position or a constraint,
   intent-first. The solution design is bound by it through its own input
   and never reads the SAD; the SAD shows the impact and binds nothing by
   itself. Present shape 2026-11-12.
-- **POS.2140 The SAD before the design.** A SAD may be made before the
+- **POS.2150 The SAD before the design.** A SAD may be made before the
   solution design, so that the architects can judge the impact of a
   change before it is designed; its elements are then carried in full,
   and a view of the impact for them is a render. What they decide on it
-  binds from above (POS.2130). When a layer the SAD draws on is born or
+  binds from above (POS.2140). When a layer the SAD draws on is born or
   changes, the SAD is worked again: what that layer now holds is cited
   by its ID, no longer carried. The SAD yields; the layer it draws on
   never changes for its sake. A SAD that yields after its approval is a
   change after approval: its version is not approved again until its
-  approver has judged the new impact (POS.2160), and what the architects
+  approver has judged the new impact (POS.2170), and what the architects
   decided on the earlier one stays bound from above until they decide
-  otherwise (POS.2130). Present shape 2026-11-13.
-- **POS.2150 What else a SAD holds.** A SAD gathers the architecture
+  otherwise (POS.2140). Present shape 2026-11-13.
+- **POS.2160 What else a SAD holds.** A SAD gathers the architecture
   decisions made along the chain, wherever they were made, and makes
   none of its own; it holds how the solution is deployed and operated,
   as an architecture description does, and a render may leave that out
@@ -1182,7 +1182,7 @@ position that already stands elsewhere.
   decision that trades it off against another, or the open question
   that keeps it undecided; it states no principle of its own. Present
   shape 2026-11-25.
-- **POS.2160 Who reads a SAD and who approves it.** A SAD is read by the
+- **POS.2170 Who reads a SAD and who approves it.** A SAD is read by the
   supplier, its developers among them, as the ground of what they build;
   by analysts, as a source or a confirmation of their own work; by
   operations. Each reads it through a render made for them. It is worked
@@ -1250,7 +1250,7 @@ position that already stands elsewhere.
   where an equivalent exists: REQ, OOS, CON, ASM, DEL, TBC, SCR in the
   assignment; BR, UC, DEP, NFR with OOS, ASM, TBC, SCR in the BRD
   (POS.1830); US with TBC in the user stories (POS.2010); BB, INT and
-  TBC in the SAD (POS.2100, POS.2120); POS, THR, REJ, FCT in the
+  TBC in the SAD (POS.2110, POS.2130); POS, THR, REJ, FCT in the
   intent; SOL and TBC in the solution design (POS.1420); ASM and TBC in
   a work specification (POS.1520); FND, CHL, DEC internally. No
   universal standard for prefixes exists; this is a house convention
@@ -2177,7 +2177,7 @@ position that already stands elsewhere.
   "presentation" rather than "deck" for company-wide legibility at
   rollout. The genres today: `presentation`, `readme`, `release-notes`,
   `screenplay` (POS.1530), `user-stories-export` (POS.1990) and
-  `sad-impact` (POS.2140).
+  `sad-impact` (POS.2150).
 - **POS.0830** The forge runs beyond Windows. `scripts/` is the only
   platform-bound layer, and its scripts are written to run unchanged on
   Linux and macOS. Instance facts are out of the scripts: no remote URL,

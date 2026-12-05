@@ -1,5 +1,5 @@
 ---
-id: THR.0990
+id: THR.1050
 concerns: sad
 origin: the principal
 status: closed
@@ -12,7 +12,7 @@ exists — and whether that differs enough from the checks there are to
 earn one. Decided on the first SAD on real work, not before. Opened
 2026-11-13.
 
-2026-11-13: a candidate from CHL.0760, the drift POS.2140 makes: an
+2026-11-13: a candidate from CHL.0760, the drift POS.2150 makes: an
 element carried here that a layer the SAD draws on now holds, and a
 citation to an ID that no longer stands.
 
@@ -24,8 +24,8 @@ run twice, saw none of them, since it reads the bookkeeping and not
 the elements. The check verifies the shape of an element, the ends of
 an interface, every citation existing, Decisions citing decisions
 only, a replacement named both ways, every TBC with an owner, and no
-skeleton residue (SOL.1050). The drift of an element carried here that
-a layer above now holds stays with the pass of POS.2140, not the
+skeleton residue (SOL.1060). The drift of an element carried here that
+a layer above now holds stays with the pass of POS.2150, not the
 check: it is a reading, not a mechanism.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
