@@ -908,6 +908,30 @@ and the messages of the scripts must name the skill's path. Open now:
 the move, on a branch `claude-md`, row by row of the map; step 2 of
 the brief reworded; the principal's verdict on rows 339 to 342.
 
+2026-12-05, the same session, the move done: step 1 of the plan of
+finishing is done on the branch `claude-md` of the engine and of this
+project, in five batches, each one commit in both repositories with
+the map brought up in the same step (rows 29 to 33 of its log): the
+sentence on the per-prompt hook struck (39); the step of a conflict
+in the save skill, a pointer left and the scripts naming the skill's
+path (141, 142, 145); the paths struck from the sentence on personas,
+lenses and checks, whose rule stays, against the target of the
+morning (193); the table of the document kinds in a new
+`.claude/reference/document-kinds.md` (61, 65); what holds only while
+the forge is developed in a new `.claude/reference/development.md`
+(105, 115, 146, 147, 148, 211, 212). CLAUDE.md has 453 lines, 408 of
+content, 514 and 466 before. The tests passed after every batch
+(366), CI on the branch after every push, and the light check of the
+project at the end conforms. Not verified: whether the new files are
+reached for without a prompt, which nobody measured; the pages of the
+documentation that read the changed sections; the intent and the
+solution design, which still describe the sections as they were. The
+served page `docs/videos/index.html` carries the old copy of the
+skeleton's comment until `md2video` writes it anew. Open now: step 2,
+the wording of what stays; step 2 of the brief reworded; the
+principal's verdict on rows 339 to 342 of the map and on the rows of
+the two new files (345, 347).
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
