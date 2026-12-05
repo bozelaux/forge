@@ -1023,6 +1023,27 @@ the save of this step; step 2 of the brief reworded; the principal's
 verdict on rows 339 to 342, 345 and 347 of the map; then the landing
 on `main`.
 
+2026-12-05, the same session, after the save: step 3 is saved (engine
+38f8fc0, project 0b77c68), the light check conforming and CI passing
+on the engine, four jobs. The principal judged the six rows of the map
+that had no verdict (339 to 342, 345, 347) in a walkthrough and
+accepted each as proposed; nothing is parted physically now, the layer
+"to be parted" of two files read on demand being a note for the
+export. For the file of development nothing is built: whether it is
+reached for is watched in use, in a thread of its own (THR.1040). The
+principal's word of that day on the measure: the size of CLAUDE.md is
+said in characters that go into the context, tokens by estimate only,
+and lines stay the addresses of the map; by that measure 57,917
+characters on 2026-11-15 and 25,526 today, the marks and the legend
+not loaded. His note of that day, not a decision: he may yet work on
+what the AI engine and the framework are; 328 lines of the AI engine
+are too many and the engine will have to be made lighter, so the
+layers of the map stand as a sorting for now. The map carries the
+verdicts and the characters through `/work engine-map` (the
+specification 0.12). Open now: step 2 of the brief reworded; the
+landing on `main`, with the files read on demand among the questions
+of its trial.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

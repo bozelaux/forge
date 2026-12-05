@@ -1,5 +1,5 @@
 ---
-version: 0.11
+version: 0.12
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -39,6 +39,12 @@ no line. Everything else is one row per mechanism: a skill, a
 definition with its template, a genre with its skeleton, an agent, a
 script, a hook, a template, a file read on demand, a setting, the
 tests, a file of the root.
+
+The size of CLAUDE.md is said in characters as loaded, the marks of
+the parts and their legend left out; a line is the address of a
+piece, never the measure of its weight. Beside the lines of a
+standing piece the map carries the characters they bring into the
+context.
 
 The columns, their names and values carried by the file's legend:
 - the number of the row, a plain running number that is the row's
@@ -174,7 +180,8 @@ the map is worked: the lines of CLAUDE.md by target carrier and
 layer, the rows by today's carrier and target layer, the certainty,
 the verdicts, the steps of the plan with their risk, the
 verification of step 1 by verdict, the pieces by their state, done
-and waiting; the lines it counts are those of CLAUDE.md as it stands
+and waiting, the characters of CLAUDE.md as loaded, whole and by
+layer; the lines it counts are those of CLAUDE.md as it stands
 at the last update, whose commit and number of lines its head names.
 `Ověření` carries what the
 verifying agents noted beside the rows, group by group: the pieces
