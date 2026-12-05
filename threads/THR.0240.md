@@ -789,6 +789,63 @@ the page follows at the next run. Open now: the principal's verdict
 on the carrier; step B; the documentation run after it; his verdict
 on the points of 2026-11-30; step 2 of the plan.
 
+2026-12-05, the same day, the cut: the principal turned step 2 of the
+plan. CLAUDE.md is cut into three parts, AI engine, framework and
+development, inside the one file and with no import for now, so that
+a script can later take the AI engine out into a repository of its
+own; development may later be loaded on choice at the start of a
+session; regrouping the file by part is a later step on a branch,
+measured by `work/conduct-measure.md`, the numbers of the directives
+kept. Decided by him in the conversation and standing nowhere else
+yet: a part is marked by a hidden comment on a line of its own from
+the first column, directly above its unit and holding until the next
+mark, `<!-- RUL.0420 | framework -->`, with the items of the intent
+the unit comes from as a third field where it has them; the prefix
+RUL, a rule, one unit of the operating layer that can be cited alone,
+numbered by the ID scheme; a rule of CLAUDE.md is cited by its name
+and its ID, the section's name dropping. These belong into the intent
+as a position, into `.claude/reference/id-prefixes.md` as a row and
+into CLAUDE.md, ID scheme, as a sentence, in a round of `/forge
+intent`. What was tried: one headless run on Opus
+(`tmp/comment-trial/`) saw a comment stripped when it stood on a line
+of its own from the first column, above a paragraph, between the
+items of a list and over several lines, and not stripped when
+indented in an item, at the end of a line, inside a sentence or in a
+code block; not tried are a mark directly under a heading, a mark
+between a paragraph and the first item of a list, the legend at the
+head, an import, a subagent and a compaction. What was researched:
+`research/2026-12-05-vendor-guidance-on-the-form-of-standing-instructions.md`,
+by which reasons are cut last, emphasis first, a "never" is taken as
+absolute and what may not fail belongs in a hook. What was made, all
+in `tmp/split/` and so on this machine only, `tmp/` not being in git:
+`CLAUDE.draft.md`, the file cut into 116 units with the words kept
+(85 of the AI engine, 23 of the framework, 8 of development; 4648
+words against 4617, 528 lines against 514), its notes, and
+`CLAUDE.concise.draft.md`, the same with the provenance moved into
+the marks and the units of several rules laid out as sub-items (4599
+words, 552 lines); `words.py` compares them word by word. An isolated
+reader at the effort `xhigh` compared the concise draft with CLAUDE.md
+for meaning: 14 findings, three that could mislead, none a rule lost
+whole (`CLAUDE.concise.verify.md`); four were settled with the
+principal and the rest handed over to Claude, whose settling stands
+at the end of that file and is not judged; the fixed drafts were not
+read again. What the trial showed, Claude's reading: laying the rules
+out as points does not shorten the file, since the reasons and the
+guards stay; the lines to win are what serves one command and can
+move to its skill, which is step 4. The engine map stands at b80e7db,
+CLAUDE.md unchanged since; the mechanism files changed since are not
+compared with their rows and rows 339 to 342 have no verdict. Opened
+beside it: THR.1030, on the tools of a research agent. Open now: the
+principal's judgement of the eight units marked development, of the
+name `Honest opinion`, of the sub-headings in Document chain, of the
+tree as a list and of which draft becomes CLAUDE.md; the three
+positions of a mark not tried, on the real file on a branch; RUL into
+the intent, the table of prefixes and the ID scheme; step 2 of the
+brief `00-brief-engine-split.md` reworded; the change of about two
+hundred citations to a name with an ID and a test that every cited
+RUL exists; and from before, his verdict on the carrier, step B and
+the points of 2026-11-30.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
