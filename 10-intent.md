@@ -1,5 +1,5 @@
 ---
-version: 7.32
+version: 7.33
 status: draft
 project: forge
 audience: principal + Claude only
@@ -148,12 +148,14 @@ position that already stands elsewhere.
   principal may call for one at any moment.
 - **POS.0860 Propose, never decide.** Claude criticises, challenges,
   inspires and lays out options; the principal composes (POS.0010,
-  POS.0070). The sign `??`, alone at the end of the principal's message
-  or as his whole message, asks for Claude's honest opinion of what he
-  has just written: three points at most, marked as Claude's own,
-  nothing written or filed. It is not the isolated challenger, who does
-  not know the conversation, and it adds to Claude's duty to say at once
-  what does not fit (POS.0020), never replaces it. Decided 2026-09-27.
+  POS.0070). Decided 2026-09-27.
+- **POS.2130 Honest opinion.** The sign `??`, alone at the end of the
+  principal's message or as his whole message, asks for Claude's honest
+  opinion of what he has just written: three points at most, marked as
+  Claude's own, nothing written or filed. It is not the isolated
+  challenger, who does not know the conversation, and it adds to
+  Claude's duty to say at once what does not fit (POS.0020), never
+  replaces it. A working method of its own. Decided 2026-12-05.
 - **POS.0870 Elicitation interview.** Claude draws out by questions
   what the principal has not yet articulated, rather than filling
   gaps by assumption (POS.0020); the heart of `/forge intent`. The
@@ -232,7 +234,7 @@ position that already stands elsewhere.
   (`sources/forge-run-record-health.md`, F.02). What is repeated is the
   one-item rule with the verdict line (POS.0850), a pointer to its full
   shape, and the principal's rules of conduct. That is also the first
-  instance of the pattern THR.0240 asks for: always-on is one sentence
+  instance of the pattern of POS.2110: always-on is one sentence
   and a pointer, the detail is a file read when its situation arises. A
   trial, judged by behaviour (P.04).
 - **POS.1210 One write per round.** A working conversation is one
@@ -1237,7 +1239,7 @@ position that already stands elsewhere.
   the word for every file of a project; "artefact" is reserved for the
   documents of the chain — the ones the principal composes, the
   reviewers read and the renders are generated from. The table is the
-  one page from which all of this is read, in the intent, in CLAUDE.md
+  one page from which all of this is read, in the intent, in the engine
   and in the README alike:
 
   | Group | Kind | Meaning | Written by | Versioned | Behaviour |
@@ -1379,9 +1381,9 @@ position that already stands elsewhere.
   and differently every time; what is deterministic is a script's, the
   judgement is what remains for the model (THR.0530). Decided
   2026-10-11.
-- **POS.1570** A header carries nothing that changes with a round: a
-  date or a last change is derived from the history or from the run by
-  whatever reads it. What stays is what does not
+- **POS.1570** A header carries nothing that changes with an operation:
+  a date or a last change is derived from the history or from the run
+  by whatever reads it. What stays is what does not
   change with the work: `project`, a brief's `title` and `author`, an
   index's `directory`, and `version` and `status`, which change with a
   version, never with an operation. Why: a header field written at every
@@ -1399,8 +1401,9 @@ position that already stands elsewhere.
   project, since every operation writes it; made at read time it stops
   existing as a thing to merge, and merge requests on the server stop
   conflicting on it. Decided 2026-10-17 (brief `collaboration`).
-- **POS.1610** What only the ledger knew lives in records, never in a
-  header field, so that a branch can write it; a record stands in the
+- **POS.1610** The state of a document that its body does not say lives
+  in records, never in a header field, so that a branch can write it; a
+  record stands in the
   history of the document that changed, and where no history fits, in
   the document the state belongs to: the index of a source, the
   companion of a published file, and the principal's decision for his
@@ -2120,7 +2123,7 @@ position that already stands elsewhere.
   page that nobody keeps by hand; Claude reads the page once in a
   conversation, before he does anything else, and the per-prompt hook
   tells him to (POS.1170). The page is read on demand and adds nothing
-  to what is always loaded (THR.0240): the hook carries the sentence
+  to what is always loaded (POS.2110): the hook carries the sentence
   and the pointer, the page the listing. The reasons: a list kept by
   hand goes stale; a tool named nowhere in what the model has read is
   almost never used; and a file pointed at in words is opened only if
@@ -2131,6 +2134,33 @@ position that already stands elsewhere.
   page once read is acted on late in a long conversation is seen in
   use. How the page is made and held to the scripts is the solution
   design's (SOL.1050). Decided 2026-12-04 (THR.0990).
+- **POS.2110 What is always loaded holds what must hold in every
+  message, and the rest is read when its moment comes.** CLAUDE.md is
+  loaded into every session and every subagent, and every character of
+  it is paid in each. It keeps what must hold in every message. A rule
+  of one command lives with its owner (POS.1070), a catalogue the tree
+  already says stands nowhere, and a whole block needed only at a
+  moment at which no owner is read goes to a file read on demand, which
+  one sentence of CLAUDE.md names together with that moment: a file
+  pointed at in words is opened only if the model decides to
+  (POS.2100). The size of the always-loaded text is said in characters
+  as loaded, never in lines. Neither the documentation nor the manual
+  grows poorer by it: what leaves stands where they read it. Judged by
+  behaviour: whether a file is reached for at its moment is seen in
+  use. How the files are held is the solution design's (SOL.1060).
+  Decided 2026-12-05 (brief `engine-split`).
+- **POS.2120 The parts of the always-loaded text are sorted where they
+  stand.** What CLAUDE.md says belongs to one of three parts: the AI
+  engine, the general mechanics under every framework; the framework,
+  what makes this forge Forge of Thought; development, what holds only
+  while the forge itself is developed. The part is marked in the file
+  itself, by a mark that is not loaded and stands only where the part
+  changes, so that a part can later be exported without the file being
+  cut in two and without a character added to the context. The marks
+  are a sorting and no rule of conduct, and where the boundary between
+  the parts runs is not decided by them (brief `engine-split`, The
+  boundary). How a mark is written is the solution design's (SOL.1070).
+  Decided 2026-12-05 (brief `engine-split`).
 - **POS.0940** The engine does not know the projects. `git init` and the
   remote are the user's one-off act: `/new-project` and `/spinoff`
   create files only and never touch git, and a project starting "not
@@ -2219,7 +2249,7 @@ position that already stands elsewhere.
   is (by role) and what language the conversation runs in live in
   `CLAUDE.local.md`, a file of the instance kept out of the repository,
   and everything there reaches every subagent, the isolated reviewers
-  included (THR.0240). Therefore only what must be always-on and is
+  included (POS.2110). Therefore only what must be always-on and is
   harmless in a public report lives there; the git identities — names,
   e-mail addresses, hosts — live in the user's own git configuration
   outside the engine, and instance facts are forbidden in a reviewer's

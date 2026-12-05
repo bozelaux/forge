@@ -1054,6 +1054,32 @@ stays as the research said it. The round before is saved (project
 d962b62), the light check conforming. Open now: the landing on `main`,
 with the files read on demand among the questions of its trial.
 
+2026-12-05, the same session, the landing begun: the order the
+principal accepted is the tests, the round on the intent and the
+solution design, the trial by questions in fresh sessions, the three
+checks on the branch, the merge by his hand, the release, this thread
+closed; the intent comes before the checks because the engine check
+reads the core against it. The tests passed (366). The round on the
+intent and the solution design is written, handed over to Claude and
+accepted whole: the intent 7.33 holds what this thread decided in two
+new positions, what is always loaded and what is read at its moment,
+with the measure in characters (POS.2110), and the parts sorted where
+they stand (POS.2120); Honest opinion is a position of its own
+(POS.2130), parted from Propose, never decide (POS.0860); the header
+(POS.1570) and the records (POS.1610) are reworded, the table of
+document kinds (POS.1080) no longer placed in CLAUDE.md. The solution
+design 0.96 has the files read on demand (SOL.1060) and the marks of
+the parts (SOL.1070), the universal core (SOL.0010) and five citations
+brought to them. Where this thread was cited for the pattern, the
+intent and the solution design now cite POS.2110. CLAUDE.md follows in
+three places: the legend names POS.2120, a header carries nothing that
+changes with an operation, and the sentence of Ledger on the state a
+document's body does not say. Read for the round were the places that
+name CLAUDE.md, `.claude/reference` and this thread, not the two
+documents whole. Open now: the tests after the change of CLAUDE.md,
+the map brought to it, the save of both repositories; then the trial
+by questions, the three checks, the merge, the release.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
