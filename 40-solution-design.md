@@ -1,5 +1,5 @@
 ---
-version: 0.96
+version: 0.97
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -1430,7 +1430,10 @@ boundary kept by hand or an order of work.
   `forge-migrate.py` (SOL.0800). `forge-status --remote` fetches the
   origin of each repository, which changes nothing in the working tree,
   and reports the branch against it: up to date, behind, ahead or
-  diverged, with the counts; without the flag it touches no network. The
+  diverged, with the counts; without the flag it touches no network. On
+  a branch other than main it also reports the branch against the
+  origin's main, ahead and behind with the counts, which is what a merge
+  into main will meet; the merge itself stays git's. The
   state against the origin is one function of `forge_repos.py`, which
   status and pull share. `forge-pull` prints where it moved from and to
   and the subjects of the commits between, so that the releases crossed
