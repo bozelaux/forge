@@ -846,6 +846,68 @@ hundred citations to a name with an ID and a test that every cited
 RUL exists; and from before, his verdict on the carrier, step B and
 the points of 2026-11-30.
 
+2026-12-05, a later session, the plan of finishing: the principal
+found the thread tangled, three steps of the plan left and more added
+with every session, and had it sorted. What he wants of CLAUDE.md, his
+word of that day: structure, wording and shortening, what can leave
+moved elsewhere, and the cut into three parts. The plan he accepted,
+on one branch with one merge and one release: first the move, by the
+targets the map carries; second the wording of what stays, one draft
+by Claude, one isolated reader for the meaning, his verdict section by
+section, a section left as it stands where the difference does not
+convince, and no second round; third the three parts, by a mark that
+carries the part alone and stands only where the part changes; fourth
+the landing on `main`, the tests, the three checks, the trial by
+questions in fresh sessions, the merge by his hand, the documentation
+and the release, the intent and the solution design brought to it in
+one round, and this thread closed. Shortening comes from the move and
+not from the wording: the concise draft of that morning came out
+longer than the file. Put off by that plan: the prefix RUL with the
+change of the citations to a name and an ID, decided that morning,
+until something needs to cite one rule alone, Claude's view being that
+a mark stripped before loading leaves the model no ID to find and
+that 116 marks serve the ID where the part changes in 32 places; the
+concise draft; and, outside this thread and in no thread of their own
+yet, the hooks for what may not fail, the rules loaded with a kind of
+file and AGENTS.md. The export of the AI engine stays in the brief
+`00-brief-engine-split.md`, whose step 2 still carries the old wording,
+and this thread does not wait for it. The carrier of the rules of
+development and step B are settled by the plan: they move to a file
+read on demand, `.claude/reference/development.md`, an import from the
+developer's own file being left for later. The principal's word on the
+way of work, against Claude's proposal of that session to run a
+selection of his own beside the map and to bring the map up only at
+the end: the map is held to; what is to happen stands in it, he judges
+it there, and it is brought up with every step. The map's targets
+were stale, fifteen pieces aiming at a rule loaded with a kind of
+file, dropped on 2026-11-17, and ten at hooks that do not exist; they
+were brought to what holds through `/work engine-map` (its log, row
+28; the specification 0.10, which gained the carrier a file read on
+demand and the layer development). By the map now, of the 466 content
+lines of CLAUDE.md 391 stay, 302 of the AI engine, 87 of the framework
+and 2 of development, and 75 leave in fourteen pieces: 33 to the new
+`.claude/reference/development.md` (Portability, The system's own
+project but for its last sentence, the entries SECURITY.md and
+CODE_OF_CONDUCT.md, the public folders of `docs/`), 21 to a new
+`.claude/reference/document-kinds.md` (the table of kinds and the
+files without a kind), 9 to the skill `new-reviewer`, 7 to the skill
+`save` (the step of a conflict) and 5 struck (how the per-prompt hook
+is wired). Forty-one pieces whose target lay outside CLAUDE.md stay:
+the guards that must hold without exception, the rules of isolation,
+and short pieces inside sentences the checks, the templates or `/man`
+cite, whose wording is the second step's. The principal's verdict on
+these targets is one accept of the whole proposal in the conversation,
+not row by row, and the map says so at each row. The drafts of
+`tmp/split/` are material and none of them becomes CLAUDE.md as it
+stands. Not verified: what of piece 193 the skill `new-reviewer`
+already says; why the paragraph on contracts (195) stayed on
+2026-11-17; how the summary of the map computes in Excel. The step of
+a conflict moves at a risk named in the map: it holds at a merge by
+hand too, when the skill `save` is not read, so the hook before git
+and the messages of the scripts must name the skill's path. Open now:
+the move, on a branch `claude-md`, row by row of the map; step 2 of
+the brief reworded; the principal's verdict on rows 339 to 342.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

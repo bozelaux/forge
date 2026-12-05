@@ -1,5 +1,5 @@
 ---
-version: 0.9
+version: 0.10
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -58,9 +58,10 @@ The columns, their names and values carried by the file's legend:
 - when it must hold: in every message, when a command runs, when a
   kind of file is worked, without exception, on demand;
 - the target: the layer (the AI engine, the framework, the framework
-  definition, the repository, to be parted, the user's), the carrier
-  (always loaded, a hook, a rule loaded with its kind of file, a
-  skill, a script, a template, an agent, nowhere) and the place;
+  definition, the repository, to be parted, the user's, development),
+  the carrier (always loaded, a hook, a rule loaded with its kind of
+  file, a file read on demand, a skill, a script, a template, an
+  agent, nowhere) and the place;
 - the certainty of the target, the effort of the move, its impact,
   and the rows that move with it;
 - the step of the plan in which the row is first touched, and the
@@ -84,6 +85,13 @@ The rules of filling:
   message stays always loaded; what must not fail is a hook; what
   is tied to a kind of file is a rule loaded with it; a procedure
   goes to its owner; a catalogue the tree already says goes nowhere.
+- A whole block needed only at a moment at which no owner is read
+  goes to a file read on demand, which a sentence of CLAUDE.md names
+  with that moment; a rule loaded with its kind of file is the target
+  of no piece.
+- The layer development takes what holds only while the forge itself
+  is developed; among the pieces of CLAUDE.md it stands in place of
+  the repository and the framework definition.
 - A mechanism keeps its carrier; only its layer is judged.
 - Certainty is high where the inputs agree, medium where the target
   is Claude's judgement, low where the inputs disagree or the target
