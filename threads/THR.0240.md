@@ -946,6 +946,39 @@ section by section; the accepted sections are written at once, then
 the tests, the map and the save. Claude recommends a high effort for
 the step.
 
+2026-12-05, a later session, step 2 done: the wording of what stays
+is written into CLAUDE.md on the branch `claude-md`, not saved yet.
+Claude wrote one draft of the whole file
+(`tmp/claude-md/CLAUDE.draft.md`), one isolated reader on Opus at the
+effort `xhigh` compared it with CLAUDE.md for meaning
+(`tmp/claude-md/CLAUDE.draft.verify.md`: nine findings, two that
+could mislead), and the principal judged all fifteen sections in a
+walkthrough and accepted each, five with a change against the draft.
+Long sentences are split, broken lines joined and long paragraphs
+parted by rule; no rule changed, and the names of the sections, the
+numbers of the directives, the names of the methods, the IDs and the
+paths stand. Struck as said elsewhere: the sentence on the layers
+below the intent in What this workspace is, the second spelling of
+the verdict line in Step by step, the bracket with POS.1980 in
+Persistence, and "how many scripts there are is not a rule", against
+the reader's first finding, since no count stands in CLAUDE.md and
+the intent carries the sentence. Three sentences moved inside their
+section. Taken back on the reader's findings: the two sentences on
+the numbering of files and the colon at the resource indexes.
+CLAUDE.md has 486 lines, 419 of content, 453 and 408 before: longer
+by the blank lines between paragraphs, as the plan expected of
+wording. The tests passed (366) and the map is brought to it through
+`/work engine-map` (its log, the row of step 2). Left for a round on
+the intent, the principal's word: the word "round" in the rule of
+the header (POS.1570), which does not fit one version bump per round
+(prime directive 9), and "what only the ledger knew" (POS.1610),
+which tells the past. Not verified: how the new wording behaves late
+in a long session, which `work/conduct-measure.md` measures; the
+pages of the documentation that read the sections. Open now: the
+save of this step; step 3, the three parts by a mark where the part
+changes; step 2 of the brief reworded; the principal's verdict on
+rows 339 to 342, 345 and 347 of the map; then the landing on `main`.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
