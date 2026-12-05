@@ -932,6 +932,20 @@ the wording of what stays; step 2 of the brief reworded; the
 principal's verdict on rows 339 to 342 of the map and on the rows of
 the two new files (345, 347).
 
+2026-12-05, the same session, step 2 proposed and not yet judged by
+the principal: Claude writes one draft of the whole file into
+`tmp/claude-md/CLAUDE.draft.md`, CLAUDE.md untouched until the
+verdicts; the draft splits long sentences, joins broken lines,
+strikes what CLAUDE.md says twice and the telling of how a rule came
+about, which is the history's; it changes no rule and keeps the
+reasons, the names of the sections, the numbers of the prime
+directives, the names of the working methods, the IDs and the paths,
+which about 200 citations address. One isolated reader on Opus
+compares the two versions section by section; the principal judges
+section by section; the accepted sections are written at once, then
+the tests, the map and the save. Claude recommends a high effort for
+the step.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
