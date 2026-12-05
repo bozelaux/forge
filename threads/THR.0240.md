@@ -1044,6 +1044,16 @@ specification 0.12). Open now: step 2 of the brief reworded; the
 landing on `main`, with the files read on demand among the questions
 of its trial.
 
+2026-12-05, the same session, the brief brought to the plan: step 2 of
+the plan of `00-brief-engine-split.md` (0.8) no longer cuts CLAUDE.md
+in two with an include and says what was done, the parts marked in the
+one file; what keeps the cut safe speaks of the trial of the marks,
+and a point of What is known says that a comment at the first column
+is not loaded, with what was not tried. The point on an included file
+stays as the research said it. The round before is saved (project
+d962b62), the light check conforming. Open now: the landing on `main`,
+with the files read on demand among the questions of its trial.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
