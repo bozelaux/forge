@@ -1,5 +1,5 @@
 ---
-version: 0.10
+version: 0.11
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -33,11 +33,12 @@ does or says, a rule, a fact, the description of a mechanism, a
 catalogue or a pointer that could be moved on its own. The map has
 two depths. CLAUDE.md is taken apart to that unit, and every line of
 it as it stands at the last update belongs to exactly one row, blank
-lines, headings and the fences of code blocks aside; a piece that has
-left keeps its row and owns no line. Everything else is one row per
-mechanism: a skill, a definition with its template, a genre with its
-skeleton, an agent, a script, a hook, a template, a file read on
-demand, a setting, the tests, a file of the root.
+lines, headings, the fences of code blocks and the marks of the parts
+with their legend aside; a piece that has left keeps its row and owns
+no line. Everything else is one row per mechanism: a skill, a
+definition with its template, a genre with its skeleton, an agent, a
+script, a hook, a template, a file read on demand, a setting, the
+tests, a file of the root.
 
 The columns, their names and values carried by the file's legend:
 - the number of the row, a plain running number that is the row's
@@ -92,6 +93,10 @@ The rules of filling:
 - The layer development takes what holds only while the forge itself
   is developed; among the pieces of CLAUDE.md it stands in place of
   the repository and the framework definition.
+- The part a standing piece of CLAUDE.md is marked with in the file
+  and its target layer in the map say the same: the layer is judged
+  in the map, and a verdict that changes it moves the mark in the
+  same step.
 - A mechanism keeps its carrier; only its layer is judged.
 - Certainty is high where the inputs agree, medium where the target
   is Claude's judgement, low where the inputs disagree or the target
@@ -207,8 +212,9 @@ principal's word:
    next number for what was born, naming the rows it came from; then
    the address of every standing piece in today's CLAUDE.md.
 4. Verify that every content line of CLAUDE.md belongs to exactly
-   one row, and compare the file before and after the write: only
-   the cells meant have changed.
+   one row and stands under the mark of its row's layer, and compare
+   the file before and after the write: only the cells meant have
+   changed.
 5. One row of `Deník` for the update, with the commit and the number
    of lines the addresses belong to, and the making's record in the
    specification's history.

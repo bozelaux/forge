@@ -979,6 +979,50 @@ save of this step; step 3, the three parts by a mark where the part
 changes; step 2 of the brief reworded; the principal's verdict on
 rows 339 to 342, 345 and 347 of the map; then the landing on `main`.
 
+2026-12-05, a later session, step 3 done: the three parts are marked
+in CLAUDE.md on the branch `claude-md`, not saved yet. Step 2 stands
+saved (engine 7ee25d3, project f31d606). The mark is a hidden comment,
+`<!-- part: AI engine -->`, `<!-- part: framework -->` or `<!-- part:
+development -->`, on a line of its own from the first column, above
+the text it opens and under the heading where it opens a section, and
+only where the part changes: 22 marks. A legend under the title, a
+hidden comment too, says what the marks are, that a heading goes with
+every part that has text under it and that a sentence added to the
+file goes under the mark of its part; it is the one owner of that rule
+until the intent has a position. Where the part changed inside an item
+of a list, where a mark cannot stand, the principal decided each place
+in a walkthrough, on Claude's recommendation: the sentence on `??`
+left Propose, never decide for a method of its own named `Honest
+opinion`, its words unchanged; the sentence on source content entering
+the intent and the boundary between chain and render stay where they
+stand and pass from the framework to the AI engine (rows 83 and 94 of
+the map), so that an item holds one part. A mark was first put above
+a heading and moved under it: `scripts/docs_map.py` cuts a section
+from its heading to the next, and a mark above a heading would fall at
+the end of the section before. Tried twice on a copy of the file with
+a made-up word in every mark (`tmp/comment-trial/marks/`, outside
+git): one headless session on Opus without tools and one isolated
+agent each time returned none of the 23 words and did return the plain
+control word, so the marks and the legend are stripped before loading
+in a session and in a subagent, under a heading, under the title and
+between a paragraph and the first item of a list as well; not tried
+are a compaction and late in a long session. By the map, of 420
+content lines 328 are the AI engine's, 84 the framework's and 8
+development's. CLAUDE.md has 521 lines on disk, 486 before, the loaded
+text one line more. The tests passed (366). The map is brought to it
+through `/work engine-map` (its log, the row of step 3; the
+specification 0.11): marks and legend are no content, the mark in the
+file and the layer in the map say the same and an update verifies it;
+the row of the file as a whole (216) carries the trial and its limits.
+Left for the round on the intent in step 4: a position on the marks,
+whose ID the legend then names, and whether the position Propose,
+never decide (POS.0860) is parted as the method was. Not verified: the
+pages of the documentation that read the sections, and how a writer or
+a renderer that reads CLAUDE.md from disk takes the marks. Open now:
+the save of this step; step 2 of the brief reworded; the principal's
+verdict on rows 339 to 342, 345 and 347 of the map; then the landing
+on `main`.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:
