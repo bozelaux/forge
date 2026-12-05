@@ -1,5 +1,5 @@
 ---
-version: 0.94
+version: 0.95
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -248,14 +248,36 @@ boundary kept by hand or an order of work.
   `docs/README.md`, where every page carries the one question it
   answers: the pages chosen are read in the run and the answer is
   composed from them in plain sentences, the paths named once at
-  the end. Realises: POS.1190, POS.1070, POS.1370. Choice: the index
+  the end. The Articles section of the index is no page and nothing
+  is chosen from it. With `--deep` before the question the answer
+  takes a second part under a line of its own, how the thing works
+  in general, read from `docs/articles/behind-the-forge.md` and from
+  nowhere else: its headings first, then the part that answers,
+  never the whole; a figure or a claim keeps the reservation the
+  article gives it, its mark of evidence, the model and the date
+  where the article names them, and the number of its reference with
+  the line of the article's References; where the article has
+  nothing on the question, the second part is one line saying so.
+  Without the switch the answer closes with one line naming it, and
+  so does the overview of the bare command. On a command or a method
+  the switch changes nothing, and that is said. Realises: POS.1190,
+  POS.1070, POS.1370. Choice: the index
   as the router rather than a search over the skills, since a page
   is written for the reader and carries its question, a skill is
   written for Claude; the pages read in the run rather than answered
   from the context, since an answer from memory is the risk
-  THR.0680 named; no alternative for the alias. Where:
+  THR.0680 named; no alternative for the alias; a switch rather than
+  the second part at every question, at the price that a reader must
+  know it, which the closing line pays, and rather than the model
+  judging when the article meets the question; the article named by
+  its path rather than found through the index, there being one. Of
+  these the principal judged the switch; that the article is read on
+  the switch alone, the closing line and what the switch does on a
+  command are Claude's choices on a hand-over, not yet judged by the
+  principal. Where:
   `.claude/skills/man/SKILL.md`, `.claude/skills/manual/SKILL.md`,
-  `docs/README.md`.
+  `.claude/reference/commands.md`, `docs/README.md`,
+  `docs/articles/behind-the-forge.md`.
 - **SOL.0150 The first run.** `/setup` fills `CLAUDE.local.md` from its
   template and creates `.claude/settings.local.json` with the session
   model, and offers the forge's status line once (SOL.1030). It closes with the git identity: it asks for the hosts the user
@@ -1283,8 +1305,8 @@ boundary kept by hand or an order of work.
   render is. `docs-index.py` adds a section Articles to the index:
   each file's title linked, and its first paragraph as its line. The
   planner, `docs-state.py` and `docs-check.py` read `docs/` without the
-  folder. `/man` reads an article by its headings first and then the
-  part that answers. Realises: POS.1540, POS.1190. Choice: the article
+  folder. What `/man` reads of an article, and when, is SOL.0140's.
+  Realises: POS.1540, POS.1190. Choice: the article
   as it lies against a generated page of it, since a page would retell
   it; the folder beside `docs/videos/` against the same folder, since
   the player page lists every file of its own. Where:

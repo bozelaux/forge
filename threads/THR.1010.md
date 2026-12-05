@@ -1,7 +1,7 @@
 ---
 id: THR.1010
 concerns: intent, solution-design
-origin: the release of 7.30
+origin: the principal
 owner: PCHe
 priority: high
 status: open
@@ -51,5 +51,13 @@ notes, made by a script after the push within the one proposition. It
 closes when a `--auto` release runs from the tests to its one
 proposition with no prompt and makes its GitHub release itself.
 Opened 2026-12-04.
+
+2026-12-05: the third slip is settled: release step 5 names the full
+path from the engine root, `--out projects/<slug>/renders/state.md`
+(`.claude/skills/release/SKILL.md`), the first of the two ways
+proposed; the script is left as it is, since its dry run writes
+`--out` from the place it is run. Open now: the two steps without a
+script, the GitHub release with its announcement, and the sentence on
+text posted to GitHub.
 
 <!-- Shape: templates/thread.md -->

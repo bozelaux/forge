@@ -772,6 +772,23 @@ principal's verdict on this carrier. Open now: that verdict; step B;
 the documentation run after it; his verdict on the points of
 2026-11-30; step 2 of the plan.
 
+2026-12-05: the documentation run did not wait for step B: it came
+with the release of 7.30 on 2026-12-04, 66 pages regenerated. The
+inputs of the four entries were looked at in the map after the run,
+not before the writers: all four name
+`.claude/reference/project-layout.md`. The four pages were read for
+what they take from the layout of a project,
+`docs/about/projects-and-the-engine.md` in the parts that name it:
+none is thinner for the move. Two things were found beside it and are
+settled or set aside elsewhere: `docs/reference/repository-layout.md`
+lost three paths of the comments without its writer saying so
+(THR.1020), and `docs/about/projects-and-the-engine.md` says that a
+library's repository is at its creation the project file alone, which
+was the reason of POS.1590 and is gone from it since the intent 7.31;
+the page follows at the next run. Open now: the principal's verdict
+on the carrier; step B; the documentation run after it; his verdict
+on the points of 2026-11-30; step 2 of the plan.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

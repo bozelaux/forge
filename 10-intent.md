@@ -1,5 +1,5 @@
 ---
-version: 7.30
+version: 7.32
 status: draft
 project: forge
 audience: principal + Claude only
@@ -798,8 +798,7 @@ position that already stands elsewhere.
 - **POS.1590** A project has a project file, `project.md`, written once
   at its creation and merged as text: `project`, `kind` and `language`,
   read wherever the ledger's header was read (POS.0060, POS.0960). Why:
-  once the ledger leaves git (POS.1600) they would have no home, and a
-  library's repository is at its creation this file alone. Decided
+  once the ledger leaves git (POS.1600) they would have no home. Decided
   2026-10-17 (brief `collaboration`).
 - **POS.0970** A library is a project of kind `library` — no chain: a
   ledger, `sources/` and `research/` with their indexes,
@@ -2389,17 +2388,29 @@ position that already stands elsewhere.
   parallel. A research has depths and engines, not kinds (POS.1860,
   POS.1870). Present shape 2026-11-10.
 - **POS.1190 The forge explains itself from its own definitions.** `/man
-  [command|method|question]`, alias `/manual`, is the forge's manual — a reader,
-  never a text of its own (POS.1070). Named after the Unix manual,
+  [command|method|[--deep] question]`, alias `/manual`, is the forge's
+  manual — a reader, never a text of its own (POS.1070). Named after the Unix manual,
   `/help` being a built-in of Claude Code. A need said in free words,
   `/man <question>`, is answered with the way the forge has for it:
   read from the documentation and the definitions in the run, never
   from memory, said in plain sentences and cited by path, never
   retold; where the forge has nothing, the answer says so and marks
   what Claude would do without a mechanism as his own (POS.1370),
-  which is where threads are born. One door: no command and no alias
-  of its own (REJ.0500). For the newcomer's first hour and for the
-  reader who opens the repository. Present shape 2026-11-01 (THR.0680).
+  which is where threads are born. With `--deep` the answer has a
+  second part: how the thing works in general, read from the article
+  Behind the Forge (`docs/articles/behind-the-forge.md`, POS.1540) and
+  from nowhere else, a figure with the reservation and the reference
+  the article gives it; where the article has nothing on the question,
+  the second part says so in one line. Without it the answer is the
+  forge's way alone and closes by naming the switch. Why: the article
+  is general, and what was said of it in a talk is verified by asking;
+  a switch, since a question on how to do a thing need not pay for the
+  second part. One door: no command and no alias of its own (REJ.0500).
+  For the newcomer's first hour and for the reader who opens the
+  repository. Present shape 2026-12-05 (THR.0680; the general part: the
+  principal's word). Handed over to Claude and not yet judged by the
+  principal: that the article is read on `--deep` alone, and the
+  closing line that names the switch.
 
 - **POS.1930 The scripts have tests.** The tests are kept in the engine
   beside the scripts they test; `/test` is the one door to them; a
@@ -2670,9 +2681,8 @@ position that already stands elsewhere.
   leave them alone. The files of `docs/videos/` stand in the order of
   their names; one page of the folder plays them and is kept current
   with the folder by the forge, never by hand. An article is listed in
-  the documentation's index with its title and its opening paragraph, so
-  that the manual finds it for a question on why the forge works as it
-  does (POS.1190).
+  the documentation's index with its title and its opening paragraph;
+  what the manual reads of it is POS.1190's.
   Video files (`.mp4`) never enter the tree: they go out as assets of a
   release. GitHub Pages is switched on by the principal once, by hand,
   on `main` and `/docs`, the files served as they lie; the

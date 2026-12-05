@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.82
+version: 0.83
 output: /README.md
 ---
 
@@ -35,7 +35,8 @@ shape only. -->
   reader there. It must stand alone for what it says: no claim may
   require opening CLAUDE.md or the intent.
 - Every claim must be derivable from the inputs (the only exceptions:
-  the fixed Quickstart commands, the fixed "Short on time?" paragraph,
+  the fixed Quickstart commands, the fixed commands of Ask the forge,
+  the fixed "Short on time?" paragraph,
   the fixed text of Planned architecture and the author-and-licence
   text this recipe itself carries). Invent
   nothing; omit rather than embellish. Anything superseded in the
@@ -152,7 +153,43 @@ shape only. -->
   each video has its scenes as chapters and the language is a
   switch, and where the eight short clips of the pinned list stand
   in the order of a talk. No other content in this section.
-- Section 3 is "What you get": a strictly concrete capability list —
+- Section 3 is "Ask the forge": the manual as the quickest way to
+  get to know the forge once it runs, placed here because asking
+  comes right after watching. It opens with two sentences: once the
+  forge runs (the Quickstart below), the quickest way to learn how
+  it works is to ask it; `/man` is its manual and has no text of its
+  own, every answer being read at that moment from the forge's own
+  definitions and documentation (POS.1190). Then this fenced block,
+  fixed in wording:
+
+  ```
+  /man                    # every command and working method, one line each
+  /man save               # the page of one command
+  /man walkthrough        # the page of one working method
+  /man how do I bring a document from outside into a project?
+  /man --deep why do the reviewers never see the conversation?
+  ```
+
+  Then two bold-led paragraphs. **Ask in your own words.** — a
+  question in plain language, in the language you talk to Claude in,
+  on how a thing is rightly done in the forge, gets the way the forge
+  has for it: what to type and what matters on that way, read from
+  the documentation in that run and never from memory, the pages
+  named at the end; where the forge has nothing for it, the answer
+  says so; the paragraph ends with a relative link to
+  `docs/use/look-up-a-command.md`. **Ask for the wider explanation:
+  `--deep`.** — with `--deep` before the question the answer takes a
+  second part: how the thing works in general, the principles of
+  language models and agents behind what the forge does, taken from
+  the article Behind the Forge (a relative link to
+  `docs/articles/behind-the-forge.md`), a figure with the reservation
+  and the reference the article gives it; it takes longer, so it is
+  a switch and not the default; it is the way to check what one
+  heard about the forge in a talk. Nothing else in this section. A
+  note of the recipe, never rendered: this section was composed by
+  Claude on a hand-over of 2026-12-05, and its place, heading and
+  wording are not yet judged by the principal.
+- Section 4 is "What you get": a strictly concrete capability list —
   six bullets, no philosophy (that is the masthead's job): a
   versioned document chain growing from a brief — your idea put
   together, yours by your approval — through the intent to the
@@ -173,7 +210,7 @@ shape only. -->
   `docs/about/renders-and-recipes.md`, the sources to
   `docs/about/sources-and-research.md`, git to
   `docs/about/persistence-in-git.md`).
-- Section 4 is "What is new in <major>", the major being the newest
+- Section 5 is "What is new in <major>", the major being the newest
   approved section of RELEASE-NOTES.md. One short bold-led paragraph
   per thing that section's opening paragraph says the major closed,
   in its order, and one per command born in the span (the Added
@@ -182,7 +219,7 @@ shape only. -->
   sentences, ending with a relative link to the page of `docs/` the
   index lists for it. A closing line points to RELEASE-NOTES.md for
   the full account. Nothing older than the newest major.
-- Section 5 is a Quickstart with a common head and two named paths.
+- Section 6 is a Quickstart with a common head and two named paths.
   The head, "First, once per machine", is a short fenced block: a
   comment line that git, Python and Claude Code must be installed
   first (what and how is `docs/start/install.md`), clone this
@@ -210,7 +247,7 @@ shape only. -->
   whoever develops it; a user never needs it; the first sitting from
   nothing to a saved intent is
   `docs/start/first-result.md`.
-- Section 6 is "The document chain in one picture". It carries the
+- Section 7 is "The document chain in one picture". It carries the
   artefacts of the chain in one row and everything else branching
   from it: the renders of each layer, a work product standing on its
   own like a brief, and the growth. It is this mermaid block, pinned
@@ -250,12 +287,12 @@ shape only. -->
   callout block, one line: a render is never edited by hand — what is
   iterated is its recipe. No other callout anywhere, and nothing
   else in this section: the chain is explained in `docs/`.
-- Section 7 is "Planned architecture", carried word for word as the
+- Section 8 is "Planned architecture", carried word for word as the
   Template has it: the picture, its link absolute to the forge's own
   project on GitHub so that GitHub shows it, the four steps and the
   line on the working names. Nothing added, nothing taken from
   elsewhere.
-- Section 8 is "Documentation". It opens with one sentence: the
+- Section 9 is "Documentation". It opens with one sentence: the
   documentation of the forge is in [`docs/`](docs/README.md), pages
   of one topic each, generated from the engine like this README.
   Then the three readers as three bullets, one line each, taken from
@@ -411,17 +448,23 @@ per the instruction; no closing line>
 pinned order, one sentence each and the two links watch / read; the
 closing sentence on the course page>
 
-## 3. What you get
+## 3. Ask the forge
+<the two opening sentences; the fixed block of five commands; the
+two bold-led paragraphs per the instruction: Ask in your own words,
+with its link into docs/, and the switch --deep, with its link to
+the article>
+
+## 4. What you get
 <the six concrete capability bullets per the instruction, each
 ending with its link into docs/>
 
-## 4. What is new in <major>
+## 5. What is new in <major>
 <one bold-led paragraph per thing the newest approved section of
 RELEASE-NOTES.md says the major closed, and per command born in the
 span, each ending with its link into docs/; a closing line pointing
 to RELEASE-NOTES.md>
 
-## 5. Quickstart
+## 6. Quickstart
 <common head "First, once per machine" as a fenced block: git,
 Python and Claude Code installed first (docs/start/install.md) →
 clone this repository → claude from the engine root → /setup
@@ -437,13 +480,13 @@ projects/, untracked by the engine — that is why you name it first;
 one sentence on projects/forge, the forge's own project a user never
 opens; the first sitting is docs/start/first-result.md>
 
-## 6. The document chain in one picture
+## 7. The document chain in one picture
 <the pinned star chain diagram (mermaid) with its legend line; one
 line per artefact from the definitions, each linked to its docs
 page; the one sentence on layers taken as needed; the
 render-never-hand-edited callout>
 
-## 7. Planned architecture
+## 8. Planned architecture
 
 ![From a monolith to a family of forges](https://raw.githubusercontent.com/pche-broken-artist/forge/main/renders/forge-evolution.png)
 
@@ -467,7 +510,7 @@ Forge of Thought grows in four steps.
 
 Anvil, Forge of Proof and Forge of Form are working names.
 
-## 8. Documentation
+## 9. Documentation
 <one sentence with the link to docs/README.md; the three readers as
 bullets, each opening with its video to watch and then where to
 begin reading; the version and date the documentation was generated
@@ -476,10 +519,10 @@ heading in the index with one sentence on what it holds; then the
 two sentences on how the videos are made, with the link to the page
 on making one>
 
-## 9. Author and licence
+## 10. Author and licence
 <the fixed author-and-licence text>
 
-## 10. About this README
+## 11. About this README
 <this file is a render of projects/forge — regenerated by
 /render readme, never edited by hand; fixes go into the recipe or the
 inputs; the documentation is generated the same way and its index
