@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: high
-status: open
+status: closed
 ---
 
 The size of CLAUDE.md. 523 lines on 2026-09-03 and
@@ -1106,6 +1106,29 @@ and left it as telling the past; that held for its line on what only
 the ledger knew, not for the line on today's shape of a project. Open
 now: the merge into `main` by the principal's hand, in both
 repositories; then the release and the closing of this thread.
+
+2026-12-06, the landing and the close: the principal merged the
+branch `claude-md` into `main` by fast-forward in both repositories
+(project cae8372, engine e4c53d0), and the engine was released as
+7.33 (engine 883a489, project 46df668): the tests passed (367), the
+three checks of the release found two things, both mended and closed
+(FND.5490, FND.5500), and the documentation was made again, 98 pages
+rewritten and one new on the core and what is read on demand, its
+run report filing six findings left for a round after the release.
+What this thread decided stands in the intent 7.33, what is always
+loaded and what is read at its moment with the measure in characters
+(POS.2110), the parts sorted where they stand (POS.2120) and Honest
+opinion (POS.2130), in the solution design 0.98 (SOL.1060, SOL.1070),
+in the five files of `.claude/reference/` that CLAUDE.md names, and
+in the map `work/engine-map.xlsx`. CLAUDE.md stands at 25,526
+characters loaded, 57,917 on 2026-11-15. Watched elsewhere: whether
+the file of development is reached for (THR.1040) and the files
+without a kind (THR.1050); the export of the AI engine stays in the
+brief `00-brief-engine-split.md`. Put off by the plan of finishing
+and standing in no thread of their own: the prefix RUL, the hooks for
+what may not fail, the rules loaded with a kind of file and AGENTS.md;
+a thread is opened for any of them on the principal's word. The
+thread is closed.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
