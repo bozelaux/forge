@@ -967,7 +967,7 @@ verdict on the whole ID, the rest a `changed` record of the history
   library replaced by `<library>` before filing, the redaction said in
   their front-matter; the rest of their text as it came.
 - **Reason:** filed word for word it would add instance facts of the
-  kind THR.1040 holds open; not filed, the audit trail of an isolated
+  kind THR.1060 holds open; not filed, the audit trail of an isolated
   review would be a decision of the party it reviewed (CHL.0840). A
   report not yet filed is redacted before, as `/ingest` redacts a
   source before its registration (step 0), so nothing immutable is

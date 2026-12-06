@@ -1,46 +1,30 @@
 ---
 id: THR.1060
 concerns: intent
-origin: challenges/2026-11-13-challenge-cto-1327-15d1.md
+origin: the principal
 owner: PFL
-priority: high
+priority: medium
 status: open
 ---
 
-What a contributor's round in the forge's own chain is (CHL.0800). A
-contributor is the principal of his round in his own clone; what of it
-the forge holds is the integrator's word. Proposed to the integrator:
-the merge of a pull request is the adoption of its rounds as the
-forge's; what the integrator does not hold he changes or reverts before
-the merge; the handle in the history says who proposed and decided each
-change. The first case: intent 7.2 to 7.5 with DEC.0590, DEC.0600,
-DEC.0580 and the threads THR.1040, THR.1050 and this one, the round of
-PFL on the branch of the SAD, not yet seen by the integrator. For his
-word at that merge as well: whether the pass of THR.0640 comes before it
-or DEC.0440 is withdrawn (CHL.0810), and the recommendation that a first
-SAD on real work be made before the pull request (CHL.0780, CHL.0830).
-Opened 2026-11-13.
-
-2026-11-25: the recommendation of CHL.0780 is done: a first SAD made
-on real work, in a project of the contributor's instance, from its BRD
-and solution design, with the organisation's architecture repository
-as the baseline. It found one gap in the SAD's definition, opened as
-THR.1070, and showed that the light check does not see the elements,
-which decided THR.1050: a check `check-sad`, built on the branch
-(SOL.1060, design 0.66). The round on the branch now spans intent 7.2
-to 7.6 and design 0.65 to 0.66; open for the integrator's word at the
-merge: the adoption of these rounds, and whether the pass of THR.0640
-comes before the merge or DEC.0440 is withdrawn in words (CHL.0810).
-
-2026-11-29: the round ported onto main at intent 7.25, as intent 7.26
-and design 0.89, its numbers renumbered where main had taken them
-(POS.0220, POS.1790). The pass of THR.0640 was made on main on
-2026-11-10 and the thread closed there, before the positions of the
-SAD were written; the question of CHL.0810 is answered by the
-integrator's own round, and POS.2110 to POS.2170 stood outside that
-pass (DEC.0590). Open for the integrator's word at the merge: the
-adoption of the rounds of intent 7.2 to 7.7 and design 0.65 to 0.67,
-ported as 7.26 and 0.89.
+Instance facts in the project's committed files. The forge's own
+project is public, and the principal's word of 2026-11-10 is that no
+name of a person or an organisation, of its tools, repositories,
+templates or boards, nor a mention that one exists, enters it. Files
+committed before that word carry them: the slug of a private library
+as a dependency of the BRD brief, its history, its two research notes
+of 2026-10-13 and the research index; a challenge of 2026-10-17; the
+light check reports of October, some with local paths of a
+contributor's machine; renders/state.md; the ledger archive; the
+history archives of the intent and of the executive pitch recipe.
+Most of them are immutable by process rule, so the clean-up needs a
+decision: an exception like POS.0220's, a rewrite of git history, or
+a public copy without them. Open as well: whether a public remote
+already carries them (not verified on 2026-11-11), and why
+scripts/docs-check.py (POS.0950) did not catch them, beside its false
+positives on single words of the instance file seen in the research
+of 2026-11-10. Until settled, nothing of this project goes to a public
+remote. Opened 2026-11-11.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
