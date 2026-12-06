@@ -1265,3 +1265,5 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 7.35 | PFL | FND.5690 | changed | renumbered at the merge of main at 7.33: FND.5540 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: FND.5540
 - 2026-12-06 | 7.35 | PFL | FND.5700 | changed | renumbered at the merge of main at 7.33: FND.5550 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: FND.5550
 - 2026-12-06 | 7.35 | PFL | FND.5710 | changed | renumbered at the merge of main at 7.33: FND.5560 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: FND.5560
+- 2026-12-06 | 7.35 | PFL | the operating layer | changed | the persona architecture-board says it challenges a SAD as the board that approves it would and approves nothing, as POS.2210 has it (FND.5720) | Was: description: the architecture board that approves a SAD; Lens: You are an architecture board: architects who approve a change to the landscape they answer for
+- 2026-12-06 | 7.35 | PFL | FND.5720 | closed | resolved: the persona's description and Lens say it challenges as a board would and approves nothing (intent 7.35, the operating layer)
