@@ -1,5 +1,5 @@
 ---
-version: 0.97
+version: 0.98
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -652,7 +652,8 @@ boundary kept by hand or an order of work.
   from `templates/project.md` and never by a round; read in place of the
   ledger's header by `forge-clone`, `/import-project`, `/new-project`,
   `/forge`, `/recipe`, the ledger script and prime directive 6 of
-  CLAUDE.md. Realises: POS.1590, POS.0060, POS.0960. Choice: a file of
+  CLAUDE.md. A fixture project carries `fixture: true` (SOL.0830).
+  Realises: POS.1590, POS.0060, POS.0960. Choice: a file of
   its own against the header of the ledger, which leaves git (SOL.0680);
   no other home was found. Built 2026-10-19 in the first release (the
   cutover plan, R1.03, R1.10). Where: `templates/project.md`,
@@ -660,8 +661,7 @@ boundary kept by hand or an order of work.
   `.claude/reference/project-layout.md`,
   `scripts/forge-clone.py`, `.claude/skills/new-project/SKILL.md`,
   `.claude/skills/import-project/SKILL.md`,
-  `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`. A
-  fixture project carries `fixture: true` (SOL.0830).
+  `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`.
 - **SOL.0680 The ledger made at read time.** `scripts/forge-ledger.py
   <slug>` builds `ledger.md` from the documents and writes it gitignored
   (`projects/<slug>/.gitignore`, the forge's own project's like any
@@ -1707,8 +1707,13 @@ boundary kept by hand or an order of work.
   clone is makes no difference, every user of the engine migrates his
   own projects (CHL.0540); the map, `check-project` and every writing
   skill say "shape before the migration, run `/migrate`" on a project of
-  the old shape and do not write. Realises: POS.1740, POS.0940,
-  POS.0820. Choice: one script and one command against the hand
+  the old shape and do not write. The tag before a migration is taken
+  per project immediately before its `/migrate` and the engine's before
+  its own; the way back from a tag is the principal's hand through git,
+  a reset and a forced push or a revert, on a protected main a
+  maintainer's, and always the engine and every project together, since
+  the engine refuses the old shape once released (CHL.0420). Realises:
+  POS.1740, POS.0940, POS.0820. Choice: one script and one command against the hand
   migration of POS.0940, since every clone must come out the same; marks
   against an engine version in the project, which POS.0940 refuses.
   Built 2026-10-19 in the first release (the cutover plan, R1.13, R1.19,
@@ -1716,12 +1721,7 @@ boundary kept by hand or an order of work.
   `.claude/skills/migrate/SKILL.md`, `.claude/skills/pull/SKILL.md`,
   `.claude/skills/forge/SKILL.md`, `.claude/agents/check-project.md`,
   `templates/ledger.md` (the archive's shape),
-  `.claude/reference/commands.md`, `CLAUDE.md` (Persistence). The tag before a migration is taken per project
-  immediately before its `/migrate` and the engine's before its own; the
-  way back from a tag is the principal's hand through git, a reset and a
-  forced push or a revert, on a protected main a maintainer's, and
-  always the engine and every project together, since the engine refuses
-  the old shape once released (CHL.0420).
+  `.claude/reference/commands.md`, `CLAUDE.md` (Persistence).
 - **SOL.0830 The fixture.** `tests/fixture`: a synthetic thought
   project of the current shape, written by hand on 2026-11-07, with a
   made-up subject and one of each kind of document the scripts read:
