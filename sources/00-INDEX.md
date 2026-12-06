@@ -259,9 +259,17 @@ to its own 00-INDEX.md. -->
 - **Use for:** the template of the render recipe of the user-stories layer; checking that a render pastes into Jira and Confluence with the story's parts on lines of their own
 
 ### `engine-split/`
-- **What:** measurements and outputs of checks made while the split of the forge into a base and layers is worked; a growing bundle, each file immutable from its registration, catalogued by its own `00-INDEX.md`. Holds the baseline of 2026-11-14 before the rebuild of CLAUDE.md: the output of `/context all`, the report of `/doctor`, the report of `/doctor prompt-audit` and the quality report of the plugin `claude-md-management`. Since 2026-11-16 also the measurement of the forge's conduct before and after the change of the model, from the session logs.
-- **Origin:** sessions of the forge; outputs of Claude Code's own commands, pasted or written by Claude, ingested on the principal's word.
+- **What:** measurements and outputs of checks made while the split of the forge into a base and layers is worked; a growing bundle, each file immutable from its registration, catalogued by its own `00-INDEX.md`. Holds the baseline of 2026-11-14 before the rebuild of CLAUDE.md: the output of `/context all`, the report of `/doctor`, the report of `/doctor prompt-audit` and the quality report of the plugin `claude-md-management`. Since 2026-11-16 also the measurement of the forge's conduct before and after the change of the model, from the session logs. Since 2026-12-04 also an external review of CLAUDE.md by another model, not verified.
+- **Origin:** sessions of the forge; outputs of Claude Code's own commands, pasted or written by Claude, ingested on the principal's word; since 2026-12-04 also a review by another model, saved into the bundle by the principal.
 - **Date:** 2026-11-14, from the ingest
 - **Form:** text
 - **Role:** material for the split of the forge into a base and layers (brief `engine-split`): measurements and outputs of checks that will be repeated and compared as the work goes on; what each file is for is its entry in the bundle's index.
 - **Use for:** the figures and findings before a step of the split, to compare with the same measurement after it.
+
+### `generated-claude-md-commands.md`
+- **What:** An article in Czech, "Vygenerované CLAUDE.md mají víc užitečných příkazů než ty psané ručně", reporting figures from a database of about 110 000 public CLAUDE.md files on GitHub (June to November 2026) and a closer sample of 2 433 live, popular projects: how many files carry a command for the tests and for a single test, files made by `/init` against files written by hand, how files grow between versions and what is mended in them, the move to AGENTS.md, how rarely an agent's memory and the upkeep of documentation are asked for, and a checklist of five things to look at in one's own file with a way of telling whether a rule still earns its place. The author calls the figures indicative, public repositories only.
+- **Origin:** Patrick Zandl, Vibecoding.cz; extract of `https://www.vibecoding.cz/articles/claude-code/vygenerovane-claude-md-maji-vic-uzitecnych-prikazu-nez-ty-psane-rucne/`, downloaded 2026-11-30 (markitdown), cut to the article: the site's menu, tracking image, author's card, newsletter and footer removed
+- **Date:** 2026-11-30, from the content
+- **Form:** extract of the web page
+- **Role:** a source on the optimisation of CLAUDE.md, to be used in the thread on making CLAUDE.md leaner (THR.0240)
+- **Use for:** what the field's CLAUDE.md files carry and lack, in figures; the checklist and the three ways of judging whether a rule still makes sense, when the size and the content of CLAUDE.md are worked

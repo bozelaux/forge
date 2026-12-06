@@ -475,6 +475,439 @@ the AI engine's sentences that lean on the framework's, Roles and
 the word principal. Next: step 2 itself, first the trial whether an
 isolated agent sees an included file, then the cut on a branch.
 
+2026-11-30: a source on the optimisation of CLAUDE.md is registered,
+`sources/generated-claude-md-commands.md`, an article with figures
+from public CLAUDE.md files, and its thoughts are to be worked in
+this thread, the principal's word of that day. Three questions he
+named first: whether CLAUDE.md is to become AGENTS.md; an include by
+`@` against a path written as text; what of CLAUDE.md can leave for
+a hook. What follows is Claude's view, his own, not judged; the
+documentation of Claude Code was not read for it, and what is called
+verified is what the paragraphs above verified. On AGENTS.md: not
+now. The article advises it to teams whose people use several agents,
+while the rules of CLAUDE.md lean on skills, isolated agents and
+hooks, which another agent would read and not have, so that the wall
+before git would not hold and no reviewer would exist; nearly every
+skill, check and page cites "CLAUDE.md" with a section, and it is
+the one text every isolated agent receives. The question has its
+place at step 2, as whether a standalone AI engine is for Claude Code
+alone. Not verified: the article's sentence that Claude Code reads
+AGENTS.md where no CLAUDE.md exists, and whether an isolated agent
+would receive it. On the include: the forge already does what the
+article advises, read as a path written as text, opened when needed,
+against an import, loaded always; Claude is not sure of that reading
+of the article's words. The files of `.claude/reference/` are named
+as text since 2026-11-16 and were found unasked in three sessions; an
+included file loads with the file that includes it (verified
+2026-11-28). For step 2: `@` only for what must hold in every
+message, a path as text for the rest. The article's line of 200
+lines, for orientation only, the measure being conduct: by the map
+267 lines are to stay always loaded and 81 of them need not hold in
+every message. On hooks: four rules can be held by a program, as a
+deny before the write, the one thing that acts in time (2026-11-17):
+the histories and `decisions.md` written by `forge-record.py` alone,
+a deny of Edit and Write on them; the ledger written by nobody, the
+same on `ledger.md`; the immutable documents, a deny of a change to a
+file that exists in reviews, challenges, research, the sources and
+the closed threads, the birth of a file allowed, with the exceptions
+of an index and of the renumbering at a clash; a render never edited
+by hand, the weakest, since `/render` writes there itself. The rules
+of judgement cannot go: consent before a step, propose never decide,
+the language, plain speech. The gain is reliability and not lines,
+the sentence with its reason staying in CLAUDE.md; CLAUDE.md says
+today that immutability is a process rule and not a mechanism, so a
+hook there is a change of the intent; the matter overlaps the gate in
+front of the tools (THR.0400). Not verified: whether a hook holds for
+the writes of an isolated agent. Further thoughts of the article
+worth working: a rule that names a path or a command that does not
+exist is stale and can be found by a test of `tests/`; a sentence of
+why beside every rule, which the forge keeps in the positions of the
+intent, the parked findings FND.3690 to FND.3800 being that debt; a
+rule switched off on trial after a new model, which leans on the
+measure of conduct (`work/conduct-measure.md`) and on the test of
+behaviour (THR.0600). Open now: the principal's verdict on each
+point, and the three unverified sentences checked on today's
+documentation, on his word, since that touches the network.
+
+2026-12-04: a fourth file of `.claude/reference/` is read on demand,
+and the first that no sentence of CLAUDE.md names: the index of the
+scripts, `.claude/reference/scripts.md`, made from the scripts'
+headers, which the per-prompt hook tells Claude to read once in a
+conversation before anything else (POS.2100, SOL.1050; the course and
+the trials stand in THR.0990). The listing imported into CLAUDE.md was
+weighed there and set aside by this thread's measure: it would load
+into every session and every reviewer's run. The hand-kept list of
+scripts left the layout of the engine's root for a pointer to the
+index, fifty lines of that file replaced by seven; CLAUDE.md is
+unchanged. For the
+measure of conduct: in fresh contexts the page was read first and the
+script used, the counts small; whether a page once read is acted on
+late in a long session, and whether the hook's sentence is followed
+there at all, is watched in use, the principal seeing it at the start
+of a session and after a compaction. The second research note of that
+day
+(`research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`)
+answers on the vendor's documentation two of the questions this thread
+left unverified, how an import and a hook at the start of a session
+load and what survives a compaction. Not done: the map
+(`work/engine-map.xlsx`) has no row for the lister and the page.
+Where the thread stands is unchanged: the principal's verdict on the
+points of 2026-11-30, then step 2 of the plan.
+
+2026-12-04, a later session: an external review of CLAUDE.md by
+another model is registered in the growing bundle,
+`sources/engine-split/gemini-claude-md-review.md`, its role inferred:
+six findings by weight and a warning on the citations of sections.
+The principal's word of that day: it is not walked; the source is
+cited here with Claude's view of it. What follows is that view, his
+own, not judged. Read against the disk that day, the review's line
+numbers hold at 606 lines and most findings point at real places; it
+does not know this thread's history, step 1 or the decisions of
+2026-11-17, and it names no kind of place the brief
+`00-brief-engine-split.md` does not have. It is wrong in three ways.
+Of findings 3, 4 and 5 it says that a skill already owns the rule and
+CLAUDE.md repeats it, where the skills ingest, render, publish,
+release and new-reviewer cite CLAUDE.md as the owner: a move there is
+the choice of a new owner with its citations repointed, not the
+strike of a copy. It counts about 60 citations of a section of
+CLAUDE.md, where a search finds about 170: 108 in `.claude`, 25 in
+the scripts, 36 in the templates, 3 in the tests. Among its targets
+it names `projects/forge/CLAUDE.md`, a file that does not exist and,
+by what was verified on 2026-11-28, would not load when `scripts/`
+is worked. Finding by finding: 1, the trees of a project and of a
+library, holds and is the largest single block, 94 lines of the 122
+of Repository layout; 2, rules of conduct said several times, holds
+as an observation, but the repetition by the hook is the design
+(POS.1170) and this is where a cut risks most, to be done only beside
+the measure of conduct (`work/conduct-measure.md`), the sentence on
+how the hook is wired (lines 109 to 113) being its one low-risk
+piece; 3, Document chain, holds for details only, the public folders
+of `docs/`, the outline of the documentation and the fields of an
+index, the rules staying; 4, Portability and The system's own
+project, about 29 lines that hold only while the engine is worked,
+are the candidate for the rule with `paths` left on 2026-11-17, while
+the preconditions of the commands stay, one owner cited by the skills
+of those commands; 5, the paragraph on contracts and a Lens stands in
+CLAUDE.md alone and is read by the isolated agent itself, so only its
+half on how a reviewer is authored could leave; 6, exceptions and
+dense sentences, belongs to the wording of what stays and is not done
+without the measure. All six are work of step 4, where the plan has
+step 2 next: the order of the steps is the principal's to judge.
+Found the same day on the tree, before the review arrived: only the
+root of the engine left CLAUDE.md on 2026-11-16; the trees of a
+project and of a library were put to step 4 by an assumption of
+Claude's (ASM.0270 of the map's specification), by its own record
+against the map's rule, and by Claude's reading of the records the
+doubt it names, that the notes stand in no other place, was weighed
+against a strike, before the move word for word into a file read on
+demand existed; no record was found of the trees judged again by that
+way. Decided by the principal the same day, on Claude's
+recommendation: the two trees leave CLAUDE.md first, then the rules
+that hold only while the engine is developed. The trees, rows 123 to
+129 of the map, 94 lines, move word for word into a new file read on
+demand, `.claude/reference/project-layout.md`, the row on a project's
+own CLAUDE.md and `/export` (128) with them; the section Repository
+layout keeps its heading, one sentence naming the two files with the
+moment each is reached for, and the entries of the root that carry a
+rule. The map records the rows as moved, as it did the root's, with a
+row for the new file, one for the new sentence and one of the log, in
+the same step as the move; the parting of row 123 between the layers
+stays open and passes to the new file; ASM.0270 leaves the map's
+specification with a record. The readers to repoint: the project
+check in three places, whose Lens must name the new file since the
+tree no longer reaches it in CLAUDE.md, the release skill, the genres
+readme and release-notes, two messages of `scripts/forge-check.py`,
+the opening of `.claude/reference/repository-layout.md`, three places
+of the solution design and seven pages of the documentation map; six
+recipes take CLAUDE.md whole, the contributing recipe reading the
+names of the chain's files from it. Nothing of the move is done. The
+map was found current: it was brought to CLAUDE.md of commit 435793f
+earlier the same day (its log, row 25), CLAUDE.md has not changed
+since, and it lacks only rows for `scripts/forge-scripts.py` and
+`.claude/reference/scripts.md`; four templates of definitions are
+named by no row of a mechanism, not looked into. The rules of
+development are analysed and not decided: 33 lines, Portability, The
+system's own project and the entries SECURITY.md and
+CODE_OF_CONDUCT.md; of four carriers weighed Claude recommends an
+import from the developer's `CLAUDE.local.md`, the rules staying
+always loaded for whoever develops the engine and costing no one
+else anything, against a rule with `paths`, the forge project's own
+CLAUDE.md and a file read on demand; it needs a trial that such an
+import is expanded, returns after a compaction and reaches an
+isolated agent, which step 2 of the plan needs as well, and a
+position in the intent first. Not verified: why the paragraph on
+contracts stayed on 2026-11-17; whether the light check reads the
+tree in other words. Open now: the move of the trees, on a branch;
+the principal's word on the carrier of the rules of development; his
+verdict on the points of 2026-11-30; step 2 of the plan.
+
+2026-12-04, the same session, the move: the trees of a project and of
+a library are out of CLAUDE.md, on the branch `project-layout` of the
+engine and of this project; `main` is untouched. CLAUDE.md went from
+606 lines to 514, 466 of them content. The 94 lines stand in
+`.claude/reference/project-layout.md`, read on demand, and the section
+Repository layout keeps its heading, one sentence naming the two files
+with the moment each is reached for, and the entries of the root that
+carry a rule (engine commit 6a5237b). Repointed with it: the project
+check in three places, which reads the file first, the release skill,
+the genres readme and release-notes, two messages of
+`scripts/forge-check.py` and the layout of the root. Four comments of
+the tree cited a section of CLAUDE.md by its bare name and now name
+CLAUDE.md first, as the layout of the root does since its own move:
+the one change of wording the move brought (commit b80e7db). The tests
+passed, 366 on the machine, and CI passed at both commits, four jobs
+each. The map is brought to it through `/work engine-map` (its log,
+row 26; the specification 0.9): rows 123 to 129 are moved; the
+sentence on the root is changed (326); the new sentence has a row
+(339) and the file one (340), to which the parting of row 123 between
+the layers passed, still open; the index of the scripts and its lister
+have their rows (341, 342); the four templates of definitions are
+covered by row 231; ASM.0270 has left the specification with its
+record. The new rows carry no verdict of the principal. Not done,
+before `main`: a trial that the file is reached for without a prompt,
+three questions in fresh sessions, and one run of the project check,
+which has not run since the move; the solution design, which names the
+layout in CLAUDE.md in three places, and the intent brought to it; the
+seven pages of the documentation map that take `CLAUDE.md#Repository
+layout`; the recipes that take CLAUDE.md whole, the contributing
+recipe looked at for the names of the chain's files; then the merge,
+by the principal's hand. Open now: that trial and what stands before
+`main`; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
+2026-12-04, the same session, the trial and the design: the file is
+reached for without a prompt, in three runs of three. Three isolated
+agents on Opus, each in a fresh context with one question that did not
+name the file (what `renders/state.md` is and what writes it; where a
+file made by hand may lie; what a library consists of), opened
+`.claude/reference/project-layout.md` first and answered right, by
+their own reports and the count of their tool uses, two, two and one;
+no transcript was read. Three runs, fresh contexts, isolated agents:
+it says nothing of late in a long session or of a session after a
+compaction. The project check ran once on the branch, on Opus where
+its agent file names the session model: one finding, low, apart from
+the move, three paths of the solution design with a space inside them
+(FND.5350), nothing on Structure; its report does not show whether the
+agent opened the new file. The solution design is 0.93: SOL.0640,
+SOL.0670 and SOL.0720 name `.claude/reference/project-layout.md` where
+they named Repository layout of CLAUDE.md, SOL.0720 the table of
+prefixes for the THR row, and the finding is mended in SOL.0330 and
+SOL.0930 and closed (project commit cd3df63, the light check
+conforming before it). The intent names the layout of a project
+nowhere and does not change. The map carries it through `/work
+engine-map` (its log, row 27; the specification stays 0.9): what was
+measured, with its limits, at the row of the sentence (339), the run
+of the check at the row of the file (340), and the origin of the rows
+of the five files read on demand and of the sentences that point at
+them brought to the design as it stands, each naming the items that
+name its file by path; the two rows of the root's layout (326, 335)
+named SOL.0640 and SOL.0950 where the design names the file in
+SOL.1050, and are mended; CLAUDE.md has not changed since row 26. Not
+done, before `main`: the seven pages of the documentation map that
+take `CLAUDE.md#Repository layout`; the recipes that take CLAUDE.md
+whole, the contributing recipe looked at for the names of the chain's
+files; then the merge, by the principal's hand. Open now: what stands
+before `main`; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
+2026-12-04, the same session, the recipes and the documentation: every
+recipe of every project on the machine was read for what it takes
+from CLAUDE.md. Eight take CLAUDE.md among their inputs, six of this
+project and two of another; one asked it for what moved, the names of
+the files of the chain: `recipes/contributing.md` is 0.14 and reads
+them in `.claude/reference/project-layout.md`. No other recipe asks
+for the tree of a project or of a library; the two genres were
+repointed with the move. The documentation was read and not run:
+`/document` runs on `main` only, so the pages follow the merge and
+cannot come before it, against what the paragraph above says. Nothing
+in the run fails: the section Repository layout still stands, so the
+input `CLAUDE.md#Repository layout` of seven entries of the map
+resolves, its content has changed and the script marks the seven pages
+to be regenerated. Four of them take from that section what is no
+longer there, the tree of a project or of a library:
+`docs/reference/repository-layout.md`, which mirrors it whole,
+`docs/reference/history-companion.md`,
+`docs/use/share-material-through-a-library.md` and
+`docs/about/projects-and-the-engine.md`. They come out whole only if
+the planner names the new file among their inputs, which its
+definition tells it to and which it did for the layout of the root in
+November; if it does not, the writer writes the page thinner and says
+so in its report, and `docs-check.py` does not see it. To look at, at
+the first run on `main`: the inputs of those four entries in the new
+map, before the writers are launched. Not done: the merge, by the
+principal's hand, and after it the documentation run. Open now: the
+merge; the principal's word on the carrier of the rules of
+development; his verdict on the points of 2026-11-30; step 2 of the
+plan.
+
+2026-12-04, the same session, the merge and the carrier: the three
+checks of a release ran on the branch before the merge, light
+conforming, engine five findings and project one, all six settled
+(FND.5360 to FND.5410; the solution design 0.94, the intent 7.30);
+the reports carried the machine's paths, which opened THR.1000. The
+principal merged both branches into `main` by fast-forward, the
+project first (89b9323), then the engine (e225857), CI passing on all
+four jobs; step A stands on `main`. The documentation run is put off
+by the principal's word until after step B, so that it runs once;
+until then the pages on the layout of a project stay a step behind.
+At that run, before the writers are launched, the inputs of the four
+entries named above are looked at in the new map. Step B is to run on
+a branch of its own from `main`. The carrier of the rules of
+development, as Claude proposes it after the principal's remark that
+anyone who sends a pull request develops the forge, not he alone: the
+rules in a public file of the engine, such as
+`.claude/reference/development.md`; the line that imports it written
+into each developer's own `CLAUDE.local.md` by `/setup` on his yes,
+offered also where a clone of `projects/forge` stands beside the
+engine; CONTRIBUTING saying it in one sentence; a contributor without
+the line still held by CI and by the check `engine`, which would read
+the file from disk. Against: a CLAUDE.md of the forge's own project,
+which Claude, unverified, understands to load only when files beneath
+it are read. To verify at the vendor and by a trial on Opus before
+anything is written: that the import is expanded, returns after a
+compaction and what an isolated agent sees of it. Not decided: the
+principal's verdict on this carrier. Open now: that verdict; step B;
+the documentation run after it; his verdict on the points of
+2026-11-30; step 2 of the plan.
+
+2026-12-05: the documentation run did not wait for step B: it came
+with the release of 7.30 on 2026-12-04, 66 pages regenerated. The
+inputs of the four entries were looked at in the map after the run,
+not before the writers: all four name
+`.claude/reference/project-layout.md`. The four pages were read for
+what they take from the layout of a project,
+`docs/about/projects-and-the-engine.md` in the parts that name it:
+none is thinner for the move. Two things were found beside it and are
+settled or set aside elsewhere: `docs/reference/repository-layout.md`
+lost three paths of the comments without its writer saying so
+(THR.1020), and `docs/about/projects-and-the-engine.md` says that a
+library's repository is at its creation the project file alone, which
+was the reason of POS.1590 and is gone from it since the intent 7.31;
+the page follows at the next run. Open now: the principal's verdict
+on the carrier; step B; the documentation run after it; his verdict
+on the points of 2026-11-30; step 2 of the plan.
+
+2026-12-05, the same day, the cut: the principal turned step 2 of the
+plan. CLAUDE.md is cut into three parts, AI engine, framework and
+development, inside the one file and with no import for now, so that
+a script can later take the AI engine out into a repository of its
+own; development may later be loaded on choice at the start of a
+session; regrouping the file by part is a later step on a branch,
+measured by `work/conduct-measure.md`, the numbers of the directives
+kept. Decided by him in the conversation and standing nowhere else
+yet: a part is marked by a hidden comment on a line of its own from
+the first column, directly above its unit and holding until the next
+mark, `<!-- RUL.0420 | framework -->`, with the items of the intent
+the unit comes from as a third field where it has them; the prefix
+RUL, a rule, one unit of the operating layer that can be cited alone,
+numbered by the ID scheme; a rule of CLAUDE.md is cited by its name
+and its ID, the section's name dropping. These belong into the intent
+as a position, into `.claude/reference/id-prefixes.md` as a row and
+into CLAUDE.md, ID scheme, as a sentence, in a round of `/forge
+intent`. What was tried: one headless run on Opus
+(`tmp/comment-trial/`) saw a comment stripped when it stood on a line
+of its own from the first column, above a paragraph, between the
+items of a list and over several lines, and not stripped when
+indented in an item, at the end of a line, inside a sentence or in a
+code block; not tried are a mark directly under a heading, a mark
+between a paragraph and the first item of a list, the legend at the
+head, an import, a subagent and a compaction. What was researched:
+`research/2026-12-05-vendor-guidance-on-the-form-of-standing-instructions.md`,
+by which reasons are cut last, emphasis first, a "never" is taken as
+absolute and what may not fail belongs in a hook. What was made, all
+in `tmp/split/` and so on this machine only, `tmp/` not being in git:
+`CLAUDE.draft.md`, the file cut into 116 units with the words kept
+(85 of the AI engine, 23 of the framework, 8 of development; 4648
+words against 4617, 528 lines against 514), its notes, and
+`CLAUDE.concise.draft.md`, the same with the provenance moved into
+the marks and the units of several rules laid out as sub-items (4599
+words, 552 lines); `words.py` compares them word by word. An isolated
+reader at the effort `xhigh` compared the concise draft with CLAUDE.md
+for meaning: 14 findings, three that could mislead, none a rule lost
+whole (`CLAUDE.concise.verify.md`); four were settled with the
+principal and the rest handed over to Claude, whose settling stands
+at the end of that file and is not judged; the fixed drafts were not
+read again. What the trial showed, Claude's reading: laying the rules
+out as points does not shorten the file, since the reasons and the
+guards stay; the lines to win are what serves one command and can
+move to its skill, which is step 4. The engine map stands at b80e7db,
+CLAUDE.md unchanged since; the mechanism files changed since are not
+compared with their rows and rows 339 to 342 have no verdict. Opened
+beside it: THR.1030, on the tools of a research agent. Open now: the
+principal's judgement of the eight units marked development, of the
+name `Honest opinion`, of the sub-headings in Document chain, of the
+tree as a list and of which draft becomes CLAUDE.md; the three
+positions of a mark not tried, on the real file on a branch; RUL into
+the intent, the table of prefixes and the ID scheme; step 2 of the
+brief `00-brief-engine-split.md` reworded; the change of about two
+hundred citations to a name with an ID and a test that every cited
+RUL exists; and from before, his verdict on the carrier, step B and
+the points of 2026-11-30.
+
+2026-12-05, a later session, the plan of finishing: the principal
+found the thread tangled, three steps of the plan left and more added
+with every session, and had it sorted. What he wants of CLAUDE.md, his
+word of that day: structure, wording and shortening, what can leave
+moved elsewhere, and the cut into three parts. The plan he accepted,
+on one branch with one merge and one release: first the move, by the
+targets the map carries; second the wording of what stays, one draft
+by Claude, one isolated reader for the meaning, his verdict section by
+section, a section left as it stands where the difference does not
+convince, and no second round; third the three parts, by a mark that
+carries the part alone and stands only where the part changes; fourth
+the landing on `main`, the tests, the three checks, the trial by
+questions in fresh sessions, the merge by his hand, the documentation
+and the release, the intent and the solution design brought to it in
+one round, and this thread closed. Shortening comes from the move and
+not from the wording: the concise draft of that morning came out
+longer than the file. Put off by that plan: the prefix RUL with the
+change of the citations to a name and an ID, decided that morning,
+until something needs to cite one rule alone, Claude's view being that
+a mark stripped before loading leaves the model no ID to find and
+that 116 marks serve the ID where the part changes in 32 places; the
+concise draft; and, outside this thread and in no thread of their own
+yet, the hooks for what may not fail, the rules loaded with a kind of
+file and AGENTS.md. The export of the AI engine stays in the brief
+`00-brief-engine-split.md`, whose step 2 still carries the old wording,
+and this thread does not wait for it. The carrier of the rules of
+development and step B are settled by the plan: they move to a file
+read on demand, `.claude/reference/development.md`, an import from the
+developer's own file being left for later. The principal's word on the
+way of work, against Claude's proposal of that session to run a
+selection of his own beside the map and to bring the map up only at
+the end: the map is held to; what is to happen stands in it, he judges
+it there, and it is brought up with every step. The map's targets
+were stale, fifteen pieces aiming at a rule loaded with a kind of
+file, dropped on 2026-11-17, and ten at hooks that do not exist; they
+were brought to what holds through `/work engine-map` (its log, row
+28; the specification 0.10, which gained the carrier a file read on
+demand and the layer development). By the map now, of the 466 content
+lines of CLAUDE.md 391 stay, 302 of the AI engine, 87 of the framework
+and 2 of development, and 75 leave in fourteen pieces: 33 to the new
+`.claude/reference/development.md` (Portability, The system's own
+project but for its last sentence, the entries SECURITY.md and
+CODE_OF_CONDUCT.md, the public folders of `docs/`), 21 to a new
+`.claude/reference/document-kinds.md` (the table of kinds and the
+files without a kind), 9 to the skill `new-reviewer`, 7 to the skill
+`save` (the step of a conflict) and 5 struck (how the per-prompt hook
+is wired). Forty-one pieces whose target lay outside CLAUDE.md stay:
+the guards that must hold without exception, the rules of isolation,
+and short pieces inside sentences the checks, the templates or `/man`
+cite, whose wording is the second step's. The principal's verdict on
+these targets is one accept of the whole proposal in the conversation,
+not row by row, and the map says so at each row. The drafts of
+`tmp/split/` are material and none of them becomes CLAUDE.md as it
+stands. Not verified: what of piece 193 the skill `new-reviewer`
+already says; why the paragraph on contracts (195) stayed on
+2026-11-17; how the summary of the map computes in Excel. The step of
+a conflict moves at a risk named in the map: it holds at a merge by
+hand too, when the skill `save` is not read, so the hook before git
+and the messages of the scripts must name the skill's path. Open now:
+the move, on a branch `claude-md`, row by row of the map; step 2 of
+the brief reworded; the principal's verdict on rows 339 to 342.
+
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
 open. The rules of a thread, its life and its closing:

@@ -799,8 +799,7 @@ position that already stands elsewhere.
 - **POS.1590** A project has a project file, `project.md`, written once
   at its creation and merged as text: `project`, `kind` and `language`,
   read wherever the ledger's header was read (POS.0060, POS.0960). Why:
-  once the ledger leaves git (POS.1600) they would have no home, and a
-  library's repository is at its creation this file alone. Decided
+  once the ledger leaves git (POS.1600) they would have no home. Decided
   2026-10-17 (brief `collaboration`).
 - **POS.0970** A library is a project of kind `library` — no chain: a
   ledger, `sources/` and `research/` with their indexes,
@@ -1361,8 +1360,9 @@ position that already stands elsewhere.
   themselves; 2.0 is the next approved version. Status in front-matter
   (`draft | approved | superseded`) must agree with the number. A major
   of the forge intent closes a set of features the principal names and
-  passes more than a minor before its tag: every check, `single-source-
-  of-truth` included, both critic lenses and one challenge, their
+  passes more than a minor before its tag: every check,
+  `single-source-of-truth` included, both critic lenses and one
+  challenge, their
   findings settled or deferred by his word; before the tag the parked
   items whose condition has come are walked, so that a parking expires
   by a word and never by silence (CHL.0730). The word closes the major;
@@ -2194,6 +2194,25 @@ position that already stands elsewhere.
   writing rule alone, and the documentation says so. How they are
   written and what they share is the solution design's (SOL.0620).
   Present shape 2026-11-07.
+- **POS.2100 A script is found through one page made from the scripts
+  themselves.** That the forge's script is used where it has one
+  (POS.1070) holds only as far as Claude knows, when a job arises,
+  that a script exists for it. What a script is for is therefore
+  written once, in the script itself, and gathered from there into one
+  page that nobody keeps by hand; Claude reads the page once in a
+  conversation, before he does anything else, and the per-prompt hook
+  tells him to (POS.1170). The page is read on demand and adds nothing
+  to what is always loaded (THR.0240): the hook carries the sentence
+  and the pointer, the page the listing. The reasons: a list kept by
+  hand goes stale; a tool named nowhere in what the model has read is
+  almost never used; and a file pointed at in words is opened only if
+  the model decides to, so the pointer is an order and not an offer
+  (`research/2026-12-04-making-a-set-of-scripts-findable-for-a-coding-agent.md`,
+  `research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`).
+  Judged by behaviour, as every rule the hook repeats: whether the
+  page once read is acted on late in a long conversation is seen in
+  use. How the page is made and held to the scripts is the solution
+  design's (SOL.1050). Decided 2026-12-04 (THR.0990).
 - **POS.0940** The engine does not know the projects. `git init` and the
   remote are the user's one-off act: `/new-project` and `/spinoff`
   create files only and never touch git, and a project starting "not
@@ -2451,17 +2470,29 @@ position that already stands elsewhere.
   parallel. A research has depths and engines, not kinds (POS.1860,
   POS.1870). Present shape 2026-11-10.
 - **POS.1190 The forge explains itself from its own definitions.** `/man
-  [command|method|question]`, alias `/manual`, is the forge's manual — a reader,
-  never a text of its own (POS.1070). Named after the Unix manual,
+  [command|method|[--deep] question]`, alias `/manual`, is the forge's
+  manual — a reader, never a text of its own (POS.1070). Named after the Unix manual,
   `/help` being a built-in of Claude Code. A need said in free words,
   `/man <question>`, is answered with the way the forge has for it:
   read from the documentation and the definitions in the run, never
   from memory, said in plain sentences and cited by path, never
   retold; where the forge has nothing, the answer says so and marks
   what Claude would do without a mechanism as his own (POS.1370),
-  which is where threads are born. One door: no command and no alias
-  of its own (REJ.0500). For the newcomer's first hour and for the
-  reader who opens the repository. Present shape 2026-11-01 (THR.0680).
+  which is where threads are born. With `--deep` the answer has a
+  second part: how the thing works in general, read from the article
+  Behind the Forge (`docs/articles/behind-the-forge.md`, POS.1540) and
+  from nowhere else, a figure with the reservation and the reference
+  the article gives it; where the article has nothing on the question,
+  the second part says so in one line. Without it the answer is the
+  forge's way alone and closes by naming the switch. Why: the article
+  is general, and what was said of it in a talk is verified by asking;
+  a switch, since a question on how to do a thing need not pay for the
+  second part. One door: no command and no alias of its own (REJ.0500).
+  For the newcomer's first hour and for the reader who opens the
+  repository. Present shape 2026-12-05 (THR.0680; the general part: the
+  principal's word). Handed over to Claude and not yet judged by the
+  principal: that the article is read on `--deep` alone, and the
+  closing line that names the switch.
 
 - **POS.1930 The scripts have tests.** The tests are kept in the engine
   beside the scripts they test; `/test` is the one door to them; a
@@ -2732,9 +2763,8 @@ position that already stands elsewhere.
   leave them alone. The files of `docs/videos/` stand in the order of
   their names; one page of the folder plays them and is kept current
   with the folder by the forge, never by hand. An article is listed in
-  the documentation's index with its title and its opening paragraph, so
-  that the manual finds it for a question on why the forge works as it
-  does (POS.1190).
+  the documentation's index with its title and its opening paragraph;
+  what the manual reads of it is POS.1190's.
   Video files (`.mp4`) never enter the tree: they go out as assets of a
   release. GitHub Pages is switched on by the principal once, by hand,
   on `main` and `/docs`, the files served as they lie; the
@@ -2929,6 +2959,12 @@ position that already stands elsewhere.
   explicit word. Reason: the repository carries what the forge works
   with — text — and a binary nobody reads from git is weight without
   use; a binary that is used as a thing is kept because it is used.
+  A page behind a web address is taken the same way: the address in
+  the principal's command is his word for the download of that one
+  page, no link on it followed, and its extract is the source, cut to
+  the page's own content, since what a site puts around an article is
+  not the source and may carry personal matter of people the article
+  does not concern.
   From the run record of `health`:
   `/ingest` takes text pasted into the conversation as well as a file
   (P.10, G.04); before storing, personal matter — a named private
@@ -2948,7 +2984,7 @@ position that already stands elsewhere.
   in a new version a further file of a bundle of one origin, whose
   index says which is the newest and which it supersedes, so that
   every citation of the intent keeps pointing at the text it was made
-  from. Present shape 2026-11-01.
+  from. Present shape 2026-11-30.
 - **POS.1050** First run is one command. After cloning the engine,
   `/setup` prepares the instance: it fills the facts of the instance in
   an elicitation interview — the conversation language first, then who
@@ -3195,8 +3231,8 @@ position that already stands elsewhere.
   built over git, not the value of the forge; a version given twice is
   settled by whoever merges (POS.1790). Brief `collaboration` 0.9,
   DEC.0280; SOL.0760 removed.
-- **REJ.0340** The driver of the forge for the record files, `forge-
-  records`, a union of records by key, registered on every machine
+- **REJ.0340** The driver of the forge for the record files,
+  `forge-records`, a union of records by key, registered on every machine
   (POS.1670, designed 2026-10-17). Rejected 2026-10-23: the record files
   are text, a conflict in them two tails kept both in the step of a
   conflict (POS.1560, POS.1710); a driver fails where the merge happens

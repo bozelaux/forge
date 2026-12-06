@@ -2,7 +2,7 @@
 project: forge
 purpose: CONTRIBUTING.md of the engine's repository - how a visitor gives feedback, brings an idea or sends a change
 audience: a visitor of the repository on GitHub who has used the forge or read about it and wants to say, ask or change something; he arrives from the Contributing tab, the sidebar, or the page where an issue or a pull request is created
-version: 0.13
+version: 0.14
 output: /CONTRIBUTING.md
 ---
 
@@ -11,6 +11,8 @@ output: /CONTRIBUTING.md
 ## Inputs
 - projects/forge/10-intent.md
 - CLAUDE.md
+- .claude/reference/project-layout.md   # the layout of a project: the
+                                 # names of the files of the chain
 - docs/README.md                 # the documentation index: the three
                                  # readers and where each begins
 
@@ -82,9 +84,10 @@ output: /CONTRIBUTING.md
 - From the intent: POS.1440 is the stance the whole file says;
   POS.1390 for what the intent and the solution design each hold;
   POS.0720 and POS.0710 for a render and its recipe; POS.0070 for who
-  decides. From CLAUDE.md: the names of the files of the chain and
-  where they stand. The wording is derived anew at each render; what
-  is marked fixed below is carried word for word.
+  decides. From the layout of a project
+  (`.claude/reference/project-layout.md`): the names of the files of
+  the chain and where they stand. The wording is derived anew at each
+  render; what is marked fixed below is carried word for word.
 - The line between the two kinds of change is drawn by what the
   change does, never by its size. A change of how the forge behaves,
   a command, a rule, a convention, what a reviewer looks for, goes

@@ -1,5 +1,5 @@
 ---
-version: 0.8
+version: 0.10
 status: draft
 project: forge
 file: work/engine-map.xlsx
@@ -58,9 +58,10 @@ The columns, their names and values carried by the file's legend:
 - when it must hold: in every message, when a command runs, when a
   kind of file is worked, without exception, on demand;
 - the target: the layer (the AI engine, the framework, the framework
-  definition, the repository, to be parted, the user's), the carrier
-  (always loaded, a hook, a rule loaded with its kind of file, a
-  skill, a script, a template, an agent, nowhere) and the place;
+  definition, the repository, to be parted, the user's, development),
+  the carrier (always loaded, a hook, a rule loaded with its kind of
+  file, a file read on demand, a skill, a script, a template, an
+  agent, nowhere) and the place;
 - the certainty of the target, the effort of the move, its impact,
   and the rows that move with it;
 - the step of the plan in which the row is first touched, and the
@@ -84,6 +85,13 @@ The rules of filling:
   message stays always loaded; what must not fail is a hook; what
   is tied to a kind of file is a rule loaded with it; a procedure
   goes to its owner; a catalogue the tree already says goes nowhere.
+- A whole block needed only at a moment at which no owner is read
+  goes to a file read on demand, which a sentence of CLAUDE.md names
+  with that moment; a rule loaded with its kind of file is the target
+  of no piece.
+- The layer development takes what holds only while the forge itself
+  is developed; among the pieces of CLAUDE.md it stands in place of
+  the repository and the framework definition.
 - A mechanism keeps its carrier; only its layer is judged.
 - Certainty is high where the inputs agree, medium where the target
   is Claude's judgement, low where the inputs disagree or the target
@@ -144,7 +152,6 @@ the brief `engine-split` first.
 - **ASM.0240** The second place a piece is said in and the origin of a piece are filled from what CLAUDE.md itself cites and from what the reading showed, never from a search of every file: an empty cell does not say the piece is stated once or has no position. The counts of mentions of the chain in three scripts are those of the research of 2026-11-07, not counted again.
 - **ASM.0250** The first try at the cut of 2026-11-14 (THR.0240; its drafts in the engine's working folder, outside git, nothing in them agreed) was read; a row that follows it or departs from it says so in its impact as the earlier draft.
 - **ASM.0260** The layer of the rows outside the areas read on 2026-11-15, conduct and the reviewers, was filled by the earlier rule, mechanism against instance, and has not been read again by the boundary of the brief 0.5.
-- **ASM.0270** The tree of a project and of a library in Repository layout is raised to the higher risk by a named doubt: the tree on disk shows the files and not what each is for, and the notes stand in no one other place; chosen against the rule alone, by which a catalogue read on demand is low.
 - **ASM.0280** The verification read `.claude/`, `templates/`, `scripts/`, `tests/` and the recipes of the forge's own project, and ran nothing: a reader in the documentation map, in the intent or in another project is not in the evidence, and what the agents say of code they read and did not run.
 - **ASM.0290** A clean strike holds while the other lines of CLAUDE.md it rests on stay; the evidence names them, and a later step that moves those lines judges the piece again.
 - **ASM.0300** Four pieces the agents found a clean strike, whose wording stands nowhere else (117, 145, 157, 171), are entered as the owner to be completed first, by the rule that the documentation loses nothing; Claude's judgement, said in their evidence, chosen against the agents' verdict as it came.

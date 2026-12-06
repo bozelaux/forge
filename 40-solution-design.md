@@ -124,14 +124,18 @@ boundary kept by hand or an order of work.
   verdict line that closes a proposition, and a pointer to
   `.claude/skills/walkthrough/SKILL.md` for the full shape when a
   walkthrough or an interview runs, and five lines of conduct, the
-  principal's rules, worded in `scripts/hook-walkthrough.py`. The hook's
+  principal's rules, worded in `scripts/hook-walkthrough.py`. The line
+  on the forge's scripts carries the pointer to their index,
+  `.claude/reference/scripts.md`, to be read where it is not in the
+  conversation yet, before anything else is done (SOL.1050). The hook's
   command is anchored at the project root: `.claude/settings.json`
   invokes it in exec form, `python` with
   `${CLAUDE_PROJECT_DIR}/scripts/hook-walkthrough.py` as its one
   argument. A relative path is resolved against the session's working
   directory, not the engine root; the placeholder always names the root
   the session started in, and the exec form hands the path to the
-  program without a shell. Realises: POS.1170, POS.0850. Choice: a hook
+  program without a shell. Realises: POS.1170, POS.0850, POS.2100.
+  Choice: a hook
   that repeats the rule against trusting text loaded once; the cost is
   that a hook is context and not enforcement. The gate that would
   enforce the lines of conduct is open, THR.0400, its git half built
@@ -244,14 +248,36 @@ boundary kept by hand or an order of work.
   `docs/README.md`, where every page carries the one question it
   answers: the pages chosen are read in the run and the answer is
   composed from them in plain sentences, the paths named once at
-  the end. Realises: POS.1190, POS.1070, POS.1370. Choice: the index
+  the end. The Articles section of the index is no page and nothing
+  is chosen from it. With `--deep` before the question the answer
+  takes a second part under a line of its own, how the thing works
+  in general, read from `docs/articles/behind-the-forge.md` and from
+  nowhere else: its headings first, then the part that answers,
+  never the whole; a figure or a claim keeps the reservation the
+  article gives it, its mark of evidence, the model and the date
+  where the article names them, and the number of its reference with
+  the line of the article's References; where the article has
+  nothing on the question, the second part is one line saying so.
+  Without the switch the answer closes with one line naming it, and
+  so does the overview of the bare command. On a command or a method
+  the switch changes nothing, and that is said. Realises: POS.1190,
+  POS.1070, POS.1370. Choice: the index
   as the router rather than a search over the skills, since a page
   is written for the reader and carries its question, a skill is
   written for Claude; the pages read in the run rather than answered
   from the context, since an answer from memory is the risk
-  THR.0680 named; no alternative for the alias. Where:
+  THR.0680 named; no alternative for the alias; a switch rather than
+  the second part at every question, at the price that a reader must
+  know it, which the closing line pays, and rather than the model
+  judging when the article meets the question; the article named by
+  its path rather than found through the index, there being one. Of
+  these the principal judged the switch; that the article is read on
+  the switch alone, the closing line and what the switch does on a
+  command are Claude's choices on a hand-over, not yet judged by the
+  principal. Where:
   `.claude/skills/man/SKILL.md`, `.claude/skills/manual/SKILL.md`,
-  `docs/README.md`.
+  `.claude/reference/commands.md`, `docs/README.md`,
+  `docs/articles/behind-the-forge.md`.
 - **SOL.0150 The first run.** `/setup` fills `CLAUDE.local.md` from its
   template and creates `.claude/settings.local.json` with the session
   model, and offers the forge's status line once (SOL.1030). It closes with the git identity: it asks for the hosts the user
@@ -418,8 +444,8 @@ boundary kept by hand or an order of work.
   POS.0310, POS.1090. Choice: a script with a thin skill against a skill
   alone: the gathering is deterministic and was done by hand before,
   differently every time; the cost is one more script. Decided
-  2026-10-11. Where: `.claude/skills/history/SKILL.md`, `scripts/forge-
-  history.py`, `scripts/docs_map.py`.
+  2026-10-11. Where: `.claude/skills/history/SKILL.md`,
+  `scripts/forge-history.py`, `scripts/docs_map.py`.
 - **SOL.1000 An issue or a discussion taken up.** `/github [number]
   [slug]`, `.claude/skills/github/SKILL.md`: bare, what waits on
   GitHub as SOL.0910 prints it; with a number, the item read and, each
@@ -457,8 +483,7 @@ boundary kept by hand or an order of work.
   not cloned here. Closing left out, the price an issue closed by
   hand on GitHub. Where: `.claude/skills/github/SKILL.md`,
   `scripts/forge-github.py`, `scripts/forge_repos.py`,
-  `tests/test_forge_github.py`, `.claude/reference/commands.md`,
-  `.claude/reference/repository-layout.md`.
+  `tests/test_forge_github.py`, `.claude/reference/commands.md`.
 
 ### The documents of a project
 - **SOL.0200 The history log.** A record is written as a list item, in
@@ -509,8 +534,13 @@ boundary kept by hand or an order of work.
   the Date of its index entry. It runs `scripts/doc2md.py` file by file
   on every binary the principal chooses to convert, in bundles as well
   as for isolated files; the output is `sources/<slug>.md`, the source
-  itself. Realises: POS.0180, POS.1040. Choice: one script for every
-  conversion against ad-hoc parsing by the model. Where:
+  itself. Given a web address, `doc2md.py` downloads that one page by
+  Python's standard library into the engine's `tmp/` and converts it
+  like a file; the skill then cuts the extract to the page's own
+  content. Realises: POS.0180, POS.1040. Choice: one script for every
+  conversion against ad-hoc parsing by the model; the download in the
+  script against a download tool named in the skill, which could not
+  be tested and would be one more thing to install. Where:
   `.claude/skills/ingest/SKILL.md`, `scripts/doc2md.py`,
   `templates/ledger.md`.
 - **SOL.0230 The resource indexes.** `/ingest` and `/research` write the
@@ -552,8 +582,9 @@ boundary kept by hand or an order of work.
   making's record; `stale`, a write of the specification not followed by
   a making; `by hand`, a `changed` record `state: by hand` on the
   principal's word when he has worked the file and does not want it
-  remade. `CLAUDE.md` carries the kind in the Document kinds table and
-  `work/` in the layout; the command stands in the table of commands,
+  remade. `CLAUDE.md` carries the kind in the Document kinds table, the
+  layout of a project (`.claude/reference/project-layout.md`) carries
+  `work/`; the command stands in the table of commands,
   `.claude/reference/commands.md`; the check
   `light` verifies the Work table against the directory as it does the
   other tables. Realises: POS.1520. Choice: one command for the
@@ -562,7 +593,9 @@ boundary kept by hand or an order of work.
   iterated with the principal, so a second command would only separate
   what one conversation does; the price is a skill that does two things.
   Where: `.claude/skills/work/SKILL.md`, `templates/work.md`,
-  `templates/ledger.md`, `CLAUDE.md`, `.claude/agents/check-light.md`.
+  `templates/ledger.md`, `CLAUDE.md`,
+  `.claude/reference/project-layout.md`,
+  `.claude/agents/check-light.md`.
 - **SOL.0670 The project file.** `project.md` in the project's root,
   header `project`, `kind`, `language`, written once at the creation
   from `templates/project.md` and never by a round; read in place of the
@@ -572,7 +605,8 @@ boundary kept by hand or an order of work.
   its own against the header of the ledger, which leaves git (SOL.0680);
   no other home was found. Built 2026-10-19 in the first release (the
   cutover plan, R1.03, R1.10). Where: `templates/project.md`,
-  `CLAUDE.md` (prime directive 6, Repository layout),
+  `CLAUDE.md` (prime directive 6),
+  `.claude/reference/project-layout.md`,
   `scripts/forge-clone.py`, `.claude/skills/new-project/SKILL.md`,
   `.claude/skills/import-project/SKILL.md`,
   `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`. A
@@ -626,9 +660,9 @@ boundary kept by hand or an order of work.
   stdout or to `--out <path>`, the dry run of a real project going to
   `tmp/` (CHL.0560). Over an old shape with no threads file, Waiting
   says the threads were not read rather than that nothing waits. Called
-  by the `/forge` map, `/ledger`, `/end`, `check-light` and `check-
-  project`; the readme recipe of a project reads the script's output
-  where it read the ledger. Realises: POS.1600, POS.1610,
+  by the `/forge` map, `/ledger`, `/end`, `check-light` and
+  `check-project`; the readme recipe of a project reads the script's
+  output where it read the ledger. Realises: POS.1600, POS.1610,
   POS.1620, POS.1630, POS.1640, POS.0160, POS.0330. Choice: a script
   against the model keeping the file, since the ledger is derived and
   every operation rewrote it; the price is the most complex script of
@@ -693,13 +727,16 @@ boundary kept by hand or an order of work.
   saves an unfinished conversation into its thread, with it; the ledger
   script makes the list; they merge as text and a thread is never in a
   record file (way 1); a closed thread is immutable and the ledger
-  script reports a later touch. The THR row of CLAUDE.md, ID scheme,
-  names the directory. Realises: POS.1680, POS.0120, POS.0310. Choice: a
+  script reports a later touch. The THR row of the table of prefixes
+  (`.claude/reference/id-prefixes.md`) names the directory. Realises:
+  POS.1680, POS.0120, POS.0310. Choice: a
   file per thread against one file with blocks, so that no merge handles
   a block with an inner state; the cost is a directory of many small
   files. Built 2026-10-19 in the first release (the cutover plan, R1.06,
-  R1.17, R1.23, R1.29). Where: `templates/thread.md`, `CLAUDE.md` (ID
-  scheme, Repository layout), `.claude/skills/thread/SKILL.md`,
+  R1.17, R1.23, R1.29). Where: `templates/thread.md`,
+  `.claude/reference/id-prefixes.md`,
+  `.claude/reference/project-layout.md`,
+  `.claude/skills/thread/SKILL.md`,
   `.claude/skills/forge/states/intent.md`,
   `.claude/skills/walkthrough/SKILL.md`, `.claude/skills/end/SKILL.md`,
   `scripts/forge-ledger.py`, `scripts/forge-migrate.py`.
@@ -735,7 +772,7 @@ boundary kept by hand or an order of work.
   still fails; one record per call against a batch, the cost being many
   calls in a large round. Where: `scripts/forge-record.py`,
   `scripts/forge_docs.py`, `tests/test_forge_record.py`, `CLAUDE.md`
-  (Versioning & status), `.claude/reference/repository-layout.md`.
+  (Versioning & status).
 - **SOL.0960 The skill of threads.** `/thread [text | THR.NNNN]
   [slug]`, `.claude/skills/thread/SKILL.md`: bare, the open threads
   printed from the ledger; with a text, the birth, one draft of one or
@@ -860,11 +897,11 @@ boundary kept by hand or an order of work.
   the agent must know which yields. The skill is `user-invocable:
   false`, out of the `/` menu, its description staying in the session's
   context (`disable-model-invocation` would also forbid the preload),
-  with a description saying it is preloaded. `templates/critic-
-  definition.md`, `templates/challenger-definition.md` and
-  `templates/check-definition.md` are the skeletons of a lens file. The
-  check `engine` verifies that every skill an agent names exists, since
-  a missing one is skipped silently. Every agent declares `model:
+  with a description saying it is preloaded.
+  `templates/critic-definition.md`, `templates/challenger-definition.md`
+  and `templates/check-definition.md` are the skeletons of a lens file.
+  The check `engine` verifies that every skill an agent names exists,
+  since a missing one is skipped silently. Every agent declares `model:
   inherit`, but for the one SOL.0600 names. What a release offers of
   the reviewers is
   `.claude/skills/release/SKILL.md`. Regression, the FND sequence, the
@@ -881,10 +918,12 @@ boundary kept by hand or an order of work.
   after the task, not in the system prompt; a headless `--agent` run
   preloads nothing, so reviewers run as subagents only. Decided
   2026-09-06. Where: `.claude/skills/critic-contract/SKILL.md`,
-  `.claude/skills/challenger-contract/SKILL.md`, `.claude/skills/check-
-  contract/SKILL.md`, `.claude/agents/critic-clarity.md`,
-  `.claude/agents/critic-essence.md`, `.claude/agents/challenger-
-  cto.md`, `.claude/agents/challenger-architect.md`,
+  `.claude/skills/challenger-contract/SKILL.md`,
+  `.claude/skills/check-contract/SKILL.md`,
+  `.claude/agents/critic-clarity.md`,
+  `.claude/agents/critic-essence.md`,
+  `.claude/agents/challenger-cto.md`,
+  `.claude/agents/challenger-architect.md`,
   `.claude/skills/critique/SKILL.md`,
   `.claude/skills/challenge/SKILL.md`,
   `.claude/skills/release/SKILL.md`, `templates/critic-definition.md`,
@@ -919,8 +958,8 @@ boundary kept by hand or an order of work.
   that chooses an agent by argument; the isolation stays what
   `/critique` and `/challenge` do, the Agent tool with the target path
   and nothing else. Where: `.claude/skills/check/SKILL.md`,
-  `.claude/skills/check- contract/SKILL.md`,
-  `.claude/agents/check-*.md`, `templates/check- definition.md`.
+  `.claude/skills/check-contract/SKILL.md`,
+  `.claude/agents/check-*.md`, `templates/check-definition.md`.
 - **SOL.0810 Unique names of reports.** The filing of `/critique`,
   `/challenge` and `/check` names every report
   `YYYY-MM-DD-<kind>-<name>-HHMM-<4 hex of a content hash>.md`; the
@@ -1296,8 +1335,8 @@ boundary kept by hand or an order of work.
   render is. `docs-index.py` adds a section Articles to the index:
   each file's title linked, and its first paragraph as its line. The
   planner, `docs-state.py` and `docs-check.py` read `docs/` without the
-  folder. `/man` reads an article by its headings first and then the
-  part that answers. Realises: POS.1540, POS.1190. Choice: the article
+  folder. What `/man` reads of an article, and when, is SOL.0140's.
+  Realises: POS.1540, POS.1190. Choice: the article
   as it lies against a generated page of it, since a page would retell
   it; the folder beside `docs/videos/` against the same folder, since
   the player page lists every file of its own. Where:
@@ -1718,8 +1757,8 @@ boundary kept by hand or an order of work.
   rebase before the push and the check before a save to text; no driver
   and no `merge=union` for the record files (REJ.0340, REJ.0280). Built
   2026-10-23 (the cutover plan, R6.01 to R6.03). Where: `scripts/forge-save.py`,
-  `scripts/forge_repos.py`, `scripts/forge-status.py`, `scripts/hook-
-  git.py`, `.claude/skills/walkthrough/SKILL.md`,
+  `scripts/forge_repos.py`, `scripts/forge-status.py`,
+  `scripts/hook-git.py`, `.claude/skills/walkthrough/SKILL.md`,
   `.claude/skills/save/SKILL.md`.
 
 ## Across the parts
@@ -1833,13 +1872,30 @@ boundary kept by hand or an order of work.
   with argument lists and never a shell, external tools (`git`,
   `markitdown`, `pandoc`, `claude`) resolved from PATH, colour only on a
   terminal, usage examples in the help free of Windows-specific paths.
-  Each script carries its help in its module docstring (synopsis, what
-  it does, what it needs, examples). What several scripts share lives in
+  Each script carries its help in its module docstring, its header, and
+  the header of a command has one shape. It opens `<name>.py - <what it
+  is for>`, the first sentence naming the jobs the script does and not
+  its way, since that sentence is the script's row in the index
+  (SOL.1050); then `SYNOPSIS`, with every option the parser takes,
+  `WHAT IT DOES`, opening with a line `Writes:` that says what the
+  script writes or `nothing`, so that reading is told from writing
+  before a script is run, `WHAT IT NEEDS`, and `EXAMPLES` last, any
+  further section between them; an example names no project of an
+  instance, and a header carries neither the way it came to be nor a
+  state that goes stale. The parser of a command is made by
+  `forge_tools.parser`, so that `--help` prints the header. The shape
+  is read by `scripts/forge-scripts.py`, which names every header out
+  of it, and held by a test over the engine's own `scripts/`
+  (`tests/test_forge_scripts.py`); whether a first sentence names every
+  job of its script and whether a `Writes:` line is true no program can
+  say, and that stays with the reader. The header of a module is free.
+  What several scripts share lives in
   one module beside them, imported by path: `forge_repos.py` (the engine
   root, the git check, the list of repositories a bare or a slug form
-  visits, running git) for the five git scripts, `forge_tools.py` (a
-  tool on PATH, resolving paths, the headless Claude Code run) for the
-  three conversions, `docs_map.py` (the reader of the documentation map)
+  visits, running git) for the five git scripts, `forge_tools.py` (the
+  parser, for every command that takes arguments; a tool on PATH,
+  resolving paths, the headless Claude Code run, for the three
+  conversions), `docs_map.py` (the reader of the documentation map)
   for the three documentation scripts, `forge_docs.py` (the
   front-matter, the records, the ledger tables, the index entries and
   the threads as the scripts read them) for forge-ledger, forge-migrate
@@ -1855,6 +1911,11 @@ boundary kept by hand or an order of work.
   in the Python spelling (`--tag`, `--engine`, `--recipe`,
   `--reference`, `--template`, `--page-size`, `-o`) against the
   PowerShell ones, since argparse is the convention of the language.
+  The header as the one place a script is described against a
+  description beside it, which goes stale; the line `Writes:` against
+  a header read whole to learn whether a script changes anything; the
+  shape held by a program and a test against a writing rule, since the
+  headers had drifted apart by 2026-12-04 (THR.0990).
   Portability is verified by the suite in CI on Linux and Windows
   (SOL.0900, POS.1960); the conversions are tested for their failure
   without the tool alone, the per-prompt hook not at all. A script
@@ -1863,6 +1924,46 @@ boundary kept by hand or an order of work.
   separator or an absolute path), `project_label` how a report names
   the target, `project_file` the name (POS.1950). Where:
   `scripts/`.
+- **SOL.1050 The way to a script.** `.claude/reference/scripts.md` is
+  the index of the scripts: one row per command, its name and the first
+  sentence of its header (SOL.0620), then the modules the commands
+  share, by name alone. `python scripts/forge-scripts.py --write` makes
+  the page from the headers and nobody edits it; it is written again in
+  the round that adds a script or changes a first sentence, and a test
+  of the engine fails where the page and the headers differ
+  (`tests/test_forge_scripts.py`). Run bare, the same script prints the
+  listing and names the headers out of shape below it; with a name it
+  prints the whole header of one script without running it, a hook's
+  too, which takes no `--help`. It reads the text of the scripts and
+  runs none. Claude comes to the page by the per-prompt hook, whose
+  line on the forge's scripts tells him to read it where it is not in
+  the conversation yet, before anything else is done (SOL.0030);
+  `CLAUDE.md` carries nothing of it, and the layout of the engine's
+  root (`.claude/reference/repository-layout.md`) names the page and
+  no longer lists the scripts. An isolated agent is not reached by the
+  hook; the reviewers and the documentation agents have no tool that
+  runs a script. Realises: POS.2100, POS.1070. Choice: a page made from
+  the headers against the list kept by hand in the layout, which could
+  not serve as an index and went stale. A page the hook points at
+  against the listing imported into `CLAUDE.md`, which every session
+  and every reviewer's run would carry (THR.0240); against a hook at
+  the start of a session that prints it, a program run at every start,
+  its output capped by the harness and summarised away at a compaction;
+  against a sentence in `CLAUDE.md` alone, the same pointer said once;
+  and against a local MCP server with the scripts as tools, by Claude's
+  estimate the strongest for finding and by far the largest build, the
+  next step if this one fails
+  (`research/2026-12-04-a-listing-of-scripts-standing-in-the-context-of-claude-code.md`).
+  The page read as a file against the listing printed by a program,
+  which was run when asked for and never to find a script. The hook's
+  words "read it now, before you do anything else" against "before you
+  do a job by hand", which left to the reader whether a job is one. The
+  cost: a hook is context and not enforcement, the page is read by
+  Claude's own act, and whether it is acted on late in a long
+  conversation is seen only in use. Built 2026-12-04 (THR.0990). Where:
+  `scripts/forge-scripts.py`, `.claude/reference/scripts.md`,
+  `scripts/hook-walkthrough.py`, `tests/test_forge_scripts.py`,
+  `.claude/reference/repository-layout.md`.
 - **SOL.0890 The working folder.** `tmp/` at the engine root, in git
   with `tmp/README.md` and `tmp/.gitignore` (everything but the two
   ignored), its subfolders made by the scripts and commands that need
@@ -2016,10 +2117,9 @@ boundary kept by hand or an order of work.
   `/check`). Where: `scripts/forge_repos.py`, `scripts/forge-ci.py`,
   `scripts/forge-status.py`, `tests/test_forge_repos.py`,
   `tests/test_forge_ci.py`, `tests/test_git_scripts.py`,
-  `.claude/skills/save/SKILL.md`, `.claude/skills/release/SKILL.md`,
-  `.claude/reference/repository-layout.md`.
-- **SOL.0930 The forge's own project beside the engine.** `projects/
-  forge` is a git repository of its own, public under the engine's
+  `.claude/skills/save/SKILL.md`, `.claude/skills/release/SKILL.md`.
+- **SOL.0930 The forge's own project beside the engine.** `projects/forge`
+  is a git repository of its own, public under the engine's
   account and named `forge`, so that `/import-project` brings it into
   `projects/forge` without a rename; it starts clean with one commit
   naming the engine commit it was cut from, the history before it the
@@ -2043,7 +2143,7 @@ boundary kept by hand or an order of work.
   repositories as one and the release is where the engine and the intent
   are read together. The project's own README on GitHub is the render of
   `recipes/readme-project.md`, a recipe of the readme genre named apart
-  because `recipes/ readme.md` of this project renders the engine's
+  because `recipes/readme.md` of this project renders the engine's
   README; it says that a user needs the engine, what this repository is,
   who clones it and how, and that Discussions, Issues, CONTRIBUTING and
   SECURITY are the engine's. The project carries a copy of the engine's
