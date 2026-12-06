@@ -2,7 +2,7 @@
 project: forge
 title: The engine split, the base under the forge and what a user makes for himself
 author: PCHe
-version: 0.7
+version: 0.8
 status: draft
 ---
 
@@ -51,10 +51,12 @@ wanted.
    Nothing that must hold in every message leaves in this step. With
    it the per-prompt hook gains one line, that what a skill handles
    is done through the skill, at once.
-2. CLAUDE.md cut in two as a trial: what we take for the AI engine's
-   in a file of its own, included by the main one. The forge behaves
-   as before; no skill, agent or script moves, and which file is
-   which layer's is said by a list.
+2. CLAUDE.md sorted into its parts where it stands, as a trial: what
+   we take for the AI engine's, for the framework's and for
+   development's is marked in the one file, by a mark that is not
+   loaded and stands only where the part changes; no second file and
+   no include. The forge behaves as before; no skill, agent or script
+   moves, and which file is which layer's is said by a list.
 3. The AI engine exported by a script from that list into a
    repository of its own, which other projects read; I try it there
    and the cut is tuned in the forge, the export made anew each time
@@ -73,10 +75,11 @@ which they pull, takes a step only once it has been tried.
 What keeps it safe: the cases in which the forge went worse after
 the change of the model, written down before the first step and read
 again after each; every step saved on its own, so that it can be
-traced and taken back; a trial whether an isolated agent sees the
-included file, before the cut; a citation of CLAUDE.md by section
-means the always-loaded text with the included file, and a rule that
-moves takes its citations along in the same step. Neither the
+traced and taken back; a trial that the marks of the parts do not
+reach the context, of a session or of an isolated agent, before they
+are written; a citation of CLAUDE.md by section means the
+always-loaded text, and a rule that moves takes its citations along
+in the same step. Neither the
 documentation nor the manual grows poorer by the cut: what leaves
 CLAUDE.md stands where `/document` and `/man` read it, the two
 brought to read it there, and when `main` takes a step the
@@ -181,6 +184,11 @@ skill and the walkthrough hook (source:
   does; whether an isolated agent sees an included file is not known
   (source:
   `research/2026-11-14-anvil-carrying-layers/02-always-on.claude.md`).
+- A comment that opens at the first column of CLAUDE.md is not
+  loaded, in a session or in an isolated agent: the marks of the
+  parts cost no context. Tried twice on a copy on 2026-12-05; not
+  tried after a compaction and late in a long session (source:
+  `threads/THR.0240.md`, the paragraph of step 3).
 - Today's state was measured on 2026-11-14; the measurements are
   kept in `sources/engine-split/`.
 

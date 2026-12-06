@@ -90,20 +90,22 @@ boundary kept by hand or an order of work.
 - **SOL.0010 The universal core.** `CLAUDE.md` in the engine root
   carries what must hold in every session and for every subagent:
   the roles, the prime directives, the working methods in short, the
-  document kinds, the chain, the layout, persistence, versioning, the
-  ID scheme, the reviewers, the ledger and the list of commands. A
-  rule of one artefact is not here but in that artefact's definition
-  (SOL.0120).
+  chain, persistence, versioning, the ID scheme, the reviewers and the
+  ledger. Of what is needed only at a moment it carries one sentence
+  with the path and the moment (SOL.1060), and its text is sorted into
+  three parts by marks that are not loaded (SOL.1070). A rule of one
+  artefact is not here but in that artefact's definition (SOL.0120).
   Realises: POS.0005, POS.0010, POS.0020, POS.0030, POS.0040,
   POS.0050, POS.0060, POS.0070, POS.0150, POS.0170, POS.0190,
   POS.0200, POS.0220,
   POS.0230, POS.0300, POS.0320, POS.0330, POS.0430, POS.0510,
   POS.0860, POS.0880, POS.0890, POS.0900, POS.0910, POS.1080,
   POS.1030, POS.1160, POS.1210, POS.1370, POS.1410, POS.1460,
-  POS.1470, POS.1480. Choice: no real
+  POS.1470, POS.1480, POS.2110, POS.2120, POS.2130. Choice: no real
   alternative, Claude's judgement, the intent records none: it is
   the file Claude Code loads into every session;
-  what it costs is its size, open as THR.0240. Where: `CLAUDE.md`.
+  what it costs is its size, said in characters as loaded (POS.2110).
+  Where: `CLAUDE.md`.
 - **SOL.0020 The instance facts.** `CLAUDE.local.md` stands at the
   engine root: gitignored, created from `templates/CLAUDE.local.md`
   and filled by `/setup` on a new machine (SOL.0150). The root is
@@ -153,8 +155,55 @@ boundary kept by hand or an order of work.
   Realises: POS.0850, POS.0870. Choice: always-on is one sentence
   and a pointer, the detail a file read when its situation arises,
   against the whole method in `CLAUDE.md`; the first instance of the
-  pattern THR.0240 asks for. Where:
+  pattern of POS.2110. Where:
   `.claude/skills/walkthrough/SKILL.md`.
+- **SOL.1060 The files read on demand.** `.claude/reference/` holds
+  what Claude needs at a moment and not in every message: the table of
+  commands (`commands.md`), the table of prefixes (`id-prefixes.md`),
+  the layout of the engine's root (`repository-layout.md`) and of a
+  project (`project-layout.md`), the table of document kinds
+  (`document-kinds.md`), what holds only while the forge is developed
+  (`development.md`) and the index of the scripts (`scripts.md`,
+  SOL.1050). Each is named by one sentence of `CLAUDE.md` with the
+  moment it is read at, but for the index of the scripts, which the
+  per-prompt hook names. The path is written as text and never as an
+  import, which would load the file with `CLAUDE.md`. A file moved
+  there stands word for word as it stood, and whoever read it in
+  `CLAUDE.md`, a check, the manual, a page of the documentation, is
+  repointed in the same step. Realises: POS.2110. Choice: a file read
+  on demand against a skill that is no command, whose description can
+  fall out of the list where a sentence of `CLAUDE.md` cannot; against
+  a rule loaded with a kind of file, not tried in an isolated agent or
+  after a compaction; against an import, which saves no context. The
+  cost: the file is read by Claude's own act. That it is reached for
+  unasked was tried for the table of prefixes and for the layout of a
+  project, in new sessions and by isolated agents; for the other files
+  it is not tried (THR.1040 for `development.md`). Where:
+  `.claude/reference/`, `CLAUDE.md`.
+- **SOL.1070 The marks of the parts.** A part of `CLAUDE.md` is opened
+  by a hidden comment, `<!-- part: AI engine -->`,
+  `<!-- part: framework -->` or `<!-- part: development -->`, on a line
+  of its own from the first column, above the text it opens and under
+  the heading where it opens a section, and only where the part
+  changes; a legend in a comment under the title says what the marks
+  are. Claude Code strips a comment that opens at the first column
+  before the file is loaded, so marks and legend cost no context. A
+  mark stands under a heading and not above it because
+  `scripts/docs_map.py` cuts a section from its heading to the next. An
+  item of a list holds one part, since a mark cannot stand inside an
+  item. The engine map keeps the part of every standing piece as its
+  target layer, and an update of the map verifies that the mark in the
+  file and the layer in the map say the same
+  (`work/engine-map.spec.md`). Realises: POS.2120. Choice: marks in the
+  one file against the file cut in two with an include, which loads
+  with the file that includes it and saves nothing
+  (`research/2026-11-14-anvil-carrying-layers/02-always-on.claude.md`);
+  against an ID on every rule, put off until something needs to cite
+  one rule alone. The cost: the stripping is the harness's behaviour
+  and not the forge's; tried in a session without tools and in an
+  isolated agent, not after a compaction and not late in a long
+  session. Built 2026-12-05. Where: `CLAUDE.md`,
+  `projects/forge/work/engine-map.spec.md`.
 
 ### The commands
 - **SOL.0100 Commands are skills.** Every command lives as
@@ -172,7 +221,7 @@ boundary kept by hand or an order of work.
   of two bracketed items fails to parse, and the harness then shows
   the body's first line as the description. No context gain: a
   command's body and a skill's alike load only when invoked, so
-  THR.0240 is untouched.
+  what is always loaded (POS.2110) is untouched.
   Realises: POS.0580, POS.0770, POS.1070. Choice: skills
   against command files. Grounds, how Claude Code behaves, worked
   out by Claude: custom commands have been merged into skills, a
@@ -351,7 +400,8 @@ boundary kept by hand or an order of work.
   `templates/artefact-definition.md` for the definition; a template
   has no skeleton, each differing whole. Beside the pair it touches
   the forge intent and this design through their own definitions,
-  the row of a new prefix in `CLAUDE.md`, ID scheme, the calibration
+  the row of a new prefix in `.claude/reference/id-prefixes.md`, the
+  calibration
   of the critic's contract and, where one is decided, a persona file
   from `templates/challenger-definition.md`. The rosters need
   nothing: `/forge`, `/man` and the README read the definitions from
@@ -582,7 +632,8 @@ boundary kept by hand or an order of work.
   making's record; `stale`, a write of the specification not followed by
   a making; `by hand`, a `changed` record `state: by hand` on the
   principal's word when he has worked the file and does not want it
-  remade. `CLAUDE.md` carries the kind in the Document kinds table, the
+  remade. The table of document kinds
+  (`.claude/reference/document-kinds.md`) carries the kind, the
   layout of a project (`.claude/reference/project-layout.md`) carries
   `work/`; the command stands in the table of commands,
   `.claude/reference/commands.md`; the check
@@ -593,7 +644,7 @@ boundary kept by hand or an order of work.
   iterated with the principal, so a second command would only separate
   what one conversation does; the price is a skill that does two things.
   Where: `.claude/skills/work/SKILL.md`, `templates/work.md`,
-  `templates/ledger.md`, `CLAUDE.md`,
+  `templates/ledger.md`, `.claude/reference/document-kinds.md`,
   `.claude/reference/project-layout.md`,
   `.claude/agents/check-light.md`.
 - **SOL.0670 The project file.** `project.md` in the project's root,
@@ -601,7 +652,8 @@ boundary kept by hand or an order of work.
   from `templates/project.md` and never by a round; read in place of the
   ledger's header by `forge-clone`, `/import-project`, `/new-project`,
   `/forge`, `/recipe`, the ledger script and prime directive 6 of
-  CLAUDE.md. Realises: POS.1590, POS.0060, POS.0960. Choice: a file of
+  CLAUDE.md. A fixture project carries `fixture: true` (SOL.0830).
+  Realises: POS.1590, POS.0060, POS.0960. Choice: a file of
   its own against the header of the ledger, which leaves git (SOL.0680);
   no other home was found. Built 2026-10-19 in the first release (the
   cutover plan, R1.03, R1.10). Where: `templates/project.md`,
@@ -609,8 +661,7 @@ boundary kept by hand or an order of work.
   `.claude/reference/project-layout.md`,
   `scripts/forge-clone.py`, `.claude/skills/new-project/SKILL.md`,
   `.claude/skills/import-project/SKILL.md`,
-  `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`. A
-  fixture project carries `fixture: true` (SOL.0830).
+  `.claude/skills/forge/SKILL.md`, `.claude/skills/recipe/SKILL.md`.
 - **SOL.0680 The ledger made at read time.** `scripts/forge-ledger.py
   <slug>` builds `ledger.md` from the documents and writes it gitignored
   (`projects/<slug>/.gitignore`, the forge's own project's like any
@@ -669,7 +720,8 @@ boundary kept by hand or an order of work.
   the engine, reading dozens of reports at every map, under a second but
   known. Built 2026-10-19 in the first release (the cutover plan, R1.09,
   R1.16). Where: `scripts/forge-ledger.py`, `templates/ledger.md`,
-  `templates/recipe-readme.md`, `CLAUDE.md` (Ledger, Document kinds),
+  `templates/recipe-readme.md`, `CLAUDE.md` (Ledger),
+  `.claude/reference/document-kinds.md`,
   `.claude/skills/ledger/SKILL.md`, `.claude/skills/forge/SKILL.md`,
   `.claude/skills/end/SKILL.md`, `.claude/agents/check-light.md`,
   `.claude/agents/check-project.md`, `.gitignore`.
@@ -1408,7 +1460,10 @@ boundary kept by hand or an order of work.
   `forge-migrate.py` (SOL.0800). `forge-status --remote` fetches the
   origin of each repository, which changes nothing in the working tree,
   and reports the branch against it: up to date, behind, ahead or
-  diverged, with the counts; without the flag it touches no network. The
+  diverged, with the counts; without the flag it touches no network. On
+  a branch other than main it also reports the branch against the
+  origin's main, ahead and behind with the counts, which is what a merge
+  into main will meet; the merge itself stays git's. The
   state against the origin is one function of `forge_repos.py`, which
   status and pull share. `forge-pull` prints where it moved from and to
   and the subjects of the commits between, so that the releases crossed
@@ -1682,21 +1737,21 @@ boundary kept by hand or an order of work.
   clone is makes no difference, every user of the engine migrates his
   own projects (CHL.0540); the map, `check-project` and every writing
   skill say "shape before the migration, run `/migrate`" on a project of
-  the old shape and do not write. Realises: POS.1740, POS.0940,
-  POS.0820. Choice: one script and one command against the hand
+  the old shape and do not write. The tag before a migration is taken
+  per project immediately before its `/migrate` and the engine's before
+  its own; the way back from a tag is the principal's hand through git,
+  a reset and a forced push or a revert, on a protected main a
+  maintainer's, and always the engine and every project together, since
+  the engine refuses the old shape once released (CHL.0420). Realises:
+  POS.1740, POS.0940, POS.0820. Choice: one script and one command against the hand
   migration of POS.0940, since every clone must come out the same; marks
   against an engine version in the project, which POS.0940 refuses.
   Built 2026-10-19 in the first release (the cutover plan, R1.13, R1.19,
   R1.23). Where: `scripts/forge-migrate.py`,
   `.claude/skills/migrate/SKILL.md`, `.claude/skills/pull/SKILL.md`,
   `.claude/skills/forge/SKILL.md`, `.claude/agents/check-project.md`,
-  `templates/ledger.md` (the archive's shape), `CLAUDE.md` (the Commands
-  table, Persistence). The tag before a migration is taken per project
-  immediately before its `/migrate` and the engine's before its own; the
-  way back from a tag is the principal's hand through git, a reset and a
-  forced push or a revert, on a protected main a maintainer's, and
-  always the engine and every project together, since the engine refuses
-  the old shape once released (CHL.0420).
+  `templates/ledger.md` (the archive's shape),
+  `.claude/reference/commands.md`, `CLAUDE.md` (Persistence).
 - **SOL.0830 The fixture.** `tests/fixture`: a synthetic thought
   project of the current shape, written by hand on 2026-11-07, with a
   made-up subject and one of each kind of document the scripts read:
@@ -1946,7 +2001,7 @@ boundary kept by hand or an order of work.
   the headers against the list kept by hand in the layout, which could
   not serve as an index and went stale. A page the hook points at
   against the listing imported into `CLAUDE.md`, which every session
-  and every reviewer's run would carry (THR.0240); against a hook at
+  and every reviewer's run would carry (POS.2110); against a hook at
   the start of a session that prints it, a program run at every start,
   its output capped by the harness and summarised away at a compaction;
   against a sentence in `CLAUDE.md` alone, the same pointer said once;
@@ -2158,6 +2213,7 @@ boundary kept by hand or an order of work.
   `scripts/forge-migrate.py`, `scripts/docs-state.py`,
   `tests/conftest.py`, `tests/test_forge_whole.py`, `CLAUDE.md`
   (Repository layout, Persistence, The system's own project),
+  `.claude/reference/development.md`,
   `.claude/skills/release/SKILL.md`, `.claude/skills/save/SKILL.md`,
   `.claude/skills/pull/SKILL.md`, `.claude/skills/migrate/SKILL.md`,
   `projects/forge/recipes/readme.md`,

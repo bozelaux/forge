@@ -4,7 +4,7 @@ concerns: intent
 origin: the principal
 owner: PCHe
 priority: high
-status: open
+status: closed
 ---
 
 The size of CLAUDE.md. 523 lines on 2026-09-03 and
@@ -907,6 +907,228 @@ hand too, when the skill `save` is not read, so the hook before git
 and the messages of the scripts must name the skill's path. Open now:
 the move, on a branch `claude-md`, row by row of the map; step 2 of
 the brief reworded; the principal's verdict on rows 339 to 342.
+
+2026-12-05, the same session, the move done: step 1 of the plan of
+finishing is done on the branch `claude-md` of the engine and of this
+project, in five batches, each one commit in both repositories with
+the map brought up in the same step (rows 29 to 33 of its log): the
+sentence on the per-prompt hook struck (39); the step of a conflict
+in the save skill, a pointer left and the scripts naming the skill's
+path (141, 142, 145); the paths struck from the sentence on personas,
+lenses and checks, whose rule stays, against the target of the
+morning (193); the table of the document kinds in a new
+`.claude/reference/document-kinds.md` (61, 65); what holds only while
+the forge is developed in a new `.claude/reference/development.md`
+(105, 115, 146, 147, 148, 211, 212). CLAUDE.md has 453 lines, 408 of
+content, 514 and 466 before. The tests passed after every batch
+(366), CI on the branch after every push, and the light check of the
+project at the end conforms. Not verified: whether the new files are
+reached for without a prompt, which nobody measured; the pages of the
+documentation that read the changed sections; the intent and the
+solution design, which still describe the sections as they were. The
+served page `docs/videos/index.html` carries the old copy of the
+skeleton's comment until `md2video` writes it anew. Open now: step 2,
+the wording of what stays; step 2 of the brief reworded; the
+principal's verdict on rows 339 to 342 of the map and on the rows of
+the two new files (345, 347).
+
+2026-12-05, the same session, step 2 proposed and not yet judged by
+the principal: Claude writes one draft of the whole file into
+`tmp/claude-md/CLAUDE.draft.md`, CLAUDE.md untouched until the
+verdicts; the draft splits long sentences, joins broken lines,
+strikes what CLAUDE.md says twice and the telling of how a rule came
+about, which is the history's; it changes no rule and keeps the
+reasons, the names of the sections, the numbers of the prime
+directives, the names of the working methods, the IDs and the paths,
+which about 200 citations address. One isolated reader on Opus
+compares the two versions section by section; the principal judges
+section by section; the accepted sections are written at once, then
+the tests, the map and the save. Claude recommends a high effort for
+the step.
+
+2026-12-05, a later session, step 2 done: the wording of what stays
+is written into CLAUDE.md on the branch `claude-md`, not saved yet.
+Claude wrote one draft of the whole file
+(`tmp/claude-md/CLAUDE.draft.md`), one isolated reader on Opus at the
+effort `xhigh` compared it with CLAUDE.md for meaning
+(`tmp/claude-md/CLAUDE.draft.verify.md`: nine findings, two that
+could mislead), and the principal judged all fifteen sections in a
+walkthrough and accepted each, five with a change against the draft.
+Long sentences are split, broken lines joined and long paragraphs
+parted by rule; no rule changed, and the names of the sections, the
+numbers of the directives, the names of the methods, the IDs and the
+paths stand. Struck as said elsewhere: the sentence on the layers
+below the intent in What this workspace is, the second spelling of
+the verdict line in Step by step, the bracket with POS.1980 in
+Persistence, and "how many scripts there are is not a rule", against
+the reader's first finding, since no count stands in CLAUDE.md and
+the intent carries the sentence. Three sentences moved inside their
+section. Taken back on the reader's findings: the two sentences on
+the numbering of files and the colon at the resource indexes.
+CLAUDE.md has 486 lines, 419 of content, 453 and 408 before: longer
+by the blank lines between paragraphs, as the plan expected of
+wording. The tests passed (366) and the map is brought to it through
+`/work engine-map` (its log, the row of step 2). Left for a round on
+the intent, the principal's word: the word "round" in the rule of
+the header (POS.1570), which does not fit one version bump per round
+(prime directive 9), and "what only the ledger knew" (POS.1610),
+which tells the past. Not verified: how the new wording behaves late
+in a long session, which `work/conduct-measure.md` measures; the
+pages of the documentation that read the sections. Open now: the
+save of this step; step 3, the three parts by a mark where the part
+changes; step 2 of the brief reworded; the principal's verdict on
+rows 339 to 342, 345 and 347 of the map; then the landing on `main`.
+
+2026-12-05, a later session, step 3 done: the three parts are marked
+in CLAUDE.md on the branch `claude-md`, not saved yet. Step 2 stands
+saved (engine 7ee25d3, project f31d606). The mark is a hidden comment,
+`<!-- part: AI engine -->`, `<!-- part: framework -->` or `<!-- part:
+development -->`, on a line of its own from the first column, above
+the text it opens and under the heading where it opens a section, and
+only where the part changes: 22 marks. A legend under the title, a
+hidden comment too, says what the marks are, that a heading goes with
+every part that has text under it and that a sentence added to the
+file goes under the mark of its part; it is the one owner of that rule
+until the intent has a position. Where the part changed inside an item
+of a list, where a mark cannot stand, the principal decided each place
+in a walkthrough, on Claude's recommendation: the sentence on `??`
+left Propose, never decide for a method of its own named `Honest
+opinion`, its words unchanged; the sentence on source content entering
+the intent and the boundary between chain and render stay where they
+stand and pass from the framework to the AI engine (rows 83 and 94 of
+the map), so that an item holds one part. A mark was first put above
+a heading and moved under it: `scripts/docs_map.py` cuts a section
+from its heading to the next, and a mark above a heading would fall at
+the end of the section before. Tried twice on a copy of the file with
+a made-up word in every mark (`tmp/comment-trial/marks/`, outside
+git): one headless session on Opus without tools and one isolated
+agent each time returned none of the 23 words and did return the plain
+control word, so the marks and the legend are stripped before loading
+in a session and in a subagent, under a heading, under the title and
+between a paragraph and the first item of a list as well; not tried
+are a compaction and late in a long session. By the map, of 420
+content lines 328 are the AI engine's, 84 the framework's and 8
+development's. CLAUDE.md has 521 lines on disk, 486 before, the loaded
+text one line more. The tests passed (366). The map is brought to it
+through `/work engine-map` (its log, the row of step 3; the
+specification 0.11): marks and legend are no content, the mark in the
+file and the layer in the map say the same and an update verifies it;
+the row of the file as a whole (216) carries the trial and its limits.
+Left for the round on the intent in step 4: a position on the marks,
+whose ID the legend then names, and whether the position Propose,
+never decide (POS.0860) is parted as the method was. Not verified: the
+pages of the documentation that read the sections, and how a writer or
+a renderer that reads CLAUDE.md from disk takes the marks. Open now:
+the save of this step; step 2 of the brief reworded; the principal's
+verdict on rows 339 to 342, 345 and 347 of the map; then the landing
+on `main`.
+
+2026-12-05, the same session, after the save: step 3 is saved (engine
+38f8fc0, project 0b77c68), the light check conforming and CI passing
+on the engine, four jobs. The principal judged the six rows of the map
+that had no verdict (339 to 342, 345, 347) in a walkthrough and
+accepted each as proposed; nothing is parted physically now, the layer
+"to be parted" of two files read on demand being a note for the
+export. For the file of development nothing is built: whether it is
+reached for is watched in use, in a thread of its own (THR.1040). The
+principal's word of that day on the measure: the size of CLAUDE.md is
+said in characters that go into the context, tokens by estimate only,
+and lines stay the addresses of the map; by that measure 57,917
+characters on 2026-11-15 and 25,526 today, the marks and the legend
+not loaded. His note of that day, not a decision: he may yet work on
+what the AI engine and the framework are; 328 lines of the AI engine
+are too many and the engine will have to be made lighter, so the
+layers of the map stand as a sorting for now. The map carries the
+verdicts and the characters through `/work engine-map` (the
+specification 0.12). Open now: step 2 of the brief reworded; the
+landing on `main`, with the files read on demand among the questions
+of its trial.
+
+2026-12-05, the same session, the brief brought to the plan: step 2 of
+the plan of `00-brief-engine-split.md` (0.8) no longer cuts CLAUDE.md
+in two with an include and says what was done, the parts marked in the
+one file; what keeps the cut safe speaks of the trial of the marks,
+and a point of What is known says that a comment at the first column
+is not loaded, with what was not tried. The point on an included file
+stays as the research said it. The round before is saved (project
+d962b62), the light check conforming. Open now: the landing on `main`,
+with the files read on demand among the questions of its trial.
+
+2026-12-05, the same session, the landing begun: the order the
+principal accepted is the tests, the round on the intent and the
+solution design, the trial by questions in fresh sessions, the three
+checks on the branch, the merge by his hand, the release, this thread
+closed; the intent comes before the checks because the engine check
+reads the core against it. The tests passed (366). The round on the
+intent and the solution design is written, handed over to Claude and
+accepted whole: the intent 7.33 holds what this thread decided in two
+new positions, what is always loaded and what is read at its moment,
+with the measure in characters (POS.2110), and the parts sorted where
+they stand (POS.2120); Honest opinion is a position of its own
+(POS.2130), parted from Propose, never decide (POS.0860); the header
+(POS.1570) and the records (POS.1610) are reworded, the table of
+document kinds (POS.1080) no longer placed in CLAUDE.md. The solution
+design 0.96 has the files read on demand (SOL.1060) and the marks of
+the parts (SOL.1070), the universal core (SOL.0010) and five citations
+brought to them. Where this thread was cited for the pattern, the
+intent and the solution design now cite POS.2110. CLAUDE.md follows in
+three places: the legend names POS.2120, a header carries nothing that
+changes with an operation, and the sentence of Ledger on the state a
+document's body does not say. Read for the round were the places that
+name CLAUDE.md, `.claude/reference` and this thread, not the two
+documents whole. Open now: the tests after the change of CLAUDE.md,
+the map brought to it, the save of both repositories; then the trial
+by questions, the three checks, the merge, the release.
+
+2026-12-06, the trial by questions: five isolated agents on Opus, each
+in a fresh context with one question that named no file. All five
+answered rightly; by their own reports three opened the file read on
+demand, `id-prefixes.md` first and alone, `development.md` second,
+after a page of the documentation, `document-kinds.md` third; two did
+not, `commands.md` and `repository-layout.md`, because the question
+could be answered a shorter way, from the skill and from
+CONTRIBUTING.md, a fault of the questions that says nothing of the
+files. The limits: one run a file, an isolated agent and no working
+session, nothing of late in a long session or after a compaction, the
+transcripts not read. The principal took the trial as done with these
+limits. By the way it showed three files of the forge without a kind,
+a thread of its own (THR.1050). The round on the intent is saved
+(engine b3c4cda, project 57945bc), the map brought to it, the tests
+passing (366), CI passing on the engine. Open now: the three checks on
+the branch, the merge, the release.
+
+2026-12-06, the three checks on the branch: light and project on the
+project conform; engine found one thing, low, the header of
+`scripts/forge-migrate.py` still saying a field "that changes with a
+round" (FND.5480), mended in the same hour and closed, the tests
+passing (366). Claude had seen the script in the round on the intent
+and left it as telling the past; that held for its line on what only
+the ledger knew, not for the line on today's shape of a project. Open
+now: the merge into `main` by the principal's hand, in both
+repositories; then the release and the closing of this thread.
+
+2026-12-06, the landing and the close: the principal merged the
+branch `claude-md` into `main` by fast-forward in both repositories
+(project cae8372, engine e4c53d0), and the engine was released as
+7.33 (engine 883a489, project 46df668): the tests passed (367), the
+three checks of the release found two things, both mended and closed
+(FND.5490, FND.5500), and the documentation was made again, 98 pages
+rewritten and one new on the core and what is read on demand, its
+run report filing six findings left for a round after the release.
+What this thread decided stands in the intent 7.33, what is always
+loaded and what is read at its moment with the measure in characters
+(POS.2110), the parts sorted where they stand (POS.2120) and Honest
+opinion (POS.2130), in the solution design 0.98 (SOL.1060, SOL.1070),
+in the five files of `.claude/reference/` that CLAUDE.md names, and
+in the map `work/engine-map.xlsx`. CLAUDE.md stands at 25,526
+characters loaded, 57,917 on 2026-11-15. Watched elsewhere: whether
+the file of development is reached for (THR.1040) and the files
+without a kind (THR.1050); the export of the AI engine stays in the
+brief `00-brief-engine-split.md`. Put off by the plan of finishing
+and standing in no thread of their own: the prefix RUL, the hooks for
+what may not fail, the rules loaded with a kind of file and AGENTS.md;
+a thread is opened for any of them on the principal's word. The
+thread is closed.
 
 <!-- A thread (POS.1680), one file per thread in threads/; the header
 is its state: what it concerns, where it came from, whether it is
