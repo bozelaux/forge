@@ -1,5 +1,5 @@
 ---
-version: 0.96
+version: 0.97
 status: draft
 project: forge
 audience: whoever realises the solution, a person or an agent
@@ -864,8 +864,8 @@ boundary kept by hand or an order of work.
   is no defect. Built 2026-11-13 by `/new-artefact`, handed over, from
   the brief `sad` mined into the positions first; not yet tried on real
   work. Realises: POS.2110, POS.2120, POS.2130, POS.2140, POS.2150,
-  POS.2160, POS.2170, POS.0230, POS.0770. Choice: the SAD as an artefact
-  against a category on SOL with a render (POS.2110); the cost the pair,
+  POS.2160, POS.2170, POS.2180, POS.0230, POS.0770. Choice: the SAD as
+  an artefact against a category on SOL with a render (POS.2110); the cost the pair,
   the genre and the passes of POS.2150. A persona of its own,
   `architecture-board`, the board that approves a SAD, since the
   architect persona challenges the choices a SAD only cites, and on the

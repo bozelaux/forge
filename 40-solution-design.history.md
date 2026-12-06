@@ -415,3 +415,4 @@ word `<file> | changed | state: by hand`.
 - 2026-11-30 | 0.91 | PFL | the file | changed | main at 0.90 merged into the round of the SAD at 0.89, both having taken 0.89, the records of both sides keeping their numbers (POS.1790)
 - 2026-12-06 | 0.96 | PFL | SOL.1060 | changed | renumbered at the merge of main at 7.32: SOL.1050 was taken there by an item of the integrator's (POS.0220, POS.1790) | Was: SOL.1050
 - 2026-12-06 | 0.96 | PFL | FND.5490 | closed | resolved: the ledger's DEF_RE widened to a named item, its test (SOL.1060, design 0.65); its resolution recorded on the branch of the SAD under FND.4410, the number it had there; restated after the merge of main at 7.32 with the numbers it has there (POS.0220)
+- 2026-12-06 | 0.97 | PFL | SOL.1060 | changed | realises POS.2180, the reviewers of a SAD named in the intent (FND.5600) | Was: Realises: POS.2110, POS.2120, POS.2130, POS.2140, POS.2150, POS.2160, POS.2170, POS.0230, POS.0770.

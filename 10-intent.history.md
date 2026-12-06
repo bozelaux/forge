@@ -1214,3 +1214,5 @@ word `<file> | changed | state: by hand`.
 - 2026-12-06 | 7.33 | PFL | FND.5530 | closed | resolved: the created and changed records of THR.1070 appended; its resolution recorded on the branch of the SAD under FND.4450, the number it had there; restated after the merge of main at 7.32 with the numbers it has there (POS.0220)
 - 2026-12-06 | 7.33 | PFL | FND.5550 | closed | resolved: owner and priority in the headers of THR.1040, THR.1060 and THR.1070 (intent 7.26); restated after the merge of main at 7.32 with the numbers it has there (POS.0220)
 - 2026-12-06 | 7.33 | PFL | FND.5590 | closed | resolved: the origin of THR.1060 written from the project root; restated after the merge of main at 7.32 with the numbers it has there (POS.0220)
+- 2026-12-06 | 7.34 | PFL | POS.2180 | created
+- 2026-12-06 | 7.34 | PFL | FND.5600 | closed | resolved: POS.2180 names the SAD's reviewers, the persona not the board (intent 7.34)

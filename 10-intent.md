@@ -1,5 +1,5 @@
 ---
-version: 7.33
+version: 7.34
 status: draft
 project: forge
 audience: principal + Claude only
@@ -1194,6 +1194,24 @@ position that already stands elsewhere.
   whose chain it cites, worked by that chain's principal; a SAD over
   another principal's chain is left out until a SAD on real work asks
   for it. Present shape 2026-11-13.
+- **POS.2180 The reviewers of a SAD.** No new critic: `clarity` reads
+  a SAD on its own, `essence` hunts its drift against the layers it
+  cites, the critic's contract knowing that an element held above and
+  cited by ID is no defect. A challenger persona `architecture-board`
+  challenges what the approver of POS.2170 would: whether the change
+  fits the architecture as it stands and the principles it is held to
+  — the inventory, the categories, the landscape around it, what the
+  portfolio already has, the trade-offs not decided; the architect
+  persona challenges the choices a SAD only cites. The persona reviews
+  the substance as a board would and is not the board: the approval
+  stays the instance's act (POS.2170). A check `sad` verifies the
+  mechanics: the shape of an element and its one category, the ends
+  of an interface among the building blocks, every citation existing,
+  decisions citing decisions only, a replacement named both ways,
+  every TBC with an owner, no skeleton residue. Reason: on the first
+  SAD on real work the light check saw none of the mechanical slips
+  and nothing tried the inventory or the principles (THR.1050,
+  SOL.1060). Decided 2026-11-25.
 
 ### Structure and style of an assignment
 - **POS.0200** Structured items with stable IDs beat prose, even at very
