@@ -2,7 +2,7 @@
 project: forge
 purpose: readme
 audience: humans arriving at the repository
-version: 0.83
+version: 0.84
 output: /README.md
 ---
 
@@ -302,8 +302,9 @@ shape only. -->
   a challenger; each as a "watch" link with its anchor) and then
   where to begin reading as a relative link into `docs/`. Then one sentence giving the version the documentation
   was generated for and the date, taken from the index's own version
-  line, and that the index says it too. Then the five sections of
-  the documentation as five bullets in the index's order, each the
+  line, and that the index says it too. Then every section of the
+  documentation the index carries, one bullet each in the index's
+  order, the articles among them, each the
   section's name linked to its heading in the index and one sentence
   on what the section holds; the page titles stay in the index.
   Then a paragraph on how the videos are made, two sentences: each
@@ -514,7 +515,7 @@ Anvil, Forge of Proof and Forge of Form are working names.
 <one sentence with the link to docs/README.md; the three readers as
 bullets, each opening with its video to watch and then where to
 begin reading; the version and date the documentation was generated
-for; then the five sections as five bullets, each linked to its
+for; then every section of the index as a bullet, each linked to its
 heading in the index with one sentence on what it holds; then the
 two sentences on how the videos are made, with the link to the page
 on making one>
